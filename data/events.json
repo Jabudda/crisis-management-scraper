@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T21:06:50.366758Z",
+  "last_updated": "2026-11-28T21:34:26.253289Z",
   "event_count": 224,
   "events": [
     {
@@ -198,6 +198,16 @@
       "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
       "published": "Wed, 25 Nov 2026 14:03:18 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 24,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+      "description": "A magnitude 5.0 earthquake shook Los Angeles Saturday near Los Angeles International Airport, shattering windows as Thanksgiving travelers returned home.",
+      "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+      "published": "Sat, 28 Nov 2026 16:23:30 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 24,
       "severity_level": "Critical"
@@ -837,16 +847,6 @@
       "description": "President Donald Trump paid tribute to Palm Beach County Detective Alan Smith, a bomb squad expert killed in a wrong-way crash on I-95 on Thanksgiving.",
       "url": "https://www.foxnews.com/us/trump-mourns-florida-detective-killed-suspected-drunk-driver-thanksgiving",
       "published": "Fri, 27 Nov 2026 05:49:27 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Apple AirTag leads firefighters to cat stuck in narrow gap between cement walls",
-      "description": "Firefighters drilled through concrete to free a missing cat tracked by an Apple AirTag in California, reuniting the feline with its owner.",
-      "url": "https://www.foxnews.com/us/apple-airtag-leads-firefighters-cat-stuck-narrow-gap-cement-walls",
-      "published": "Fri, 27 Nov 2026 02:45:26 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 12,
@@ -1694,7 +1694,7 @@
     },
     {
       "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-      "description": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+      "description": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
       "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
       "published": "Sat, 28 Nov 2026 18:48:52 +0000",
       "source": "Al Jazeera",
@@ -1853,10 +1853,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "M 4.5 - 6 km WSW of Manhattan Beach, CA",
-      "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.861°N 118.467°W Depth 12.17 km (7.56 mi)",
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.852°N 118.470°W Depth 12.75 km (7.92 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "published": "2026-11-28T20:47:27.032Z",
+      "published": "2026-11-28T21:28:27.305Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1866,7 +1866,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-11-28T20:35:46.424Z",
+      "published": "2026-11-28T21:14:42.174Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
