@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T08:34:03.543049Z",
+  "last_updated": "2026-11-29T09:08:52.035115Z",
   "event_count": 225,
   "events": [
     {
@@ -203,16 +203,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "description": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 00:25:48 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 24,
-      "severity_level": "Critical"
-    },
-    {
       "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "description": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephants in Cameroon. The group of six tourists, four British, one Swiss and one American, accompanied by local guides, were hiking near the village of Bakingili in the south of the Mount Cameroon national park on 19 November, on a path used by elephants to access a nearby lake, when they encountered the herd of about 15 animals, according to media reports. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
@@ -240,6 +230,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 23,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+      "description": "McLaren's 2025 world champion, Lando Norris, is third fastest before Sunday's race at the Lusail International Circuit.",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+      "published": "Sun, 29 Nov 2026 08:24:37 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 22,
       "severity_level": "Critical"
     },
     {
@@ -923,6 +923,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+      "description": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+      "published": "Sun, 29 Nov 2026 08:45:43 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
       "description": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
       "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
@@ -998,6 +1008,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 18:42:50 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+      "description": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+      "published": "Sun, 29 Nov 2026 08:30:03 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1743,26 +1763,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Can the US regain influence in the Sahel?",
-      "description": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 00:49:29 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
-      "description": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 00:00:47 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -1906,7 +1906,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-11-29T07:59:01.560Z",
+      "published": "2026-11-29T09:05:51.401Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1973,6 +1973,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+      "description": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
+      "url": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Sun, 29 Nov 2026 08:34:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "India, Denmark adopt five-year action plan to boost ties",
       "description": "India and Denmark have hailed the Green Strategic Partnership between them and are looking to elevate it. DW has the latest.",
       "url": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-xml-mrss",
@@ -1997,16 +2007,6 @@
       "description": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
       "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 28 Nov 2026 20:39:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
-      "description": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
-      "url": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Sat, 28 Nov 2026 15:30:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
@@ -2038,6 +2038,16 @@
       "url": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 28 Nov 2026 06:12:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "The unlikely hobby bringing young people back into nature",
+      "description": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet a young biologist who has made foraging the centre of her life.",
+      "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+      "published": "Sun, 29 Nov 2026 08:50:13 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -2077,16 +2087,6 @@
       "description": "David Lisnard is the darkhorse emerging from the pack in the French Presidential race. The Conservative Mayor of Cannes has so far runs a successfully social media campaign, with the hashtag #ilsepassquelquechose (Something is Happening). it appears to be causing the consternation amongst the front runners. The 57 year old, who invokes Margaret Thatcher as a key inspiration, has been taking the flak from all sides this week.",
       "url": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
       "published": "Sat, 28 Nov 2026 19:11:44 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Europe prepares for a very cold winter as temperatures are expected to drop",
-      "description": "Daniela Domeisen, associate professor at the University of Lausanne, is our guest.",
-      "url": "https://www.france24.com/en/europe-prepares-for-a-very-cold-winter-as-temperatures-are-expected-to-drop",
-      "published": "Sat, 28 Nov 2026 11:03:40 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 1,
