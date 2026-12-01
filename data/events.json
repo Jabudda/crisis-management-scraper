@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T01:46:06.024932Z",
+  "last_updated": "2026-12-01T02:15:29.950545Z",
   "event_count": 228,
   "events": [
     {
@@ -230,6 +230,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 22,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Albanese distances himself from Victorian Labor and says poll disaster a ‘referendum’ on state government",
+      "description": "Last federal election showed Victorian government ‘was not a positive for us’, says prime minister in first detailed comments since Victorian election Get our breaking news email , free app or daily news podcast Anthony Albanese has sought to hose down concerns over federal Labor’s performance by distancing himself from the party’s disastrous defeat in the Victorian election, saying the outcome was a “referendum” on the state government. The prime minister also said the Victorian Labor government – which was in power for 12 years – was “not a positive for us” during the 2025 federal election. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "published": "Tue, 01 Dec 2026 01:55:08 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 21,
       "severity_level": "Critical"
     },
     {
@@ -973,16 +983,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "published": "Sun, 29 Nov 2026 06:29:44 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "US judge pauses execution of Fort Hood shooter",
       "description": "The execution by firing squad of Nidal Hasan, which had been scheduled for this week, has been postponed, enabling the convict to appeal his death sentence.",
       "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-xml-mrss",
@@ -1037,16 +1037,6 @@
       "description": "The film \"November 1963\" stars John Travolta as Johnny Roselli, whose Senate testimony allegedly preceded his grisly death in a steel drum near Miami.",
       "url": "https://www.foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders",
       "published": "Sun, 29 Nov 2026 07:00:33 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
-      "description": "The College Board says hackers using sophisticated AI tools breached its systems, exposing names and emails and disrupting CSS Profile aid service.",
-      "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
-      "published": "Sat, 28 Nov 2026 21:15:54 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 8,
@@ -1303,6 +1293,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "North Korea's Kim Jong Un heads to China for first state visit",
+      "description": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "published": "Mon, 30 Nov 2026 20:47:24 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
       "description": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
@@ -1353,20 +1353,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
-      "description": "A court in Vietnam has sentenced the author and publishers of a book about Ho Chi Minh to prison on anti-state charges",
-      "url": "https://abcnews.com/International/wireStory/vietnam-jails-author-publishers-book-ho-chi-minh-138536092",
-      "published": "Mon, 30 Nov 2026 11:50:23 -0500",
+      "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
+      "description": "North Korea and China say Kim Jong Un will visit China at the invitation of President Xi Jinping, but state media in both countries didn’t specify a date",
+      "url": "https://abcnews.com/International/wireStory/chinas-xi-jinping-host-north-koreas-kim-jong-138522479",
+      "published": "Mon, 30 Nov 2026 03:13:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low"
     },
     {
-      "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
-      "description": "North Korea and China say Kim Jong Un will visit China at the invitation of President Xi Jinping, but state media in both countries didn’t specify a date",
-      "url": "https://abcnews.com/International/wireStory/chinas-xi-jinping-host-north-koreas-kim-jong-138522479",
-      "published": "Mon, 30 Nov 2026 03:13:23 -0500",
+      "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
+      "description": "A court in Vietnam has sentenced the author and publishers of a book about Ho Chi Minh to prison on anti-state charges",
+      "url": "https://abcnews.com/International/wireStory/vietnam-jails-author-publishers-book-ho-chi-minh-138536092",
+      "published": "Mon, 30 Nov 2026 11:50:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
@@ -1418,16 +1418,6 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
-      "description": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds Get our breaking news email , free app or daily news podcast Millions of kilograms of a carcinogenic air pollutant have been released untreated into the atmosphere near Darwin by the oil and gas giant Inpex, according to new analysis by the advocacy group Climate Integrity. The report found that equipment designed to stop benzene and other toxic waste gases from being released from Inpex’s Ichthys liquefied natural gas (LNG) plant was switched off more than half the time during gas processing over a seven-year period. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
-      "published": "Mon, 30 Nov 2026 22:00:05 GMT",
-      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
@@ -1503,6 +1493,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
+      "description": "The agency said initial soil samples near the Middletown plant show no spike in lead following the Nov. 25 controlled detonation, though more lab results are still pending.",
+      "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
+      "published": "Mon, 30 Nov 2026 20:47:12 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low"
+    },
+    {
       "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
@@ -1544,7 +1544,7 @@
     },
     {
       "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-      "description": "Two children have been found dead in apartment hours after their mother's body was pulled from the ocean nearby.",
+      "description": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
       "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:57:54 GMT",
       "source": "BBC News",
@@ -1578,6 +1578,16 @@
       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 09:12:54 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "French athletes face charges for trespassing on Chilean geoglyph site",
+      "description": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
+      "published": "Tue, 01 Dec 2026 02:01:25 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -1647,16 +1657,6 @@
       "description": "The latest move in a back-and-forth brawl between the access to each other's media content.",
       "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
       "published": "Mon, 30 Nov 2026 18:10:34 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
-      "description": "Ukraine's President Volodymyr Zelenskyy says he's ready for compromise, but Russia's Vladimir Putin is not.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
-      "published": "Mon, 30 Nov 2026 17:58:57 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1796,7 +1796,7 @@
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - V Time 2026-11-30 18:01:30 UTC 2026-11-30 18:01:30 UTC at epicenter Location 39.296°N 119.070°W Depth 6.00 km (3.73 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "published": "2026-12-01T01:27:02.625Z",
+      "published": "2026-12-01T02:07:21.973Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1856,7 +1856,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-12-01T01:41:32.400Z",
+      "published": "2026-12-01T02:04:45.496Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2103,16 +2103,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
-      "description": "Quebec’s highest court has temporarily allowed provincial lawmakers to take their seats without swearing allegiance to King Charles III",
-      "url": "https://abcnews.com/International/wireStory/quebec-court-ruling-allows-lawmakers-skip-swearing-allegiance-138542268",
-      "published": "Mon, 30 Nov 2026 15:44:47 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
       "description": "The launch was the first joint flight involving Chinese and foreign astronauts.",
       "url": "https://abcnews.com/International/wireStory/pakistani-2-chinese-astronauts-return-earth-after-chinas-138520842",
@@ -2127,6 +2117,16 @@
       "description": "Personal items belonging to Margaret Thatcher, including a fragment of the Berlin Wall, will be sold at auction next month",
       "url": "https://abcnews.com/International/wireStory/margaret-thatchers-belongings-including-fragment-berlin-wall-sold-138534349",
       "published": "Mon, 30 Nov 2026 10:55:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
+      "description": "Quebec’s highest court has temporarily allowed provincial lawmakers to take their seats without swearing allegiance to King Charles III",
+      "url": "https://abcnews.com/International/wireStory/quebec-court-ruling-allows-lawmakers-skip-swearing-allegiance-138542268",
+      "published": "Mon, 30 Nov 2026 15:44:47 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
