@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T09:40:47.871340Z",
+  "last_updated": "2026-12-01T10:11:27.826962Z",
   "event_count": 228,
   "events": [
     {
@@ -10,6 +10,16 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 43,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+      "description": "Religious and state officials confirmed the attacks, promising swift justice for the perpetrators. There has been an increase in Israeli settler violence in the occupied West Bank in recent years.",
+      "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Tue, 1 Dec 2026 09:54:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 42,
       "severity_level": "Critical"
     },
     {
@@ -103,13 +113,13 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
-      "description": "Senior officials from the Board of Peace briefed US President Donald Trump in Washington on Monday on the latest developments in Gaza, following Israel’s decision to allow the first deployment of an international stabilisation force in the Palestinian territory. The move marks a step forward in the US-backed ceasefire plan, which remains stalled over Hamas’s disarmament, the creation of a transitional administration and Gaza’s reconstruction.",
-      "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
-      "published": "Mon, 30 Nov 2026 20:59:57 GMT",
-      "source": "France24",
+      "title": "UN investigation says Israel likely committed war crimes in Lebanon",
+      "description": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "published": "Tue, 01 Dec 2026 09:17:30 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
-      "severity_score": 25,
+      "severity_score": 26,
       "severity_level": "Critical"
     },
     {
@@ -173,16 +183,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 00:21:48 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical"
-    },
-    {
       "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
       "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
@@ -240,16 +240,6 @@
       "source": "France24",
       "type": "rss",
       "severity_score": 21,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-      "description": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 00:40:19 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 20,
       "severity_level": "Critical"
     },
     {
@@ -383,6 +373,26 @@
       "severity_level": "High"
     },
     {
+      "title": "UN report slams likely Israeli 'crimes against humanity' in Lebanon",
+      "description": "The UN human rights office said Tuesday it had \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. The findings in a new report also cite \"indiscriminate and targeted attacks\" by the militant group Hezbollah in northern Israel.",
+      "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+      "published": "Tue, 01 Dec 2026 09:54:48 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High"
+    },
+    {
+      "title": "Families say farewell as Estonia closes border with Russia",
+      "description": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war. The Friendship Bridge, connecting Estonia's Narva and Russia's Ivangorod, was until Monday evening one of a handful of land border crossings still open between Russia and the European Union, and the only one that is close to a major Russian city. Its closure has left families with members on both sides of the border divided, reports France 24’s Elena Volochine.",
+      "url": "https://www.france24.com/en/video/20261201-families-say-farewell-as-estonia-closes-border-with-russia",
+      "published": "Tue, 01 Dec 2026 09:57:03 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High"
+    },
+    {
       "title": "US judge pauses Fort Hood shooter's firing squad execution",
       "description": "A US federal judge on Monday temporarily halted Thursday's planned firing squad execution of Nidal Hasan, the former US Army psychiatrist convicted of killing 13 people at Fort Hood, Texas, in 2009. District Judge Anthony Mattivi paused the execution of Hasan, 56, to allow him to challenge his death sentence.",
       "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
@@ -413,11 +423,31 @@
       "severity_level": "High"
     },
     {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 09:58:55 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
       "description": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 06:12:20 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
+      "title": "Ukrainians adapt to Russian attacks on railway system",
+      "description": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+      "published": "Tue, 01 Dec 2026 04:45:02 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -593,16 +623,6 @@
       "severity_level": "High"
     },
     {
-      "title": "French mother of five gets 16 years for role as Islamic State propagandist",
-      "description": "A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison. Emilie König, 41, is on the UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. On Monday, the Paris Assize Court sentenced her to 16 years in prison, with a two-thirds minimum term to be served before eligibility for release. The court stressed the need to \"sanction the seriousness of the conduct,\" but also took into account the defendant's \"very difficult life trajectory, marked by considerable violence and abandonment\" as well as \"the evolution of her behaviour\" while in jail. FRANCE 24's Luke Shrago reports from Paris.",
-      "url": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
-      "published": "Mon, 30 Nov 2026 19:57:09 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High"
-    },
-    {
       "title": "Judge halts firing squad execution of mass killer",
       "description": "The planned firing squad execution of an ex-US army psychiatrist who killed 13 people on a military base has been temporarily halted by a federal judge - just days before it was due to take place.",
       "url": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
@@ -644,7 +664,7 @@
     },
     {
       "title": "Canada: AI-linked cyberattacks target government networks",
-      "description": "Ottawa confirmed \"unauthorized activity\" in government networks linked to \"cyber threat actors using AI-enabled tools,\" forcing a temporary shutdown of an export permit platform.",
+      "description": "Ottawa said \"unauthorized activity\" in government networks appeared to be linked to \"cyber threat actors using AI-enabled tools.\" An export permit platform was temporarily shut down.",
       "url": "https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Tue, 1 Dec 2026 07:34:00 GMT",
       "source": "Deutsche Welle",
@@ -723,16 +743,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Baby boomers flood into retirement –  How to save Germany's pension system",
-      "description": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
-      "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Mon, 30 Nov 2026 14:40:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High"
-    },
-    {
       "title": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
       "description": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensky has stressed that any peace deal must include security guarantees from partners including the United States and European allies. Follow our liveblog for the latest updates.",
       "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
@@ -743,8 +753,8 @@
       "severity_level": "High"
     },
     {
-      "title": "Kim Jong Un arrives in Beijing for first state visit to China",
-      "description": "North Korean leader Kim Jong Un has reportedly arrived in China for his first state visit to the country.",
+      "title": "Kim Jong Un meets Xi Jinping in Beijing on first state visit to China",
+      "description": "North Korean leader Kim Jong Un has reportedly met President Xi Jinping in China on his first state visit to the country.",
       "url": "https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596",
       "published": "Tue, 01 Dec 2026 00:05:00 +0000",
       "source": "Sky News World",
@@ -798,6 +808,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 09:19:50 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Israeli settlers target churches in attacks on Palestinian villages",
+      "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "published": "Tue, 01 Dec 2026 09:43:10 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -933,16 +953,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "UN says Israel may have committed war crimes in Lebanon since March 2026",
-      "description": "This is a breaking news story.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 09:17:30 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
       "description": "'Their opinions don't hold any value' and 'neither have they anything to offer to Indian cricket', Gautam Gambhir said.",
       "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
@@ -977,16 +987,6 @@
       "description": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
       "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
       "published": "Tue, 01 Dec 2026 03:47:08 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "First Palestinian to face death penalty under new law",
-      "description": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 02:09:22 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1043,8 +1043,8 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Marseille handed one-match, closed-door ban by UEFA, with more sanctions to come",
-      "description": "Olympique de Marseille have been handed a one-match, closed-door ban by UEFA following violence between supporters ahead of their match against Levski Sofia last Thursday.",
+      "title": "Marseille to play one match behind closed doors following fan violence",
+      "description": "Olympique de Marseille have ordered by UEFA to play their next Europa League home game against Celta Vigo behind closed doors, following violence between supporters ahead of their match against Levski Sofia last Thursday.",
       "url": "https://www.france24.com/en/tv-shows/sports/20261201-marseille-handed-one-match-closed-door-ban-by-uefa-more-sanctions-to-come",
       "published": "Tue, 01 Dec 2026 07:15:39 GMT",
       "source": "France24",
@@ -1140,6 +1140,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Germany news: Majority opposes ban on selling sex",
+      "description": "Amid debate on prostitution law reform, a poll shows most oppose the Nordic model banning the purchase of sex services. But a clear majority wants private fireworks forbidden. DW has more.",
+      "url": "https://www.dw.com/en/germany-news-majority-opposes-ban-on-selling-sex/live-80103584?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Tue, 1 Dec 2026 10:07:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 7,
       "severity_level": "Medium"
     },
     {
@@ -1383,6 +1393,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "US auto company Ford to end vehicle production in German city of Cologne, reports say",
+      "description": "About 2,500 jobs in Cologne would be impacted by the decision.",
+      "url": "https://www.dw.com/en/us-auto-company-ford-to-end-vehicle-production-in-german-city-of-cologne-reports-say/a-80104444?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Tue, 1 Dec 2026 09:51:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "North Korea's Kim Jong Un arrives in China",
       "description": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
       "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-xml-mrss",
@@ -1426,7 +1446,7 @@
       "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
       "description": "A court in Vietnam has sentenced the author and publishers of a book about Ho Chi Minh to prison on anti-state charges",
       "url": "https://abcnews.com/International/wireStory/vietnam-jails-author-publishers-book-ho-chi-minh-138536092",
-      "published": "Mon, 30 Nov 2026 23:26:54 -0500",
+      "published": "Mon, 30 Nov 2026 23:50:13 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
@@ -1493,20 +1513,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "EU pushes back on proposed US curbs on chip sales to China",
-      "description": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies.",
-      "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
-      "published": "Tue, 01 Dec 2026 00:18:47 GMT",
+      "title": "🔴 Israel likely committed 'crimes against humanity' in Lebanon, UN report says",
+      "description": "No description available.",
+      "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+      "published": "Tue, 01 Dec 2026 09:57:31 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
     },
     {
-      "title": "European far-right leaders cheer Spain's swing away from socialists",
-      "description": "Italian Prime Minister Giorgia Meloni on Monday hailed the success of the right and far-right in Spain's election, saying it would strengthen ties with Italy. Meloni was one of several far-right leaders congratulating Popular Party leader Alberto Nunez Feijoo and Santiago Abascal, head of the far-right Vox party, for Sunday night's results. FRANCE 24's Dave Keating reports from Brussels.",
-      "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
-      "published": "Mon, 30 Nov 2026 20:35:23 GMT",
+      "title": "EU pushes back on proposed US curbs on chip sales to China",
+      "description": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies.",
+      "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+      "published": "Tue, 01 Dec 2026 00:18:47 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 3,
@@ -1550,6 +1570,16 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 2,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
       "severity_level": "Low"
     },
     {
@@ -1623,6 +1653,26 @@
       "severity_level": "Low"
     },
     {
+      "title": "Palestine solidarity on display in Turkish football",
+      "description": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
+      "published": "Tue, 01 Dec 2026 09:54:24 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+      "description": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+      "published": "Tue, 01 Dec 2026 09:31:36 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
       "description": "A change in Spain's government policy on Palestine could be a challenge. But it could also present an opportunity.",
       "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
@@ -1667,26 +1717,6 @@
       "description": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
       "published": "Tue, 01 Dec 2026 04:47:22 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Estonia shuts its border with Russia",
-      "description": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 02:23:35 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
-      "description": "Yemen's ruling body faces growing calls for restructuring after failing to reverse the Houthis' military gains.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 02:10:27 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1886,7 +1916,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-12-01T08:20:40.864Z",
+      "published": "2026-12-01T09:54:54.902Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1963,18 +1993,8 @@
       "severity_level": "Low"
     },
     {
-      "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-      "description": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
-      "published": "Sun, 29 Nov 2026 17:20:43 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "China extends visa-free policy for 49 countries, including Germany",
-      "description": "Passport holders from many countries can still visit China for up to 30 days without a visa until the end of next year.",
+      "description": "Passport holders from many countries can still visit China for up to 30 days without a visa until the end of 2028.",
       "url": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Tue, 1 Dec 2026 08:29:00 GMT",
       "source": "Deutsche Welle",
@@ -2013,21 +2033,11 @@
       "severity_level": "Low"
     },
     {
-      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-      "description": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
-      "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Mon, 30 Nov 2026 15:07:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Erdogan's jailed rival gets degree from Belgium to run for president",
-      "description": "Istanbul mayor Ekrem Imamoglu has obtained a university degree from Belgium while in prison, a move that could help him challenge Recep Tayyip Erdogan in the presidential race.",
-      "url": "https://www.dw.com/en/erdogan-s-jailed-rival-gets-degree-from-belgium-to-run-for-president/a-80097505?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
-      "source": "Deutsche Welle",
+      "title": "Israeli parliament takes first step to overturn Netanyahu's judicial reforms",
+      "description": "Israeli lawmakers Monday took a first step to repeal Prime Minister Benjamin Netanyahu's controversial judicial reforms, as the new parliament moves to undo key parts of his legacy. An anti-Netanyahu bloc led by former military chief Gadi Eisenkot took control of parliament following October 27 elections and has vowed to take aim at some of the more divisive actions of Netanyahu. It comes as Eisenkot races to form a new government by a deadline on Sunday. On Monday Eisenkot said unity talks with Netanyahu have broken down, slamming Netenyahu's offer for unity coalition as \"unnaceptable\".",
+      "url": "https://www.france24.com/en/video/20261201-israeli-parliament-takes-first-step-to-overturn-netanyahu-s-judicial-reforms",
+      "published": "Tue, 01 Dec 2026 09:55:22 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -2057,16 +2067,6 @@
       "description": "December is upon us, meaning the Christmas season is underway. One French family of puppeteers has carried on the tradition of animated shop windows for five generations, this year bringing a handcrafted show to Paris's iconic Boulevard Haussmann.But first: As Jensen Huang prepares to face a grilling on Capitol Hill, Nvidia has announced new measures to tighten export controls on its AI chips and plans to hire a chief compliance officer.",
       "url": "https://www.france24.com/en/tv-shows/business/20261130-we-talk-to-them-puppet-makers-bring-christmas-windows-to-life",
       "published": "Mon, 30 Nov 2026 22:09:49 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Spain after Sanchez: How far will Europe swing to the right?",
-      "description": "Will the pendulum swing in Spain reverberate through the entire continent? Out with the Socialist-led coalition of Pedro Sanchez, in with the conservatives who are on board to form a government with the far-right, a first since the end of the Franco dictatorship a half-century ago.",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
-      "published": "Mon, 30 Nov 2026 20:34:42 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 1,
