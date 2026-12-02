@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T22:37:25.653105Z",
+  "last_updated": "2026-12-02T23:10:13.249308Z",
   "event_count": 228,
   "events": [
     {
@@ -40,6 +40,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 32,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
+      "description": "Fort Hood shooter Nidal Hasan won an emergency stay of his scheduled Dec. 3 firing squad execution after ACLU lawyers raised habeas corpus concerns.",
+      "url": "https://www.foxnews.com/us/appeals-court-rules-fort-hood-terrorist-nidal-hasan-stay-execution",
+      "published": "Wed, 02 Dec 2026 17:48:43 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 30,
       "severity_level": "Critical"
     },
     {
@@ -513,16 +523,6 @@
       "severity_level": "High"
     },
     {
-      "title": "'Grand Theft Auto VI' referenced by suspects in North Carolina double murder and DC crime spree, police say",
-      "description": "A North Carolina murder suspect laughed about \"GTA 6\" after a Charlotte shooting killed two, per affidavit, as a D.C. suspect claimed to be Jason Duval.",
-      "url": "https://www.foxnews.com/us/grand-theft-auto-vi-referenced-suspects-north-carolina-double-murder-dc-crime-spree-police-say",
-      "published": "Tue, 01 Dec 2026 11:13:58 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
       "title": "Chinese national arrested after 19-year-old woman fatally pushed onto train tracks: report",
       "description": "Zhang Yuxuan, 20, allegedly pushed 19-year-old Haruka Yanase onto the tracks at JR Bakurocho Station in Tokyo, telling police he picked it for lacking platform screen doors.",
       "url": "https://www.foxnews.com/world/chinese-national-arrested-after-19-year-old-woman-fatally-pushed-onto-train-tracks",
@@ -753,16 +753,6 @@
       "severity_level": "High"
     },
     {
-      "title": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
-      "description": "NATO chief Mark Rutte said on Tuesday that a \"desperate\" Russia ​was pursuing a \"reckless campaign of aggression\" against the alliance but would not succeed as its members were stronger and more powerful than Moscow. Rutte's remarks came against ​a backdrop ‌of what Western nations say is an increase in ⁠sabotage, cyber attacks, arson, assassination attempts and other incidents perpetrated against them by Russia.",
-      "url": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
-      "published": "Wed, 02 Dec 2026 15:14:47 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Mother of slain college hockey player allegedly killed by illegal immigrant vows long fight for justice",
       "description": "Guillermo Carmona-Lopez, twice deported, faces 13 charges including manslaughter in the wrong-way crash that killed New Haven hockey player Ryan O'Shea.",
       "url": "https://www.foxnews.com/us/mother-slain-college-hockey-player-allegedly-killed-illegal-immigrant-vows-long-fight-justice",
@@ -786,7 +776,7 @@
       "title": "US Supreme Court weighs state bans on assault-style rifles",
       "description": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
       "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 22:20:42 GMT",
+      "published": "Wed, 02 Dec 2026 23:01:50 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 11,
@@ -1826,7 +1816,7 @@
       "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
       "description": "PAGER - GREEN ShakeMap - IV DYFI? - V Time 2026-12-02 05:09:15 UTC 2026-12-02 05:09:15 UTC at epicenter Location 61.414°N 150.122°W Depth 38.10 km (23.67 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
-      "published": "2026-12-02T22:04:00.209Z",
+      "published": "2026-12-02T23:02:19.375Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2008,6 +1998,16 @@
       "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Wed, 2 Dec 2026 12:13:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Jensen Huang jokes about ouster in surprise Nvidia appearance",
+      "description": "Jensen Huang has joked about his two-week absence from Nvidia, in a surprise appearance at a conference. The chipmaker's CEO was in between two days of gruelling questioning from US lawmakers about his relationship with a suspected Chinese spy, during which he admitted some chips may have illegally entered China. Also in the show: European leaders hit back at planned export curbs as they seek to 'win the AI race,' and French consumer groups sound the alarm on 'shrinkflation' in crisp packets.",
+      "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
+      "published": "Wed, 02 Dec 2026 22:19:54 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
