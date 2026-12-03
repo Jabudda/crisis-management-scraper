@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:11:16.956582Z",
+  "last_updated": "2026-12-03T10:40:12.583144Z",
   "event_count": 228,
   "events": [
     {
@@ -10,6 +10,16 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 54,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
+      "description": "National spy agency issues new threat assessment as anniversary of Bondi terror attack approaches Get our breaking news email , free app or daily news podcast Australia faces a “heightened terrorist threat” as the Jewish community prepares to mark the first day of Hanukah on Friday, the national security and domestic intelligence agency has warned. A threat assessment circulated by the Australian Security Intelligence Organisation (Asio) on Thursday evening listed the national terrorism threat as “probable” amid “multi-faceted, concurrent threats”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
+      "published": "Thu, 03 Dec 2026 10:07:42 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 46,
       "severity_level": "Critical"
     },
     {
@@ -40,16 +50,6 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 33,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare",
-      "description": "François Picard is pleased to welcome Kristi Raik, Political Scientist, Director of ICDS, and Adjunct Professor of International Relations at the University of Turku. Estonia had been preparing to close its land border with Russia since Finland closed its own border, explains Kristi Raik. Speaking from Tallinn, she describes Estonia's decision as “an appropriate response to the escalating threat of Russia”, following an increase in sabotage attacks and other forms of hybrid warfare.",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261202-estonia-border-closure-after-escalating-russian-sabotage-attacks-other-forms-of-hybrid-warfare",
-      "published": "Wed, 02 Dec 2026 16:52:26 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 32,
       "severity_level": "Critical"
     },
     {
@@ -120,26 +120,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 27,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv",
-      "description": "Russian attacks have damaged ports and transport infrastructure across Ukraine, including a strike on a bus station that killed six people and wounded 12",
-      "url": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
-      "published": "Wed, 02 Dec 2026 07:26:22 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 26,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
-      "description": "The United States is warning against the spread of Russia’s war on Ukraine as Poland urges NATO to consider shooting down threatening missiles and drones",
-      "url": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
-      "published": "Wed, 02 Dec 2026 09:02:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 26,
       "severity_level": "Critical"
     },
     {
@@ -863,6 +843,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Hasina says her return could be delayed as Bangladesh's government insists on extradition",
+      "description": "Bangladesh’s former Prime Minister Sheikh Hasina says her return from exile could be delayed after the government refused her terms and her initial announcement triggered political violence",
+      "url": "https://abcnews.com/International/wireStory/hasina-return-delayed-bangladeshs-government-insists-extradition-138624777",
+      "published": "Thu, 03 Dec 2026 03:14:36 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High"
+    },
+    {
       "title": "Record-breaking El Niño pushes global temperatures to new heights",
       "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
       "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
@@ -988,6 +978,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 17:17:36 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "How Ohio’s missing ballots could flip a seat for the Democrats",
+      "description": "Democrat Fournier takes 312-vote lead in recount of US election; poised to flip another Ohio House seat for Democrats.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 09:57:18 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1163,6 +1163,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:38:03 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Kim Jong Un visits historic shopping district and takes night cruise as China trip ends",
       "description": "Kim Jong Un has seen an historic shopping district and taken a night cruise as his state visit to China came to an end.",
       "url": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
@@ -1233,6 +1243,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Chile frees French runners who trespassed at Indigenous monument, fines and bans them",
+      "description": "Fourteen French runners who climbed a protected ancient site in Chile to shoot an ad are walking free, but they’re banned from the country and must pay nearly $50,000 in compensation",
+      "url": "https://abcnews.com/International/wireStory/chile-frees-french-runners-trespassed-indigenous-monument-fines-138602942",
+      "published": "Wed, 02 Dec 2026 12:49:04 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
       "description": "MPs will continue talks with Gadi Eisenkot independently after Bennett threatened to veto a new minority government.",
       "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
@@ -1253,21 +1273,21 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
-      "description": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat caretaker Prime Minister Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coalition talks as a Sunday deadline approaches.",
-      "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
-      "published": "Wed, 02 Dec 2026 23:08:44 GMT",
+      "title": "Do these videos shared by Israel really prove that there is lots of food in Gaza?",
+      "description": "Israeli authorities shared several videos in early November which they claim show that food is abundant in the Gaza Strip. But NGOs say that these videos don’t represent the reality on the ground, even if the situation has improved since the ceasefire on October 10, 2025.",
+      "url": "https://www.france24.com/en/middle-east/20261203-videos-israel-food-gaza-aid",
+      "published": "Thu, 03 Dec 2026 10:12:23 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
     },
     {
-      "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
-      "description": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine",
-      "url": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
-      "published": "Wed, 02 Dec 2026 04:42:34 -0500",
-      "source": "ABC News International",
+      "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
+      "description": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat caretaker Prime Minister Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coalition talks as a Sunday deadline approaches.",
+      "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
+      "published": "Wed, 02 Dec 2026 23:08:44 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1373,10 +1393,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
-      "description": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China",
-      "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-      "published": "Wed, 02 Dec 2026 06:06:26 -0500",
+      "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
+      "description": "North Korean leader Kim Jong Un has wrapped up his first state visit to China after two days of talks and ceremonies in Beijing",
+      "url": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
+      "published": "Thu, 03 Dec 2026 04:38:20 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
@@ -1513,10 +1533,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "description": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 09:48:56 GMT",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 10:18:30 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1536,7 +1556,7 @@
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
       "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 04:17:36 GMT",
+      "published": "Thu, 03 Dec 2026 10:37:57 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1577,16 +1597,6 @@
       "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
       "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 10:18:44 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 13:50:57 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1667,16 +1677,6 @@
       "description": "Mauricio Pochettino became the first Manchester United manager in 105 years to lose his opening three league games.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/pochettino-makes-worst-man-utd-start-in-105-years?traffic_source=rss",
       "published": "Thu, 03 Dec 2026 04:58:07 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-      "description": "Tim Teter gives nine-hour interview to lawmakers amid scrutiny of US chip exports to China.",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 04:54:52 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1807,16 +1807,6 @@
       "description": "Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Get our breaking news email , free app or daily news podcast Grace Tame says “victim-survivors everywhere” have been vindicated after a former Murdoch media executive resigned as chair from an Australian tech company and from the board of a Sydney rehab centre after he said Tame “must be looking to be raped again”. Tame, a child sexual assault victim survivor who was Australian of the year in 2021 for her advocacy work, revealed in an opinion piece for Crikey that she heard Matt Handbury make the comment to another man at a function last week. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
       "published": "Thu, 03 Dec 2026 05:37:16 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Woman accused of helping Dezi Freeman says she answers to the name Empress and asks magistrate to pass on regards to Trump",
-      "description": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care Get our breaking news email , free app or daily news podcast A woman who allegedly helped police killer and accused pedophile Dezi Freeman during the seven months he was on the run had earlier coached him in how to prevent child protection authorities from removing a child from his care, a Victorian court has heard. Donna Lee Markwell, 56, faced the Melbourne magistrates court on Thursday when she applied to be released on bail to Umina beach on the New South Wales central coast. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
-      "published": "Thu, 03 Dec 2026 04:46:29 GMT",
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 1,
@@ -2103,10 +2093,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
-      "description": "The family of Ugandan musician Joseph Mayanja, who performed as Jose Chameleone, says he has died days before he was scheduled to perform at a farewell concert celebrating his 25 years in music",
-      "url": "https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103",
-      "published": "Wed, 02 Dec 2026 07:58:22 -0500",
+      "title": "Court upholds prison sentence for former South Korean first lady over luxury gifts",
+      "description": "South Korea’s Supreme Court has upheld a five-year prison sentence against the wife of ousted President Yoon Suk Yeol for accepting luxury gifts from people seeking business and political favors",
+      "url": "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
+      "published": "Thu, 03 Dec 2026 03:26:04 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Puerto Rico welcomes newly crowned Miss Universe back to her island",
+      "description": "Puerto Rico is celebrating the arrival of Miss Universe Jennifer Barreto just days after she won the crown, the island’s sixth one",
+      "url": "https://abcnews.com/International/wireStory/puerto-rico-welcomes-newly-crowned-miss-universe-back-138614278",
+      "published": "Thu, 03 Dec 2026 03:10:15 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2123,40 +2123,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "A silver soup dish smashes records and sells for almost $16 million at auction",
-      "description": "A silver soup dish adorned with lifelike animals and vegetables has sold for almost $16 million, setting a record for a silver object",
-      "url": "https://abcnews.com/International/wireStory/silver-soup-dish-smashes-records-sells-16-million-138592882",
-      "published": "Wed, 02 Dec 2026 06:42:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
-      "description": "Poverty in metropolitan France has reached its highest level in 20 years, affecting 5.6 million people",
-      "url": "https://abcnews.com/International/wireStory/poverty-france-reaches-record-levels-millions-struggle-ahead-138596121",
-      "published": "Wed, 02 Dec 2026 08:22:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-      "description": "In their closely watched summit in Beijing this week, Chinese President Xi Jinping and North Korean leader Kim Jong Un have reaffirmed their commitment to deepening cooperation",
-      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-      "published": "Wed, 02 Dec 2026 23:34:20 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Gambians prepare to vote with marbles as president seeks a third term",
-      "description": "Gambians are set to vote for their president on Saturday, with Adama Barrow expected to win a third term despite rising living costs and stalled reforms",
-      "url": "https://abcnews.com/International/wireStory/gambians-prepare-vote-marbles-president-seeks-term-138593321",
-      "published": "Wed, 02 Dec 2026 07:26:24 -0500",
+      "title": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
+      "description": "Officials say that Spanish naval commandos have boarded a vessel in the Indian Ocean suspected of being part of Russia's shadow fleet",
+      "url": "https://abcnews.com/International/wireStory/eu-naval-force-boards-vessel-indian-ocean-tightening-138606157",
+      "published": "Wed, 02 Dec 2026 12:48:51 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2173,10 +2143,40 @@
       "severity_level": "Low"
     },
     {
-      "title": "Puerto Rico welcomes newly crowned Miss Universe back to her island",
-      "description": "Puerto Rico is celebrating the arrival of Miss Universe Jennifer Barreto just days after she won the crown, the island’s sixth one",
-      "url": "https://abcnews.com/International/wireStory/puerto-rico-welcomes-newly-crowned-miss-universe-back-138614278",
-      "published": "Thu, 03 Dec 2026 03:10:15 -0500",
+      "title": "Palestinian sesame bread recognized by UNESCO as intangible cultural heritage",
+      "description": "UNESCO added ka'ak al-Quds, Jerusalem’s ring-shaped sesame bread, to its Intangible Cultural Heritage list on Wednesday",
+      "url": "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
+      "published": "Thu, 03 Dec 2026 02:14:15 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
+      "description": "In their closely watched summit in Beijing this week, Chinese President Xi Jinping and North Korean leader Kim Jong Un have reaffirmed their commitment to deepening cooperation",
+      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
+      "published": "Wed, 02 Dec 2026 23:34:20 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
+      "description": "Poverty in metropolitan France has reached its highest level in 20 years, affecting 5.6 million people",
+      "url": "https://abcnews.com/International/wireStory/poverty-france-reaches-record-levels-millions-struggle-ahead-138596121",
+      "published": "Wed, 02 Dec 2026 08:22:16 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Gambians prepare to vote with marbles as president seeks a third term",
+      "description": "Gambians are set to vote for their president on Saturday, with Adama Barrow expected to win a third term despite rising living costs and stalled reforms",
+      "url": "https://abcnews.com/International/wireStory/gambians-prepare-vote-marbles-president-seeks-term-138593321",
+      "published": "Wed, 02 Dec 2026 07:26:24 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
