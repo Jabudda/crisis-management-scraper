@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T06:54:17.396642Z",
+  "last_updated": "2026-12-03T07:17:18.396838Z",
   "event_count": 228,
   "events": [
     {
@@ -30,16 +30,6 @@
       "source": "BBC News",
       "type": "rss",
       "severity_score": 34,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
-      "description": "Debris ​from ​a Russian drone sparked fires ​in ‌central ⁠Kyiv ‌on Wednesday, ⁠the mayor said, ​following loud explosions. Thick black smoke billowed over the city’s opera house, a treasured landmark in the historic Old Town. Russia ‌has been attacking ‌Kyiv ​with jet-powered drones throughout the day, ​with ​at ​least four ​people killed, officials said. FRANCE 24's Gulliver Cragg reports from Kyiv, Ukraine.",
-      "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv",
-      "published": "Wed, 02 Dec 2026 15:50:42 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 33,
       "severity_level": "Critical"
     },
     {
@@ -293,6 +283,16 @@
       "severity_level": "Critical"
     },
     {
+      "title": "Fort Hood attacker Nidal Hasan asks US Supreme Court to halt execution",
+      "description": "Hasan files emergency request after federal appeals court earlier allowed military to go ahead with execution.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 01:45:39 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 20,
+      "severity_level": "Critical"
+    },
+    {
       "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
       "description": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
@@ -341,16 +341,6 @@
       "type": "rss",
       "severity_score": 20,
       "severity_level": "Critical"
-    },
-    {
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "published": "Tue, 01 Dec 2026 01:21:51 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High"
     },
     {
       "title": "Army review says 'every effort' was made to prevent casualties in fatal Iranian drone strike; troops cite gaps",
@@ -543,11 +533,31 @@
       "severity_level": "High"
     },
     {
+      "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issue rare joint call after NSA warning.",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 07:04:45 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High"
+    },
+    {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
       "description": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
       "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
       "published": "Mon, 10 Apr 2023 12:22:59 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High"
+    },
+    {
+      "title": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+      "description": "Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to Odesa. Both countries have stepped up their air strikes on one another as battlefield advances grow more difficult.",
+      "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+      "published": "Thu, 03 Dec 2026 07:02:53 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High"
@@ -698,16 +708,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 11:26:40 GMT",
       "source": "BBC News",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
-      "description": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 00:15:55 +0000",
-      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -1053,6 +1053,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "description": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+      "published": "Thu, 03 Dec 2026 01:55:46 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
       "description": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
       "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
@@ -1078,16 +1088,6 @@
       "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
       "published": "Tue, 01 Dec 2026 05:38:36 -0500",
       "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
-      "description": "The pope said he was particularly close to Palestinian Christian communities after two churches were hit by arson. In a rare move, the Israeli military has dismantled some settler outposts.",
-      "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Wed, 2 Dec 2026 12:18:00 GMT",
-      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1483,6 +1483,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "India: Rajya Sabha to vote on delimitation after fiery late-night debate",
+      "description": "Proceedings have commenced in the Rajya Sabha for a second day ahead of a vote on bills seeking to expand India's parliament. DW has the latest.",
+      "url": "https://www.dw.com/en/india-rajya-sabha-to-vote-on-delimitation-after-fiery-late-night-debate/live-80125171?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Thu, 3 Dec 2026 06:57:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
       "title": "Over 100 feared dead on migrant boat off Mauritania",
       "description": "In tonight's edition, more than 100 people are thought to have died in another migrant boat incident off the coast of Mauritania. Also, the latest finding of a report looking at governance says that although some aspects of the quality of life of countries on the continent are up, there have been sharp declines in the rule of law. And in Uganda, tributes have been pouring in after the news that Ugandan musician Jose Chameleone had died.",
       "url": "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
@@ -1627,16 +1637,6 @@
       "description": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
       "published": "Thu, 03 Dec 2026 04:31:51 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "US appeals court clears the way for Nidal Hasan’s execution",
-      "description": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 01:45:39 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2013,8 +2013,8 @@
       "severity_level": "Low"
     },
     {
-      "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
-      "description": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Hasan’s lawyers said they would appeal to the Supreme Court, leaving uncertainty over whether the execution could proceed as planned on Thursday.",
+      "title": "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling",
+      "description": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. The US Army said late Wednesday that Hasan would be executed by firing squad on Saturday.",
       "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
       "published": "Thu, 03 Dec 2026 02:15:18 GMT",
       "source": "France24",
