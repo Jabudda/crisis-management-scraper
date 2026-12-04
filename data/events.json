@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T08:34:53.233483Z",
+  "last_updated": "2026-12-04T09:09:27.218938Z",
   "event_count": 227,
   "events": [
     {
@@ -200,6 +200,16 @@
       "source": "France24",
       "type": "rss",
       "severity_score": 22,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Five reported dead in serious incident at Russian nuclear centre",
+      "description": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 09:00:43 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 21,
       "severity_level": "Critical"
     },
     {
@@ -533,6 +543,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Incident at Russian nuclear site leaves several dead, authorities say",
+      "description": "Details are scarce, but the incident reportedly occurred during routine work. The Russian nuclear research center in Sarov said there was no danger to the environment or public.",
+      "url": "https://www.dw.com/en/incident-at-russian-nuclear-site-leaves-several-dead-authorities-say/a-80138476?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 08:55:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
       "title": "African leaders push to end reliance on outside money",
       "description": "Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.",
       "url": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-xml-mrss",
@@ -688,6 +708,16 @@
       "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 14:52:17 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+      "description": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living as Israeli bombing continues.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 06:14:51 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 11,
       "severity_level": "High"
@@ -853,16 +883,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Record-breaking El Nino to last through March 2027",
-      "description": "This year's El Nino, on track to be the strongest since 1950, takes place in a world where higher temperatures and drought conditions have reshaped people's lives, economy and the planet.",
-      "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 3 Dec 2026 12:25:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
       "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
       "description": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
@@ -907,16 +927,6 @@
       "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
       "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 04:38:48 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "description": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 14:20:47 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1643,16 +1653,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "description": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 06:14:51 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
       "description": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
       "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
@@ -1826,7 +1826,7 @@
       "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
       "description": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-      "published": "2026-12-04T07:49:30.897Z",
+      "published": "2026-12-04T08:43:30.037Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
