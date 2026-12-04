@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T23:07:30.867814Z",
+  "last_updated": "2026-12-04T23:34:46.106469Z",
   "event_count": 231,
   "events": [
     {
@@ -1123,16 +1123,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "US judge says Kennedy Center can close in bump for Trump",
-      "description": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 18:53:21 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
       "description": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
       "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
@@ -1218,6 +1208,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 21:14:42 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "description": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 23:02:12 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1403,16 +1403,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Faced with overcrowded prisons, Europe is releasing inmates early",
-      "description": "Overcrowded prisons are forcing countries across Europe to release inmates before the end of their sentences. But the decision has raised concerns about public safety, victims' rights and the risk of re-offending.",
-      "url": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 09:09:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
       "title": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
       "description": "Iran’s Islamic Revolutionary Guard Corps (IRGC) is using Starlink terminals within its military ranks, FRANCE 24 can confirm, based on a photograph published by Iranian social media accounts close to the IRGC. The image challenges recent denials by Elon Musk’s Starlink of reports of Iranian military use of its satellite internet service.",
       "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
@@ -1498,6 +1488,16 @@
       "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
       "published": "Fri, 04 Dec 2026 11:21:45 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
+      "description": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
+      "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 23:02:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low"
@@ -2013,8 +2013,18 @@
       "severity_level": "Low"
     },
     {
+      "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
+      "description": "Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.",
+      "url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 23:22:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
-      "description": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\" DW has more.",
+      "description": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\"",
       "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 4 Dec 2026 18:02:00 GMT",
       "source": "Deutsche Welle",
@@ -2057,16 +2067,6 @@
       "description": "Walt Disney was born 125 years ago and died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.",
       "url": "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 4 Dec 2026 13:00:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Germany news: Few retailers expect strong Christmas sales",
-      "description": "German retailers are gloomy at the prospect of Christmas business, with electronics and clothing sellers especially despondent. Booksellers, however, are more upbeat.",
-      "url": "https://www.dw.com/en/germany-news-few-retailers-expect-strong-christmas-sales/live-80138929?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 09:57:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
