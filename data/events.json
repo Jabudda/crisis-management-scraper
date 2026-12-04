@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:35:23.369574Z",
+  "last_updated": "2026-12-04T18:10:01.207127Z",
   "event_count": 229,
   "events": [
     {
@@ -58,6 +58,16 @@
       "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
       "published": "Fri, 04 Dec 2026 16:31:46 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 35,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+      "description": "Russia's Emergency Ministry says five people died in a fire at the Sarov nuclear research center, with radiation levels reported normal and no threat.",
+      "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+      "published": "Fri, 04 Dec 2026 12:53:29 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 35,
       "severity_level": "Critical"
@@ -160,16 +170,6 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 26,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "description": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-      "published": "Thu, 03 Dec 2026 06:44:42 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 25,
       "severity_level": "Critical"
     },
     {
@@ -313,16 +313,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 14:55:41 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High"
-    },
-    {
       "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
       "description": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral. Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados national hero Rihanna had gathered for the opening of the 60-hectare (147-acre) ancestral memorial . The identities of the enslaved African men, women and children buried there had been lost, but centuries after their deaths they were finally being recognised and honoured. Continue reading...",
       "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
@@ -398,16 +388,6 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
       "published": "Fri, 04 Dec 2026 07:00:38 GMT",
       "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High"
-    },
-    {
-      "title": "France 24 at 20: Reporter James Andre shares his most memorable moment",
-      "description": "To mark France 24's 20th anniversary, senior reporter James Andre shares one of his most memorable moments - searching for a missing wedding ring in the midst of a war zone.",
-      "url": "https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment",
-      "published": "Fri, 04 Dec 2026 14:49:37 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High"
@@ -563,7 +543,7 @@
       "severity_level": "High"
     },
     {
-      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
       "description": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
       "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 12:38:40 +0000",
@@ -623,6 +603,16 @@
       "severity_level": "High"
     },
     {
+      "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
+      "description": "Cellphone video of the Brooklyn D train beating that left chef Jie Cai \"Jacky\" Liang on life support is fueling calls for a hate crime investigation.",
+      "url": "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma",
+      "published": "Fri, 04 Dec 2026 12:52:47 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
       "title": "Killing in AOC’s ‘red-light' district: Furious locals accuse Dem leaders of turning blind eye to crime",
       "description": "Furious residents demand answers from Rep. Alexandria Ocasio-Cortez and Mayor Zohran Mamdani after a deadly Roosevelt Avenue shooting left one man dead.",
       "url": "https://www.foxnews.com/us/killing-aoc-red-light-district-furious-locals-accuse-dem-leaders-turning-blind-eye-crime",
@@ -647,16 +637,6 @@
       "description": "Two U.S. Army soldiers were killed in a noncombat vehicle rollover in Jordan, U.S. Army Central says, as the Army investigates the deadly crash.",
       "url": "https://www.foxnews.com/world/two-us-army-soldiers-killed-deadly-noncombat-vehicle-rollover-deployed-jordan",
       "published": "Thu, 03 Dec 2026 20:12:08 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
-      "description": "The United Kingdom summoned Russia's top diplomat after a Kyiv strike damaged the British ambassador's residence, as Moscow warned diplomats to leave.",
-      "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
-      "published": "Tue, 01 Dec 2026 16:28:28 -0500",
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 12,
@@ -973,11 +953,11 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
-      "description": "Western allies are meeting in Paris to tighten the noose on Russia's war economy. The European Commission has disbursed nearly €1.8 billion to Ukraine. Follow DW.",
-      "url": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 12:21:00 GMT",
-      "source": "Deutsche Welle",
+      "title": "France deports Swedish climate academic Andreas Malm over October 7 comments",
+      "description": "France on Friday deported Swedish climate academic Andreas Malm over comments seen as praising the October 7 Hamas attacks on Israel. The pro-Palestinian activist, arrested in Paris on Thursday, was also barred from entering the UK last month.",
+      "url": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
+      "published": "Fri, 04 Dec 2026 17:53:33 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1053,16 +1033,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Montana college student mauled by bear faces lifelong ‘uphill battle,’ family says",
-      "description": "Dawson Hoaglin underwent reconstructive surgery after a Montana bear attack near Gardiner, with family saying his facial trauma was too severe to repair.",
-      "url": "https://www.foxnews.com/us/montana-college-student-mauled-bear-faces-lifelong-uphill-battle-family-says",
-      "published": "Thu, 03 Dec 2026 12:11:08 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
       "description": "Maj. Gen. Jasper Jeffers III warns the Gaza mission is \"incredibly risky\" as up to 500 troops arrive within 60 days under President Donald Trump's plan.",
       "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
@@ -1100,6 +1070,16 @@
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 7,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+      "description": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 18:00:30 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 6,
       "severity_level": "Medium"
     },
     {
@@ -1180,6 +1160,16 @@
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 17:01:21 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
       "severity_level": "Medium"
     },
     {
@@ -1293,16 +1283,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
-      "description": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
-      "url": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 12:16:58 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low"
-    },
-    {
       "title": "Not only is Lake Powell's water level plummeting because of drought, its total capacity is shrinking, too",
       "description": "Lake Powell, the second-largest human-made reservoir in the US, has lost nearly 7% of its potential storage capacity since 1963, when Glen Canyon Dam was built, a new report shows.",
       "url": "https://www.cnn.com/2022/03/21/us/lake-powell-capacity-shrinking-drought-climate/index.html",
@@ -1358,6 +1338,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 09:59:28 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Israeli army kills at least four people near southern Syria buffer zone",
+      "description": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 17:37:57 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
@@ -1533,30 +1523,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Wall Street to launch all-night share trading",
-      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:26:00 GMT",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 17:30:48 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 04:22:31 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 01:41:18 GMT",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 14:05:34 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1573,6 +1553,26 @@
       "severity_level": "Low"
     },
     {
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 13:37:02 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Wall Street to launch all-night share trading",
+      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 13:26:00 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
@@ -1583,10 +1583,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:37:02 GMT",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 01:41:18 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1607,16 +1607,6 @@
       "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
       "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 13:51:18 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "description": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 05:10:30 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1717,16 +1707,6 @@
       "description": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
       "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 13:05:17 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
-      "description": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
-      "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 12:15:52 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1956,7 +1936,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-12-04T07:30:55.682Z",
+      "published": "2026-12-04T17:40:37.946Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1983,11 +1963,41 @@
       "severity_level": "Low"
     },
     {
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "published": "Fri, 04 Dec 2026 12:45:22 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
       "description": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
       "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
       "published": "Thu, 03 Dec 2026 12:34:54 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
+      "description": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\" DW has more.",
+      "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 18:02:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Cuba: Plane drops 'independence' leaflets over Havana",
+      "description": "The pamphlets, entitled \"The Declaration of Independence of the Cuban People,\" called for freedom of expression, religious freedom and a free press. Shortly after, a military jet flew over Havana.",
+      "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 17:38:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -2037,16 +2047,6 @@
       "description": "The wheels are turning to expand India's parliament and to increase the number of women in office. But Modi's electoral reform project faces scrutiny over \"political gains.\"",
       "url": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 4 Dec 2026 06:59:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
-      "description": "The disgraced comedian was jailed last month for over 10 years after being found guilty of rape and sexual assault.",
-      "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 04:54:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
