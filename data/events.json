@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:35:41.183753Z",
+  "last_updated": "2026-12-05T13:07:11.328023Z",
   "event_count": 232,
   "events": [
     {
@@ -100,6 +100,26 @@
       "source": "BBC News",
       "type": "rss",
       "severity_score": 31,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
+      "description": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authorities",
+      "url": "https://abcnews.com/International/wireStory/video-drone-bombing-offers-glimpse-modern-criminal-warfare-138683468",
+      "published": "Sat, 05 Dec 2026 01:59:02 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 30,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+      "description": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
+      "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Sat, 5 Dec 2026 12:46:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 29,
       "severity_level": "Critical"
     },
     {
@@ -363,6 +383,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
+      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member",
+      "url": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
+      "published": "Sat, 05 Dec 2026 05:49:14 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High"
+    },
+    {
       "title": "Gaza: Suspected meningitis cases quadruple",
       "description": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
@@ -413,6 +443,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+      "description": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people",
+      "url": "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
+      "published": "Fri, 04 Dec 2026 21:41:00 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High"
+    },
+    {
       "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
       "description": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
@@ -428,6 +468,16 @@
       "url": "https://www.france24.com/en/ice-officer-shoots-man-in-texas-in-latest-crackdown-on-immigration",
       "published": "Sat, 05 Dec 2026 11:52:31 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High"
+    },
+    {
+      "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him",
+      "description": "Ukrainian soldier Oleksandr “Sasha” Pylypets lost both eyes, both hands and much of his face in a Russian drone attack last fall",
+      "url": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
+      "published": "Sat, 05 Dec 2026 01:51:45 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High"
@@ -468,6 +518,16 @@
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 12:07:15 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "description": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 12:31:31 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -643,16 +703,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Massive fire engulfs St. Louis warehouse in US",
-      "description": "Massive fire engulfs St. Louis warehouse in US",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-      "published": "Sat, 05 Dec 2026 07:31:48 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
       "description": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
@@ -697,16 +747,6 @@
       "description": "Saudi Arabia and Houthi rebels have traded strikes, escalating tensions in the region",
       "url": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
       "published": "Sat, 05 Dec 2026 07:25:57 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
-      "description": "Police in Indonesia say the death toll from unrest in Indonesia’s Papua region has risen to 62",
-      "url": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
-      "published": "Fri, 04 Dec 2026 13:22:45 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
@@ -827,16 +867,6 @@
       "description": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 5 Dec 2026 00:33:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 10,
-      "severity_level": "High"
-    },
-    {
-      "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-      "description": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
-      "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 17:30:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 10,
@@ -1013,6 +1043,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+      "description": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 12:44:30 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
       "description": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
       "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
@@ -1083,20 +1123,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Congo's rebel violence rages on a year after Trump said he ended it",
-      "description": "Fighting rages on in eastern Congo despite a peace deal signed a year ago",
-      "url": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519",
-      "published": "Fri, 04 Dec 2026 10:47:41 -0500",
+      "title": "British spy chief warns of AI peril and cyber disruption ahead",
+      "description": "Britain's spy chief warns that the dangers of artificial intelligence are real and could lead to widespread cyber disruption",
+      "url": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880",
+      "published": "Sat, 05 Dec 2026 07:07:47 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
     },
     {
-      "title": "British spy chief warns of AI peril and cyber disruption ahead",
-      "description": "Britain's spy chief warns that the dangers of artificial intelligence are real and could lead to widespread cyber disruption",
-      "url": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880",
-      "published": "Sat, 05 Dec 2026 07:07:47 -0500",
+      "title": "Congo's rebel violence rages on a year after Trump said he ended it",
+      "description": "Fighting rages on in eastern Congo despite a peace deal signed a year ago",
+      "url": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519",
+      "published": "Fri, 04 Dec 2026 10:47:41 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1263,13 +1303,13 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Joshua Wong appeals his 10-year prison term in Hong Kong national security case",
-      "description": "Hong Kong pro-democracy activist Joshua Wong is appealing the 10-year prison sentence he received for his second conviction under a national security law",
-      "url": "https://abcnews.com/International/wireStory/joshua-wong-appeals-10-year-prison-term-hong-138655460",
-      "published": "Fri, 04 Dec 2026 02:59:13 -0500",
-      "source": "ABC News International",
+      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+      "description": "Shortage of vaccines and medication worsens Influenza outbreak.",
+      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 12:50:14 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
-      "severity_score": 6,
+      "severity_score": 5,
       "severity_level": "Medium"
     },
     {
@@ -1463,26 +1503,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "UN expresses concern as Kosovo expels two of its officials over security claims",
-      "description": "The United Nations has expressed concern over Kosovo's expulsion of two of its officials",
-      "url": "https://abcnews.com/International/wireStory/expresses-concern-kosovo-expels-officials-security-claims-138658719",
-      "published": "Fri, 04 Dec 2026 13:22:47 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
-      "description": "Riley Gaines doubled down on questioning Rep. Ilhan Omar's citizenship on \"Fox & Friends,\" citing reported probes into Omar's immigration records.",
-      "url": "https://www.foxnews.com/us/ilhan-omar-riley-gaines-feud-citizenship-viral-clash-arent-even-american",
-      "published": "Thu, 03 Dec 2026 19:23:20 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
       "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
       "description": "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens recruited into the Russian military under the guise of civilian jobs, reports say.",
       "url": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
@@ -1663,6 +1683,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+      "description": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points.",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 12:57:04 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "‘The public needs to know which voting records are AI’",
       "description": "‘The public needs to know which voting records are AI’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
@@ -1717,36 +1747,6 @@
       "description": "Follow updates with live build-up and team news coverage before our text commentary stream as Cole Palmer headlines.",
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/5/chelsea-vs-liverpool-live-premier-league?traffic_source=rss",
       "published": "Sat, 05 Dec 2026 09:32:43 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-      "description": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-      "published": "Sat, 05 Dec 2026 08:17:15 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-      "description": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-      "published": "Sat, 05 Dec 2026 08:01:58 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-      "description": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-      "published": "Sat, 05 Dec 2026 06:59:57 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2163,16 +2163,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
-      "description": "Visitors can now explore one of ancient Rome’s largest reservoirs after a major restoration",
-      "url": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
-      "published": "Fri, 04 Dec 2026 11:42:05 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Bright purple fences in South Africa fuel a growing push against disability stigma",
       "description": "In Orange Farm, South Africa, families are painting their homes purple to challenge stigma against people with disabilities",
       "url": "https://abcnews.com/International/wireStory/bright-purple-fences-south-africa-fuel-growing-push-138681465",
@@ -2193,20 +2183,30 @@
       "severity_level": "Low"
     },
     {
-      "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
-      "description": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup",
-      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
-      "published": "Fri, 04 Dec 2026 10:49:01 -0500",
+      "title": "Planes drops leaflets over Havana calling for free elections",
+      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
+      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
-      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
-      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
+      "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
+      "description": "Visitors can now explore one of ancient Rome’s largest reservoirs after a major restoration",
+      "url": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
+      "published": "Fri, 04 Dec 2026 11:42:05 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
+      "description": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup",
+      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
+      "published": "Fri, 04 Dec 2026 10:49:01 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2223,30 +2223,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
-      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
+      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
+      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-      "description": "A tragic chapter of history is closing as the remains of six Indigenous people from French Guiana and Suriname are finally returning home after 134 years",
-      "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
-      "published": "Fri, 04 Dec 2026 02:23:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Planes drops leaflets over Havana calling for free elections",
-      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
-      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
+      "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
+      "description": "Top diplomats from across Europe are meeting in Paris to intensify action against Russia's shadow fleet",
+      "url": "https://abcnews.com/International/wireStory/european-leaders-meet-paris-aim-russias-shadow-fleet-138659217",
+      "published": "Fri, 04 Dec 2026 06:35:34 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2268,6 +2258,16 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
       "published": "Thu, 03 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Nidal Hasan’s firing squad execution set for Saturday after latest appeal is denied",
+      "description": "The firing squad execution of Fort Hood shooter Nidal Hasan is set for 2 p.m. ET Saturday after a judge denied his latest attempt to appeal.",
+      "url": "https://www.foxnews.com/us/nidal-hasan-firing-squad-execution-set-saturday-latest-appeal-denied",
+      "published": "Sat, 05 Dec 2026 07:38:14 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
