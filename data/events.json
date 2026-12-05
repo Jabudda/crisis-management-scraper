@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T04:09:09.734331Z",
+  "last_updated": "2026-12-05T04:34:27.404169Z",
   "event_count": 232,
   "events": [
     {
@@ -158,6 +158,16 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 21:12:19 +0000",
       "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 25,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+      "description": "US president says he invited as many as 15 world leaders from ‘very important countries’ Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110 kilometres away. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "published": "Sat, 05 Dec 2026 04:23:36 GMT",
+      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 25,
       "severity_level": "Critical"
@@ -530,6 +540,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "description": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 04:16:28 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
       "severity_level": "High"
     },
     {
@@ -1163,16 +1183,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-      "description": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email , free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing pricing games with something as important as the food on your table – pushing those tactics beyond competitive marketing into unlawful conduct. After Friday’s federal court ruling against Woolworths’ “Prices Dropped” promotion and an earlier judgment over Coles’ “Down Down” campaign, both chains have now been formally found to have misled the very customers they are meant to serve. Jonathan Barrett is Guardian Australia’s business editor Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-      "published": "Fri, 04 Dec 2026 05:42:14 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
       "description": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
@@ -1723,16 +1733,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "description": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2134,7 +2134,7 @@
     },
     {
       "title": "US fighter jet goes down over Strait of Hormuz",
-      "description": "A US fighter jet has gone down over the Strait of Hormuz.",
+      "description": "A US fighter jet has gone down over the Strait of Hormuz during a routine patrol.",
       "url": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
       "published": "Fri, 04 Dec 2026 00:01:00 +0000",
       "source": "Sky News World",
