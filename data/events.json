@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T00:21:20.147251Z",
+  "last_updated": "2026-12-05T00:46:51.344337Z",
   "event_count": 232,
   "events": [
     {
@@ -93,16 +93,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Indonesia: Over 60 killed in Papua region riots",
-      "description": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia.",
-      "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 11:11:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 33,
-      "severity_level": "Critical"
-    },
-    {
       "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
       "description": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
@@ -140,6 +130,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 28,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv",
+      "description": "Russian attacks have damaged ports and transport infrastructure across Ukraine, including a strike on a bus station that killed six people and wounded 12",
+      "url": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
+      "published": "Wed, 02 Dec 2026 07:26:22 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 26,
       "severity_level": "Critical"
     },
     {
@@ -383,6 +383,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+      "description": "Saudi-led coalition says it intercepted a ballistic missile fired by Houthi rebels towards the Saudi capital, Riyadh.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High"
+    },
+    {
       "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
       "description": "Hottest temperature recorded by early evening Friday was at Morawa, north of Perth, at 44.9C Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast Calls to triple zero in New South Wales are expected to leap by 25% in 24 hours on Friday as nearly all mainland states swelter through a heatwave, with some places breaking their December heat record and temperatures climbing higher than 41C in parts of Sydney. Forecasters issued a heatwave warning for all mainland states excluding Victoria on Friday, with conditions to ease across the weekend. NSW Ambulance anticipated it would receive up to 5,000 calls throughout the day, up from 4,000 on Wednesday and Thursday, which was already above average. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
@@ -438,16 +448,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 21:00:52 GMT",
       "source": "BBC News",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "description": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 20:05:19 +0000",
-      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -723,6 +723,16 @@
       "severity_level": "High"
     },
     {
+      "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+      "description": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+      "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Sat, 5 Dec 2026 00:33:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High"
+    },
+    {
       "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
       "description": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
       "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-xml-mrss",
@@ -738,6 +748,16 @@
       "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
       "published": "Fri, 04 Dec 2026 16:25:01 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High"
+    },
+    {
+      "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
+      "description": "China-linked hackers likely breached CIA, FBI and USDA networks using Artex, an AI framework that automates cyberattacks in minutes, per reports.",
+      "url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report",
+      "published": "Fri, 04 Dec 2026 19:23:40 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High"
@@ -1533,16 +1553,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Bruised hearts and resignation as residents of Senegalese town await survivors of deadly shipwreck",
-      "description": "Cheikh Amadou Sarr managed to dissuade his son twice from taking the sea route from Senegal to Spain, a voyage so dangerous it’s been dubbed “Barcelona or die.”",
-      "url": "https://abcnews.com/International/wireStory/bruised-hearts-resignation-residents-senegalese-town-await-survivors-138657454",
-      "published": "Fri, 04 Dec 2026 01:57:29 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low"
-    },
-    {
       "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
       "description": "Surveillance video captured two armed suspects forcing a Cooper City, Florida, couple to open their home at gunpoint before stealing $2,000 in cash.",
       "url": "https://www.foxnews.com/us/brazen-florida-home-invasion-caught-camera-armed-men-make-thousands",
@@ -1876,7 +1886,7 @@
       "title": "M 6.4 - Fiji region",
       "description": "PAGER - GREEN ShakeMap - II Time 2026-12-04 22:15:57 UTC 2026-12-04 22:15:57 UTC at epicenter Location 21.925°S 179.589°W Depth 575.30 km (357.48 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
-      "published": "2026-12-04T22:40:27.648Z",
+      "published": "2026-12-05T00:23:24.654Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2143,16 +2153,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Planes drops leaflets over Havana calling for free elections",
-      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
-      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
       "description": "Visitors can now explore one of ancient Rome’s largest reservoirs after a major restoration",
       "url": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
@@ -2173,6 +2173,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
+      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
       "description": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president",
       "url": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
@@ -2183,10 +2193,30 @@
       "severity_level": "Low"
     },
     {
-      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
-      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
-      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
+      "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
+      "description": "A tragic chapter of history is closing as the remains of six Indigenous people from French Guiana and Suriname are finally returning home after 134 years",
+      "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
+      "published": "Fri, 04 Dec 2026 02:23:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
+      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
+      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Planes drops leaflets over Havana calling for free elections",
+      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
+      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2207,26 +2237,6 @@
       "description": "Philippine Vice President Sara Duterte has taken the witness stand in her impeachment trial",
       "url": "https://abcnews.com/International/wireStory/philippine-vice-president-testifies-impeachment-trial-charge-unexplained-138657273",
       "published": "Fri, 04 Dec 2026 02:54:55 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
-      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-      "description": "A tragic chapter of history is closing as the remains of six Indigenous people from French Guiana and Suriname are finally returning home after 134 years",
-      "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
-      "published": "Fri, 04 Dec 2026 02:23:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2257,16 +2267,6 @@
       "description": "Charter captain Brock Horner's Peace River conviction could cost him his Coast Guard credential, Florida Guides Association President Dylan Hubbard says.",
       "url": "https://www.foxnews.com/us/florida-charter-boat-captain-faces-coast-guard-license-fallout-viral-boat-confrontation-felony-verdict",
       "published": "Thu, 03 Dec 2026 19:59:42 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "WHAT DO YOU THINK? Sender of new Nancy Guthrie note claims to have ‘significant information’",
-      "description": "No description available.",
-      "url": "https://www.foxnews.com/us/what-do-you-think-sender-new-nancy-guthrie-note-claims-have-significant-information",
-      "published": "Thu, 03 Dec 2026 13:17:28 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 1,
