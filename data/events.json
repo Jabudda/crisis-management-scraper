@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:10:00.405195Z",
+  "last_updated": "2026-12-07T18:35:45.122695Z",
   "event_count": 224,
   "events": [
     {
@@ -90,16 +90,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 33,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-      "description": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 14:09:42 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 31,
       "severity_level": "Critical"
     },
     {
@@ -328,6 +318,16 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
       "published": "Fri, 04 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High"
+    },
+    {
+      "title": "Massachusetts officials break up alleged ‘fight club’ with hundreds in attendance",
+      "description": "Abington firefighters found a square fight ring, chairs and lighting inside a Massachusetts warehouse packed with spectators before evacuation.",
+      "url": "https://www.foxnews.com/us/massachusetts-officials-break-up-alleged-fight-club-hundreds-attendance",
+      "published": "Mon, 07 Dec 2026 13:19:24 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High"
@@ -610,16 +610,6 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-      "description": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 14:13:15 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 11,
       "severity_level": "High"
     },
     {
@@ -1103,16 +1093,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
-      "description": "Off-duty NYPD Officer Kerry Virgilio allegedly drove drunk from a holiday party in New York City, leaving a pedestrian in a medically induced coma with brain bleed.",
-      "url": "https://www.foxnews.com/us/off-duty-police-officer-charged-dwi-boozy-holiday-party-ends-crash-victim-coma",
-      "published": "Sun, 06 Dec 2026 08:00:49 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
       "description": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
       "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
@@ -1538,6 +1518,26 @@
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 17:18:09 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+      "description": "The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
+      "published": "Mon, 07 Dec 2026 18:18:48 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
+      "description": "Cleveland Guardians reliever Emmanuel Clase convicted over rigging of bets on baseball pitches.",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss",
+      "published": "Mon, 07 Dec 2026 18:10:09 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
