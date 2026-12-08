@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T02:11:39.301321Z",
+  "last_updated": "2026-12-08T02:35:48.306355Z",
   "event_count": 224,
   "events": [
     {
@@ -123,16 +123,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
-      "description": "Drone warfare caused an estimated 9,000 fatalities in Africa in the past year, with Sudan's SAF and RSF conflict driving the deadly surge, experts warn.",
-      "url": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa",
-      "published": "Fri, 04 Dec 2026 15:46:28 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 26,
-      "severity_level": "Critical"
-    },
-    {
       "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
       "description": "Many schools and faculties in Serbia canceled classes on Monday after icy weather over the weekend caused hundreds of traffic accidents and filled emergency wards throughout the Balkan country",
       "url": "https://abcnews.com/International/wireStory/ice-shuts-schools-serbia-cold-snap-grips-southeastern-138720257",
@@ -200,6 +190,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 21,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "description": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "published": "Tue, 08 Dec 2026 02:14:29 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 20,
       "severity_level": "Critical"
     },
     {
@@ -483,8 +483,8 @@
       "severity_level": "High"
     },
     {
-      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-      "description": "Iran's top diplomat calls for a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "description": "Comments come as Iran urges a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
       "published": "Tue, 08 Dec 2026 00:00:00 +0000",
       "source": "Al Jazeera",
@@ -643,6 +643,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Nepal returns remains of 10 flood victims to families after DNA matches",
+      "description": "Nepalese authorities have returned the remains of 10 victims of the devastating August floods to their families for funerals",
+      "url": "https://abcnews.com/International/wireStory/nepal-returns-remains-10-flood-victims-families-after-138701054",
+      "published": "Mon, 07 Dec 2026 01:50:15 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
       "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
       "description": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
@@ -693,16 +703,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
-      "description": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 20:01:14 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
       "title": "The surreal facades of America's strip clubs",
       "description": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer François Prost was looking for something altogether different during his recent road trip across America: strip clubs.",
       "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
@@ -738,16 +738,6 @@
       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261207-did-the-taliban-really-replace-afghan-women-s-names-with-goats-and-cows",
       "published": "Mon, 07 Dec 2026 20:21:10 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "A man dressed as Santa takes on a marathon piano playing challenge to break world record",
-      "description": "British musician Alan Gregory is attempting to break a world record by playing the piano for 144 hours while dressed as Santa Claus",
-      "url": "https://abcnews.com/International/wireStory/man-dressed-santa-takes-marathon-piano-playing-challenge-138703291",
-      "published": "Sun, 06 Dec 2026 12:10:57 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -1018,6 +1008,16 @@
       "url": "https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital",
       "published": "Mon, 07 Dec 2026 00:54:31 -0500",
       "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+      "description": "Transnet Port Terminals began restoring operations at Durban's five container terminals after a cyberattack shut down South Africa's busiest port.",
+      "url": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
+      "published": "Mon, 07 Dec 2026 21:26:11 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1314,7 +1314,7 @@
     },
     {
       "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "description": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant has been accused of spying for China’s Ministry of State Security by allegedly compiling information on Australian leaders and hiring a private investigator. The man, a 40-year-old Australian citizen, allegedly compiled dossiers using open source information on senior religious leaders, Australian high office holders and government officials, and pro-democracy Hong Kong activists. Continue reading...",
+      "description": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant has been accused of spying for China’s ministry of state security by allegedly compiling information on Australian leaders and hiring a private investigator. The man, a 40-year-old Australian citizen, allegedly compiled dossiers using open source information on senior religious leaders, Australian high office holders and government officials, and pro-democracy Hong Kong activists. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
       "published": "Tue, 08 Dec 2026 01:44:14 GMT",
       "source": "The Guardian World",
@@ -1603,6 +1603,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "The Nigerian girls filming their way back to school",
+      "description": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "published": "Tue, 08 Dec 2026 01:52:11 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
       "description": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
       "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
@@ -1647,16 +1657,6 @@
       "description": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
       "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
       "published": "Mon, 07 Dec 2026 20:37:28 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Trial begins for US soldier in Maduro betting scandal",
-      "description": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
-      "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 20:00:21 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1796,7 +1796,7 @@
       "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
       "description": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-      "published": "2026-12-08T01:27:46.632Z",
+      "published": "2026-12-08T02:34:04.878Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
