@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T03:42:12.533738Z",
+  "last_updated": "2026-12-09T04:11:20.362547Z",
   "event_count": 224,
   "events": [
     {
@@ -228,6 +228,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 16:56:50 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High"
+    },
+    {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "description": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 02:02:32 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High"
@@ -673,16 +683,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-      "description": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 02:02:32 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
       "description": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
@@ -748,6 +748,16 @@
       "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
       "published": "Tue, 22 Mar 2022 16:43:47 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "Nigeria allows states to form own police forces amid rising attacks",
+      "description": "Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.",
+      "url": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Wed, 9 Dec 2026 03:46:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 11,
       "severity_level": "High"
@@ -888,16 +898,6 @@
       "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
       "published": "Tue, 08 Dec 2026 16:46:39 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Australia's federal police arrest a man they accuse of compiling spy dossiers for China",
-      "description": "Australian authorities have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security",
-      "url": "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889",
-      "published": "Tue, 08 Dec 2026 04:06:14 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -1193,16 +1193,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "description": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-      "published": "Tue, 08 Dec 2026 12:06:25 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Prolific comic book artist and filmmaker Frank Miller dies at 69",
       "description": "Comic book artist and filmmaker Frank Miller has died at the age of 69, his brother said in a statement on Tuesday. Miller was a lifelong comics fan with hundreds of illustrations credits with Marvel and DC Comics including for “Wolverine,” “The Amazing Spider-Man,” “Daredevil” and “Ronin\".",
       "url": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69",
@@ -1363,20 +1353,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
-      "description": "Kenya’s High Court on Tuesday nullified a multimillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution",
-      "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
-      "published": "Tue, 08 Dec 2026 05:58:29 -0500",
+      "title": "Cuba calls on US to prevent unauthorized incursions into its airspace",
+      "description": "Cuba demands the United States enforce aviation regulations after a pilot flew over Havana, dropping leaflets calling for free elections and other rights",
+      "url": "https://abcnews.com/International/wireStory/cuba-calls-us-prevent-unauthorized-incursions-airspace-138763864",
+      "published": "Tue, 08 Dec 2026 15:46:13 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low"
     },
     {
-      "title": "Cuba calls on US to prevent unauthorized incursions into its airspace",
-      "description": "Cuba demands the United States enforce aviation regulations after a pilot flew over Havana, dropping leaflets calling for free elections and other rights",
-      "url": "https://abcnews.com/International/wireStory/cuba-calls-us-prevent-unauthorized-incursions-airspace-138763864",
-      "published": "Tue, 08 Dec 2026 15:46:13 -0500",
+      "title": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
+      "description": "Kenya’s High Court on Tuesday nullified a multimillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution",
+      "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
+      "published": "Tue, 08 Dec 2026 05:58:29 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
@@ -1843,6 +1833,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
+      "description": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Alan Jones’s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued. The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+      "published": "Wed, 09 Dec 2026 03:51:07 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
       "description": "ShakeMap - IV DYFI? - IV Time 2026-12-07 22:58:49 UTC 2026-12-07 22:58:49 UTC at epicenter Location 33.840°N 118.498°W Depth 11.16 km (6.93 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
@@ -1963,16 +1963,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "India news: Bangladesh claims Indian drones violated its airspace",
-      "description": "Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was \"unacceptable.\"",
-      "url": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Tue, 8 Dec 2026 04:45:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
       "description": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jensen Huang had an affair. Shuzei \"Sam\" Shao is charged with colluding with two other previously-charged men to violate US export controls. But first, the French government has once again put its survival on the line to force through a budget bill.",
       "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
@@ -2063,6 +2053,26 @@
       "severity_level": "Low"
     },
     {
+      "title": "For Jewish teens in Singapore, Hanukkah is time to connect and keep traditions alive",
+      "description": "Jewish teenagers across Asia are helping keep their religious and cultural traditions alive by organizing Hanukkah celebrations for their peers",
+      "url": "https://abcnews.com/International/wireStory/jewish-teens-singapore-hanukkah-time-connect-traditions-alive-138771206",
+      "published": "Tue, 08 Dec 2026 21:09:11 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Pope opens Christmas season with annual visit to Rome's Piazza di Spagna",
+      "description": "Pope Leo XIV has officially opened the Christmas season",
+      "url": "https://abcnews.com/International/wireStory/pope-opens-christmas-season-annual-visit-romes-piazza-138760793",
+      "published": "Tue, 08 Dec 2026 15:48:23 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Ulrich Siegmund at 36 is the face of the German far-right's historic victory",
       "description": "Ulrich Siegmund, a charismatic 36-year-old, has led the far-right Alternative for Germany party to its biggest victory yet",
       "url": "https://abcnews.com/International/wireStory/ulrich-siegmund-36-face-german-rights-historic-victory-138756864",
@@ -2083,30 +2093,20 @@
       "severity_level": "Low"
     },
     {
+      "title": "Zimbabwe hails return of ancestral human remains from UK as an 'important milestone'",
+      "description": "Zimbabwe has received the ancestral remains of 12 people from the United Kingdom, marking a significant step in Africa's efforts to reclaim cultural heritage taken during colonial rule",
+      "url": "https://abcnews.com/International/wireStory/zimbabwe-hails-return-ancestral-human-remains-uk-important-138754289",
+      "published": "Tue, 08 Dec 2026 09:52:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
       "description": "Testimony has begun in the trial of an Australian man accused of killing a 17-year-old girl in Thailand",
       "url": "https://abcnews.com/International/wireStory/testimony-begins-thailand-trial-australian-accused-killing-17-138747590",
       "published": "Tue, 08 Dec 2026 05:58:27 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Pope opens Christmas season with annual visit to Rome's Piazza di Spagna",
-      "description": "Pope Leo XIV has officially opened the Christmas season",
-      "url": "https://abcnews.com/International/wireStory/pope-opens-christmas-season-annual-visit-romes-piazza-138760793",
-      "published": "Tue, 08 Dec 2026 15:48:23 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "For Jewish teens in Singapore, Hanukkah is time to connect and keep traditions alive",
-      "description": "Jewish teenagers across Asia are helping keep their religious and cultural traditions alive by organizing Hanukkah celebrations for their peers",
-      "url": "https://abcnews.com/International/wireStory/jewish-teens-singapore-hanukkah-time-connect-traditions-alive-138771206",
-      "published": "Tue, 08 Dec 2026 21:09:11 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
