@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T10:37:39.510688Z",
+  "last_updated": "2026-12-10T11:09:30.935326Z",
   "event_count": 222,
   "events": [
     {
@@ -23,16 +23,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 06:07:39 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 46,
-      "severity_level": "Critical"
-    },
-    {
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
@@ -50,6 +40,16 @@
       "source": "France24",
       "type": "rss",
       "severity_score": 43,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 06:07:39 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 39,
       "severity_level": "Critical"
     },
     {
@@ -253,16 +253,6 @@
       "severity_level": "High"
     },
     {
-      "title": "A far-right party will lead a German state for the first time since the Nazi era",
-      "description": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
-      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-      "published": "Tue, 08 Dec 2026 07:29:28 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High"
-    },
-    {
       "title": "Far-right party to govern German state for first time since Second World War",
       "description": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis.",
       "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
@@ -353,6 +343,16 @@
       "severity_level": "High"
     },
     {
+      "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
+      "description": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war.",
+      "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
+      "published": "Thu, 10 Dec 2026 06:00:11 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High"
+    },
+    {
       "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
       "description": "IAEA chief Rafael Grossi says inspectors have lost continuity of knowledge on Iran's enriched uranium, with Qatar and Pakistan mediating talks with Trump.",
       "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
@@ -378,16 +378,6 @@
       "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 10 Dec 2026 10:25:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High"
-    },
-    {
-      "title": "Hundreds flee critical crossroads as forces intensify attack on gangs",
-      "description": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area",
-      "url": "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
-      "published": "Wed, 09 Dec 2026 14:14:28 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High"
@@ -513,6 +503,16 @@
       "severity_level": "High"
     },
     {
+      "title": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
+      "description": "Growing use of artificial intelligence (AI) heralds a new age of warfare that will transform how conflicts are waged, French President Emmanuel Macron said Thursday in a speech marking the 150th anniversary of the École de Guerre, a training school for top officers in Paris.",
+      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+      "published": "Thu, 10 Dec 2026 09:22:48 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
       "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
       "description": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
       "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
@@ -608,6 +608,16 @@
       "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
       "published": "Wed, 09 Dec 2026 11:06:00 +0000",
       "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
+      "title": "North Korea turns to crowdfunding for warship construction program",
+      "description": "North Korea’s state media has reported that it's running a smartphone-based donation program to raise various state funds, though it’s supposed to be a tax-free socialist nation",
+      "url": "https://abcnews.com/International/wireStory/north-korea-turns-crowdfunding-warship-construction-program-138781361",
+      "published": "Wed, 09 Dec 2026 07:48:18 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 13,
       "severity_level": "High"
@@ -763,6 +773,16 @@
       "severity_level": "High"
     },
     {
+      "title": "UK says Iranian state actors likely carried out July cyberattack",
+      "description": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
+      "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+      "published": "Wed, 09 Dec 2026 06:30:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
       "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
       "description": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
@@ -770,6 +790,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "EU states agree deal to fast-track military movement across Europe",
+      "description": "The move to speed up military responses comes amid growing concern over Russian threats to the European continent.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 10:33:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 10,
       "severity_level": "High"
     },
     {
@@ -798,6 +828,16 @@
       "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
       "published": "Wed, 09 Dec 2026 21:50:39 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High"
+    },
+    {
+      "title": "Why Indonesia's treason probe shakes the country's political establishment",
+      "description": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration",
+      "url": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
+      "published": "Wed, 09 Dec 2026 09:30:11 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High"
@@ -853,20 +893,10 @@
       "severity_level": "Medium"
     },
     {
-      "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region",
-      "description": "Thousands have fled their homes after deadly riots swept across Indonesia’s restive Papua region in early December, killing at least 62 people and displacing more than 11,100",
-      "url": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
-      "published": "Thu, 10 Dec 2026 02:18:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
-      "description": "The excitement of young female footballers in Brazil ahead of Friday's Women's World Cup draw adds to the evidence that the sport is growing in Latin America’s powerhouse and could get a massive boost in next year’s tournament",
-      "url": "https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979",
-      "published": "Thu, 10 Dec 2026 02:13:56 -0500",
+      "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died",
+      "description": "An apparent shooting has occurred at a dental clinic in the western Japanese city of Hiroshima, and two men were found dead",
+      "url": "https://abcnews.com/International/wireStory/japanese-police-investigating-shooting-dental-clinic-hiroshima-2-138775581",
+      "published": "Wed, 09 Dec 2026 02:29:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -918,6 +948,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 14:14:29 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "description": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 10:35:26 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1077,6 +1117,26 @@
       "description": "Dutch police say they are investigating the possibility that a fire in a hydrogen pipeline in Rotterdam's port area may have been started deliberately",
       "url": "https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708",
       "published": "Wed, 09 Dec 2026 16:12:32 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+      "description": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow",
+      "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+      "published": "Wed, 09 Dec 2026 06:18:57 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+      "description": "North Korea has launched multiple short-range ballistic missiles toward the sea, according to South Korea's military",
+      "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+      "published": "Wed, 09 Dec 2026 05:58:33 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1263,6 +1323,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Netanyahu set to be ousted as Israeli prime minister",
+      "description": "Benjamin Netanyahu, Israel's longest-serving prime minister, is expected to be replaced when the country's parliament votes to approve Gadi Eisenkot's minority coalition government.",
+      "url": "https://news.sky.com/story/benjamin-netanyahu-set-to-be-ousted-as-prime-minister-in-israeli-parliament-vote-13622182",
+      "published": "Thu, 10 Dec 2026 07:25:00 +0000",
+      "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
       "description": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier",
       "url": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
@@ -1338,16 +1408,6 @@
       "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
       "published": "Wed, 09 Dec 2026 08:58:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-      "description": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
-      "url": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
-      "published": "Wed, 09 Dec 2026 12:48:33 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1473,6 +1533,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+      "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
+      "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+      "published": "Wed, 09 Dec 2026 06:30:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
       "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
       "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
@@ -1553,21 +1623,21 @@
       "severity_level": "Low"
     },
     {
-      "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
-      "description": "Convicted murderer Jessica Lancini escaped Haren prison in Belgium by swapping clothes with her 15-year-old daughter during a family visit, police said.",
-      "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
-      "published": "Mon, 07 Dec 2026 21:53:54 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
       "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
       "description": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
       "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
       "published": "Sun, 20 Mar 2022 07:01:50 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low"
+    },
+    {
+      "title": "What to know about Israel's new government",
+      "description": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time, following the historic elections in October.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "published": "Thu, 10 Dec 2026 04:44:44 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low"
@@ -1687,26 +1757,6 @@
       "description": "Joshua will walk first at Cardiff's Principality Stadium and then wait for 'Gypsy King' Fury on Saturday at 01:00 GMT.",
       "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
       "published": "Thu, 10 Dec 2026 06:20:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Is Lebanon’s political system reaching breaking point?",
-      "description": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:24:44 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-      "description": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:06:15 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1983,16 +2033,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Macron to give 'strategic address' marking anniversary of French military academy",
-      "description": "French President Emmanuel Macron will spell out a long-term vision for France's defence in the age of artificial intelligence and drones on Thursday in a speech at the École de Guerre in central Paris, marking 150 years since the military academy's founding.",
-      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-      "published": "Thu, 10 Dec 2026 09:22:48 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Live: Russia to bolster Kaliningrad defences, Putin tells year-end news conference",
       "description": "Russian President Vladimir Putin said Thursday that Moscow would bolster its military presence in Kaliningrad, its exclave bordering NATO members Poland and Lithuania, as he kicked off his marathon end-of-year news conference. It comes as US officials confirmed FBI Director Kash Patel had recently made an unannounced trip to Moscow. Follow our live coverage for the latest developments.",
       "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
@@ -2033,11 +2073,11 @@
       "severity_level": "Low"
     },
     {
-      "title": "Donald Trump's net worth falls to its lowest level this year",
-      "description": "Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.",
-      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
-      "published": "Wed, 09 Dec 2026 03:03:00 +0000",
-      "source": "Sky News World",
+      "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+      "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
+      "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
+      "published": "Thu, 10 Dec 2026 02:13:28 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -2053,50 +2093,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
-      "description": "Israel’s parliament is set to vote on a new government led by Gadi Eisenkot, ending Benjamin Netanyahu’s record run",
-      "url": "https://abcnews.com/International/wireStory/israels-parliament-set-vote-new-government-replace-netanyahu-138809228",
-      "published": "Thu, 10 Dec 2026 02:13:07 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
-      "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
-      "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
-      "published": "Thu, 10 Dec 2026 02:13:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi",
-      "description": "A senior Canadian official says Prime Minister Mark Carney will skip Indian Prime Minister Narendra Modi’s rally in Toronto, a senior official in Carney’s office said Wednesday",
-      "url": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880",
-      "published": "Wed, 09 Dec 2026 16:12:46 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Putin is set to hold his annual year-end news conference",
-      "description": "Russian President Vladimir Putin is set to hold his year-end news conference and call-in show",
-      "url": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
-      "published": "Thu, 10 Dec 2026 02:13:13 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
-      "description": "British prosecutors have charged influencer Andrew Tate with four new counts of sexual activity with a 15-year-old girl",
-      "url": "https://abcnews.com/International/wireStory/uk-prosecutors-charge-influencer-andrew-tate-4-new-138787491",
-      "published": "Wed, 09 Dec 2026 10:52:10 -0500",
+      "title": "System failures delay or cancel more than 100 domestic flights across Japan",
+      "description": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers",
+      "url": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
+      "published": "Wed, 09 Dec 2026 09:36:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
