@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T09:38:07.963963Z",
+  "last_updated": "2026-12-11T10:09:48.551143Z",
   "event_count": 223,
   "events": [
     {
@@ -30,6 +30,16 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 48,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+      "description": "Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist government in Israeli history. Eisenkot told a sometimes raucous parliament he would “heal the wounds” at home and abroad after years of turmoil. He must lead a country that is internally divided, embroiled in multiple conflicts and increasingly isolated globally over the wars unleashed by Hamas’ Oct. 7, 2023, attack. FRANCE 24's Noga Tarnopolsky reports from Jerusalem.",
+      "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+      "published": "Fri, 11 Dec 2026 10:04:47 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 42,
       "severity_level": "Critical"
     },
     {
@@ -73,6 +83,16 @@
       "severity_level": "Critical"
     },
     {
+      "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+      "description": "A car explosion in the heart of the Ukrainian capital on Friday killed four people dead, Kyiv's mayor said, adding that circumstances of the blast were under investigation. Russia conducted overnight missile and drone strikes in the Kyiv, Dnipro and Sumo regions as President Volodymyr Zelensky has called for air defence support. Follow our liveblog for the latest updates.",
+      "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+      "published": "Fri, 11 Dec 2026 03:57:03 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 31,
+      "severity_level": "Critical"
+    },
+    {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
@@ -90,16 +110,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 29,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-      "description": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 02:23:25 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 28,
       "severity_level": "Critical"
     },
     {
@@ -178,16 +188,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
       "published": "Thu, 10 Dec 2026 12:00:27 GMT",
       "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-      "description": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's government, with 12 lawmakers abstaining or absent. Eisenkot has promised to heal Israel's internal divisions and rehabilitate its international image. FRANCE 24's Noga Tarnopolsky reports from Jerusalem.",
-      "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-      "published": "Thu, 10 Dec 2026 20:54:44 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 21,
       "severity_level": "Critical"
@@ -343,21 +343,21 @@
       "severity_level": "High"
     },
     {
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "description": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-      "published": "Wed, 09 Dec 2026 03:40:12 -0500",
-      "source": "NPR World News",
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "description": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the Coriolis effect – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year. Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred during December was in 1890. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "published": "Fri, 11 Dec 2026 09:37:53 GMT",
+      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High"
     },
     {
-      "title": "How China's WTO membership changed global trade forever",
-      "description": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?",
-      "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 10 Dec 2026 10:25:00 GMT",
-      "source": "Deutsche Welle",
+      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "description": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+      "published": "Wed, 09 Dec 2026 03:40:12 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High"
@@ -463,6 +463,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+      "description": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "published": "Fri, 11 Dec 2026 09:31:48 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
       "title": "Syrians celebrate the anniversary of the fall of a dictator",
       "description": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
       "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
@@ -548,6 +558,16 @@
       "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
       "published": "Thu, 10 Dec 2026 00:01:12 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High"
+    },
+    {
+      "title": "French PM Lecornu set to survive no-confidence votes with far right support",
+      "description": "On Tuesday French PM Sebastien Lecornu rammed a social security bill through parliament by invoking Article 49.3 — a constitutional ‌mechanism enabling the government to force legislation through without a vote, unless lawmakers topple it ⁠via a no-confidence motion — triggering two such motions for Friday, tabled by the Socialists and the hard-left France Unbowed. Lecornu is likely to survive those votes, due shortly after 9 ​am, after securing costly support from the far-right National Rally, the single ‌largest party in parliament, led by presidential frontrunner Marine Le Pen. FRANCE 24's International Affairs Editor Kethevane Gorjestani tells us more.",
+      "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support",
+      "published": "Fri, 11 Dec 2026 10:05:58 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High"
@@ -673,16 +693,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
-      "description": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf claims he ordered commanders to target U.S. warships if they advanced during peace talks with JD Vance.",
-      "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
-      "published": "Tue, 08 Dec 2026 17:46:14 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
       "description": "Air pollution spiked to unhealthy levels around the world in 2021, according to a new report.",
       "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
@@ -734,20 +744,10 @@
     },
     {
       "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
-      "description": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The orphaned macaque became an internet sensation after posts showing him with a stuffed animal went viral.",
+      "description": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed animal went viral.",
       "url": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 11 Dec 2026 09:23:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 10,
-      "severity_level": "High"
-    },
-    {
-      "title": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-      "description": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Telegram channel close to the Iranian military, was deleted four hours later. While the photograph confirms the presence of Starlink equipment within Iran’s military ranks, it does not prove that it was used against US forces, as Vedika Bahl explains.",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-      "published": "Thu, 10 Dec 2026 20:40:32 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High"
@@ -813,20 +813,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
-      "description": "The Nigerian government has confirmed a large-scale data breach of its migration database",
-      "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
-      "published": "Fri, 11 Dec 2026 04:10:53 -0500",
-      "source": "ABC News International",
+      "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+      "description": "A Taliban ban on women delivering polio vaccines has \"serious implications\" for public health, said the World Health Organization (WHO), since female medical staff were essential for an immunisation drive in Afghanistan, where cases of the infectious disease are rising.",
+      "url": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk",
+      "published": "Fri, 11 Dec 2026 08:19:28 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
     },
     {
-      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-      "description": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics",
-      "url": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
-      "published": "Thu, 10 Dec 2026 11:11:30 -0500",
+      "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+      "description": "The Nigerian government has confirmed a large-scale data breach of its migration database",
+      "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
+      "published": "Fri, 11 Dec 2026 04:10:53 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -843,10 +843,10 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
-      "description": "The excitement of young female footballers in Brazil ahead of Friday's Women's World Cup draw adds to the evidence that the sport is growing in Latin America’s powerhouse and could get a massive boost in next year’s tournament",
-      "url": "https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979",
-      "published": "Thu, 10 Dec 2026 02:13:56 -0500",
+      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
+      "description": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics",
+      "url": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
+      "published": "Thu, 10 Dec 2026 11:11:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -878,6 +878,16 @@
       "url": "https://www.foxnews.com/us/missing-socialite-husband-very-stressed-went-er-lake-town-hunts-friends-neighbors-say",
       "published": "Wed, 09 Dec 2026 21:31:48 -0500",
       "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
+      "description": "With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her UN bid.",
+      "url": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
+      "published": "Fri, 11 Dec 2026 05:00:35 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -963,16 +973,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-      "description": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email , free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next year or so. But this does not mean that Jim Chalmers has failed. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
-      "published": "Fri, 11 Dec 2026 03:52:14 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "India searches for escaped tiger with drones, elephants and commandos",
       "description": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.",
       "url": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-xml-mrss",
@@ -988,16 +988,6 @@
       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 10 Dec 2026 21:01:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Live: French FM calls on China to help avoid Ukraine war escalation",
-      "description": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" of the Ukraine war. Russia hit Kyiv and Dnipro with 16 ballistic missiles on Thursday, said Ukrainian President Volodymyr Zelensky after a phone call with President Emmanuel Macron that resulted in a decision to hold a meeting of a ballistic missile defence coalition in Paris next week. Follow our liveblog for the latest updates.",
-      "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
-      "published": "Fri, 11 Dec 2026 03:57:03 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1053,6 +1043,26 @@
       "severity_level": "Medium"
     },
     {
+      "title": "French PM likely to survive confidence votes, then ram budget through parliament",
+      "description": "French Prime Minister Sebastien Lecornu ⁠is likely to ​survive two no-confidence votes on Friday, when he is also expected to ram his 2027 budget through parliament, ​exposing his weak minority government to renewed threats to its hold on power. Lecornu has been trying to steer the budget through a deeply divided parliament, where jockeying ahead of next April-May's presidential election has snuffed ​out any residual ‌spirit of cooperation. FRANCE 24's Antonia Kerrigan reports from the French parliament in Paris.",
+      "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+      "published": "Fri, 11 Dec 2026 10:06:49 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+      "description": "PRESS REVIEW – Friday, December 11: There is relief but also caution in the Israeli press after Gadi Eisenkot is sworn in as Israel's new prime minister. Also in the news: El Pais reports on the Mexican state of Michoacan, where cartels have evolved in two decades to become organised paramilitary groups. Meanwhile, greenhouse lights in one British town are mistaken for the Northern Lights. Finally, the press pay tribute to late singer Don McLean and his iconic song \"American Pie\".",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister",
+      "published": "Fri, 11 Dec 2026 09:58:54 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Parents challenge Massachusetts school district over 'holiday-free' decoration rule in classrooms",
       "description": "Parents challenged Monomoy Regional School District's holiday-free policy in Harwich, Massachusetts, citing student artwork bearing \"Merry Christmas.\"",
       "url": "https://www.foxnews.com/us/parents-challenge-massachusetts-school-district-holiday-free-decoration-rule-classrooms",
@@ -1060,16 +1070,6 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 7,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 04:22:31 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 6,
       "severity_level": "Medium"
     },
     {
@@ -1087,16 +1087,6 @@
       "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 19:28:58 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "description": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 22:12:55 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 6,
@@ -1197,16 +1187,6 @@
       "description": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compliance alone is not enough,\" Huang said in a statement prepared for a closed-door congressional intelligence hearing, announcing that Nvidia would introduce a new regime of physical inspections and monitoring of equipment locations while requiring cloud providers to identify end users and obtain necessary US export licenses. FRANCE 24's Sharon Gaffney speaks with Chee Meng Tan, Assistant Professor of Business Economics at the University of Nottingham, Malaysia.",
       "url": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
       "published": "Thu, 10 Dec 2026 22:13:24 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
-      "description": "Benjamin Netanyahu survived for three decades on and off at the top of Israeli politics, making him the country's longest serving prime minister. The eternal political survivor finally lost his bid to continue on Thursday, outmanoeuvred by a newcomer, former head of the IDF Gadi Eisenkot.",
-      "url": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
-      "published": "Thu, 10 Dec 2026 20:43:27 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 6,
@@ -1323,6 +1303,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+      "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
+      "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+      "published": "Wed, 09 Dec 2026 06:30:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
       "description": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
@@ -1340,6 +1330,16 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+      "description": "Kozo Tashima expresses concern for FIFA's future should president Gianni Infantino be re-elected in the March election.",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 09:21:52 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 3,
       "severity_level": "Low"
     },
     {
@@ -1383,6 +1383,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
+      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
       "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
       "description": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
       "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
@@ -1397,16 +1407,6 @@
       "description": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament",
       "url": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
       "published": "Fri, 11 Dec 2026 02:53:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
-      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
-      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
-      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1483,6 +1483,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 09:53:07 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
       "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
@@ -1543,7 +1553,17 @@
       "severity_level": "Low"
     },
     {
-      "title": "Watch: The woman erasing 250 tattoos from her body",
+      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 09:45:23 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
       "description": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
       "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 08:58:59 GMT",
@@ -1813,16 +1833,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-      "description": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled. The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-      "published": "Wed, 09 Dec 2026 04:31:29 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
       "description": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here A judge has been urged to find Alan Jones not guilty of indecently assaulting five men driven by “treachery and opportunism”. The former shock jock has pleaded not guilty to 21 charges of indecent assault and sexual touching between 2003 and 2020. Listen to the podcast Alan Jones on Trial Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
@@ -1836,7 +1846,7 @@
       "title": "M 5.2 - 8 km NNW of Minto, Alaska",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "published": "2026-12-11T09:32:28.289Z",
+      "published": "2026-12-11T10:01:51.222Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1878,6 +1888,16 @@
       "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
       "published": "Thu, 10 Dec 2026 07:19:15 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Significant surge in migration thorough Canary Islands: Frontex",
+      "description": "Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.",
+      "url": "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 11 Dec 2026 09:41:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -1953,18 +1973,8 @@
       "severity_level": "Low"
     },
     {
-      "title": "Afghan polio vaccine drive at risk as new ban hits women",
-      "description": "Women have been banned from delivering Afghanistan's polio vaccination drive, seven health workers told AFP this week, putting at risk a programme where cases of the infectious disease are rising.",
-      "url": "https://www.france24.com/en/live-news/20261211-afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women",
-      "published": "Fri, 11 Dec 2026 08:19:28 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "French clubs enjoy an unbeaten night in Europe",
-      "description": "All four French clubs involved in European competitions on Thursday remained unbeaten. In the Europa League, Marseille (24th) drew 1-1 with Celta Vigo. Lyon (18th) also shared the points with Union Saint-Gilloise (2-2), while Rennes (17th) came from behind to beat Dinamo Zagreb (2-1). In the Conference League, Monaco (top) fought back to earn a 2-2 draw at Brighton. The results have strengthened France’s position in fifth place in the UEFA rankings and extended its lead over Portugal.",
+      "description": "All four French clubs involved in European competitions on Thursday remained unbeaten. In the Europa League, Marseille (24th) drew 1-1 with Celta Vigo. Lyon (18th) also shared the points with Union Saint-Gilloise (2-2), while Rennes (17th) came from behind to beat Dinamo Zagreb (2-1). In the Conference League, Monaco (top) fought back to earn a 2-2 draw at Brighton. The results have strengthened France's position in fifth place in the UEFA rankings and extended its lead over Portugal.",
       "url": "https://www.france24.com/en/tv-shows/sports/20261211-french-clubs-enjoy-an-unbeaten-night-in-europe",
       "published": "Fri, 11 Dec 2026 08:12:09 GMT",
       "source": "France24",
@@ -1974,7 +1984,7 @@
     },
     {
       "title": "Escaped Indian tiger beats drones, elephants, tranquiliser to become internet sensation",
-      "description": "A tiger that escaped from an Indian zoo has eluded pursuers even after being hit by a tranquiliser dart, a senior conservation officer said Friday. The 12-year-old male feline, known as T37, broke out of his eclosure in southern India nearly a week ago. Authorities have deployed drones, surveillance cameras, elephants, sniffer dogs and baited cages – with no success so far.",
+      "description": "A tiger that escaped from an Indian zoo has eluded pursuers even after being hit by a tranquiliser dart, a senior conservation officer said on Friday. The 12-year-old male feline, known as T37, broke out of his eclosure in southern India nearly a week ago. Authorities have deployed drones, surveillance cameras, elephants, sniffer dogs and baited cages – with no success so far.",
       "url": "https://www.france24.com/en/asia-pacific/20261211-drones-darts-elephants-runaway-india-tiger-evades-capture",
       "published": "Fri, 11 Dec 2026 07:39:27 GMT",
       "source": "France24",
@@ -1983,17 +1993,7 @@
       "severity_level": "Low"
     },
     {
-      "title": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-      "description": "No description available.",
-      "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
-      "published": "Thu, 10 Dec 2026 20:16:13 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "UK 'urgently investigating' breach appearing to expose passports of royals and ex-PMs",
+      "title": "UK 'urgently investigating' breach appearing to expose passports of high-profile figures",
       "description": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
       "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
       "published": "Fri, 11 Dec 2026 04:06:00 +0000",
@@ -2053,10 +2053,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
-      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
-      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
-      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
+      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
+      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
+      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2073,16 +2073,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
       "description": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”",
       "url": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
@@ -2093,20 +2083,30 @@
       "severity_level": "Low"
     },
     {
-      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
-      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
-      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
-      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
+      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
+      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
-      "description": "Israel’s parliament is set to vote on a new government led by Gadi Eisenkot, ending Benjamin Netanyahu’s record run",
-      "url": "https://abcnews.com/International/wireStory/israels-parliament-set-vote-new-government-replace-netanyahu-138809228",
-      "published": "Thu, 10 Dec 2026 02:13:07 -0500",
+      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+      "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
+      "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
+      "published": "Thu, 10 Dec 2026 02:13:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
