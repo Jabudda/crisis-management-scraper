@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T17:08:32.843157Z",
-  "event_count": 203,
+  "last_updated": "2026-12-11T17:35:27.134270Z",
+  "event_count": 223,
   "events": [
     {
       "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
@@ -10,6 +10,16 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 54,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "'Life and death moment': International Criminal Court faces growing threats",
+      "description": "Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its independence. The Trump administration has announced sanctions targeting the court, raising concerns over its ability to operate. As calls grow for the European Union to step in and protect the ICC, FRANCE 24's Eve Jackson speaks to Rosa Freedman, Professor of Law, Conflict and Global Development at the University of Reading.",
+      "url": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
+      "published": "Fri, 11 Dec 2026 17:02:11 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 53,
       "severity_level": "Critical"
     },
     {
@@ -83,13 +93,23 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Ukraine: Kyiv car explosion kills several",
+      "title": "Ukrainian general among those killed in car blast in Kyiv",
       "description": "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.",
-      "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 11 Dec 2026 12:55:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 31,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+      "description": "Russia struck two buses in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said. The strikes came the same day a suspected Russian car bombing left four people in the Ukrainian capital Kyiv dead, among them senior military officials, according to Kyiv. Zelensky described the strike on the city bus as \"absolutely insane, savage.\" FRANCE 24's Gulliver Cragg reports.",
+      "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+      "published": "Fri, 11 Dec 2026 16:56:22 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 30,
       "severity_level": "Critical"
     },
     {
@@ -123,6 +143,16 @@
       "severity_level": "Critical"
     },
     {
+      "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
+      "description": "Russian forces have launched deadly strikes across Ukraine, including a major overnight barrage targeting the Kyiv region with ballistic missiles. Meanwhile, an explosion that set two cars ablaze in central Kyiv is being investigated as an act of terrorism by Ukrainian authorities. FRANCE 24'S Gulliver Cragg reports from Dnipro, Ukraine.",
+      "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv",
+      "published": "Fri, 11 Dec 2026 15:25:36 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 27,
+      "severity_level": "Critical"
+    },
+    {
       "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
       "description": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
@@ -130,6 +160,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 26,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "FRANCE 24's 20th anniversary: Reporting from New York City",
+      "description": "On December 6, FRANCE 24 celebrated 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mark the anniversary, we asked our journalists which events have left the deepest impression on them over the years. Here is what our New York correspondent, Jessica La Masurier, shares the moments that have shaped her career.",
+      "url": "https://www.france24.com/en/video/20261211-france-24-s-20th-anniversary-reporting-from-new-york-city",
+      "published": "Fri, 11 Dec 2026 16:54:17 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 25,
       "severity_level": "Critical"
     },
     {
@@ -168,6 +208,16 @@
       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
       "published": "Thu, 10 Dec 2026 12:00:27 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 21,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Fight against Haitian gangs causes hundreds to flee their homes",
+      "description": "Hundreds of residents of a municipality near Haiti's capital Port-au-Prince have fled in recent days as security forces go on the offensive against gangs that have long controlled the area, according to UN agencies and residents. Locals said gangs have terrorized Carrefour, cutting the town off from food supplies and water for a week and forcing residents to either stay locked in their homes or flee.",
+      "url": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
+      "published": "Fri, 11 Dec 2026 15:36:19 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 21,
       "severity_level": "Critical"
@@ -333,6 +383,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Punch the adorable monkey has died",
+      "description": "The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo.",
+      "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
+      "published": "Fri, 11 Dec 2026 16:54:32 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High"
+    },
+    {
       "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
       "description": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
@@ -360,6 +420,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 17,
+      "severity_level": "High"
+    },
+    {
+      "title": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
+      "description": "The man who stabbed author Salman Rushdie onstage at a western New York cultural center in 2022 will serve an additional 10 years in federal prison after his 25-year state sentence ends, a federal judge said Thursday. Before he was sentenced, Matar — an admirer of the Iran-backed militant group Hezbollah — told the judge he was being punished for exercising his freedom of speech.auth",
+      "url": "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time",
+      "published": "Fri, 11 Dec 2026 15:32:35 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 16,
       "severity_level": "High"
     },
     {
@@ -563,16 +633,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Deputies haul red-coated 'Bad Santa' from California chimney after pre-dawn burglary attempt goes sideways",
-      "description": "A man dubbed \"Bad Santa\" got wedged in a chimney before dawn Tuesday, and rope-hauling firefighters freed him before deputies found outstanding warrants.",
-      "url": "https://www.foxnews.com/us/deputies-haul-red-coated-bad-santa-from-california-chimney-after-pre-dawn-burglary-attempt-goes-sideways",
-      "published": "Wed, 09 Dec 2026 21:48:47 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
       "description": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if.",
       "url": "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones",
@@ -608,6 +668,16 @@
       "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
       "published": "Fri, 11 Dec 2026 11:48:18 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+      "description": "Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to China. The House Intelligence Committee's Republican chairman, Rick Crawford of Arkansas, said he was “disappointed” at Huang's inability to answer their questions during a nearly three-hour closed-door session. The ranking Democrat, Jim Himes of Connecticut, called the Nvidia situation a “counterintelligence catastrophe.”",
+      "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+      "published": "Fri, 11 Dec 2026 15:30:53 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 11,
       "severity_level": "High"
@@ -748,6 +818,16 @@
       "url": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 11 Dec 2026 10:33:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
+      "description": "Benjamin Netanyahu, one of the world's most polarising leaders, has managed to bulldoze his way to the top of Israeli politics repeatedly over three decades. Losing power again, he is unlikely to go far from the scene, although his path to another return could be more difficult this time. Netanyahu, 77, has already vowed to wage \"a daily battle\" against Eisenkot's government, calling on Israelis to demonstrate on Saturday evening to bring it down.",
+      "url": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
+      "published": "Fri, 11 Dec 2026 15:37:07 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -923,6 +1003,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Husband accused of murdering socialite used ‘imagination’ to help with serial killer novel, author wrote",
+      "description": "Garry Odom, 71, faces murder charges in Linda Beall's death, the Garland County sheriff said, seven years after he helped write a killer diver novel.",
+      "url": "https://www.foxnews.com/us/husband-accused-murdering-socialite-used-imagination-help-serial-killer-novel-author-wrote",
+      "published": "Fri, 11 Dec 2026 12:27:19 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Luigi Mangione thrown in solitary after alleged attempt to smuggle a flash drive, reports claim",
       "description": "Luigi Mangione was allegedly moved to a special housing unit at the Brooklyn federal jail after a reported flash drive smuggling attempt, reports say.",
       "url": "https://www.foxnews.com/us/luigi-mangione-thrown-solitary-alleged-attempt-smuggle-flash-drive-reports-claim",
@@ -1073,6 +1163,26 @@
       "severity_level": "Medium"
     },
     {
+      "title": "South Africa: Fate of refugees hangs in balance",
+      "description": "A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being liberated from the centre rest on one claim - they are seeking asylum in the country. The case, however, has sparked outrage in anti-immigration groups, who are calling on Pretoria to leave the Geneva Convention.",
+      "url": "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance",
+      "published": "Fri, 11 Dec 2026 17:11:08 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "In Moldova, unequal access to water is exacerbated by climate change",
+      "description": "In Moldova, efforts are underway to improve access to safe and running water, particularly in rural areas. In 2024, only 70 percent of households were connected to the public water system. By 2030, the government aims to provide 95 percent of the population with access to safe water. This target is also part of Moldova's EU accession strategy, which includes improving people's living conditions. Our correspondent Maria Gerth-Niculescu reports.",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
+      "published": "Fri, 11 Dec 2026 16:39:34 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
       "description": "Britain says it will block Eritreans from visiting the U.K. in its first blanket visa ban against a country",
       "url": "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
@@ -1098,6 +1208,16 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
       "published": "Fri, 11 Dec 2026 05:39:56 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
+      "description": "Four senior US senators on Friday said they ​are opening an investigation into US President Donald Trump's decision to use at ​least $300 ‌million from a legal settlement ⁠with TikTok to pay for the construction ‌of \"vanity projects\", including a proposed triumphal arch in Washington.",
+      "url": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
+      "published": "Fri, 11 Dec 2026 15:49:36 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1443,6 +1563,26 @@
       "severity_level": "Low"
     },
     {
+      "title": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+      "description": "Foreign Minister Sergey Lavrov argues that trusting the West has not worked for Russians.",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+      "description": "Hezbollah, government rhetoric suggests confrontation may happen as dispute over weapons, disarmament grows.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 16:57:34 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
       "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
@@ -1497,26 +1637,6 @@
       "description": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
       "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
       "published": "Fri, 11 Dec 2026 13:00:14 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
-      "description": "Much depends on how Israel's allies meet the moment, analysts say, as they expect little to change for Palestinians.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 12:39:36 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
-      "description": "Born to Moroccan Jewish immigrants, Eisenkot is the first prime minister of North African descent.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 12:07:58 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1666,7 +1786,7 @@
       "title": "M 5.2 - 8 km NNW of Minto, Alaska",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "published": "2026-12-11T16:55:44.097Z",
+      "published": "2026-12-11T17:23:35.516Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -1788,6 +1908,86 @@
       "url": "https://www.dw.com/en/significant-surge-in-migration-through-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 11 Dec 2026 09:41:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Iraq closes Kurdistan border crossings with Iran",
+      "description": "Iraq is shutting down border crossings with Iran and sealing off sections of their shared border. Baghdad says it is tackling illicit cross-border trafficking, but Tehran sees the closures as part of a US-driven effort to further tighten the noose around Iran.",
+      "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+      "published": "Fri, 11 Dec 2026 17:25:59 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
+      "description": "Big shifts are happening in Europe. Spain's parliamentary election clearly confirmed a swing to the right and the far right. Meanwhile, the French far right has signalled it wants to create a \"Europe of nations\" with like-minded political forces in Italy and in Spain. Next year, we might be witnessing a very different Europe, in which the traditional Franco-German \"engine\" of integration has ground to a halt.",
+      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
+      "published": "Fri, 11 Dec 2026 17:22:50 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+      "description": "Gadi Eisenkot's rise to power marks the end of Benjamin Netanyahu's long tenure as prime minister and the formation of a new Israeli government. But beyond their shared opposition to Netanyahu, what do the members of Eisenkot's coalition actually have in common? And will that be enough to govern effectively? FRANCE 24 spoke to Udi Sommer, Professor of Political Science at Tel Aviv University and founding head of the Barak Leadership Center.",
+      "url": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next",
+      "published": "Fri, 11 Dec 2026 16:58:28 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+      "description": "When it comes to the EU budget, there are two seemingly irreconcilable groups. On the one hand are the seven \"frugals\" – net payers into the EU budget who want to cut its overall size. On the other hand are the 17 \"friends of cohesion\", who say that the budget cuts currently on the table already go too far.",
+      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+      "published": "Fri, 11 Dec 2026 16:45:14 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
+      "description": "The spectacular curves of Frank Gehry's signature style are now part of the skyline on Saadiyat island in Abu Dhabi, as the emirate welcomes the newest branch of the Guggenheim. FRANCE 24's Eve Jackson takes us through this significant moment for Abu Dhabi's cultural landscape and tells us about the art and artists involved in this mammoth project.",
+      "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
+      "published": "Fri, 11 Dec 2026 15:55:14 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
+      "description": "Michel Bosio, the man who slapped French billionaire Vincent Bollore, said that he had no regrets over the slap and explained why he did it. Bosio will be tried at the Paris criminal court in June for “premeditated assault.”",
+      "url": "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9",
+      "published": "Fri, 11 Dec 2026 15:54:16 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
+      "description": "Hundreds of liberal Israelis danced and cracked open bottles of champagne on Thursday in Tel Aviv as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu, after he was ousted as prime minister. Netanyahu, who has been in and out of power for three decades, had governed since December 2022 with the far right. He left office on Thursday, weeks after elections, as new Prime Minister Gadi Eisenkot cobbled together a diverse coalition that includes both the left and right.",
+      "url": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
+      "published": "Fri, 11 Dec 2026 15:37:57 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Sword Napoleon carried into battle on his path to emperor sells for $3.4 million in Paris",
+      "description": "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction in Paris on Thursday, Sotheby’s said. The price of 3.155 million euros, including fees, was about a third less than the 4.8 million euros the saber fetched in 2007, when Countess Viviane de Witt bought it to keep it in the Bonaparte family.",
+      "url": "https://www.france24.com/en/video/20261211-sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris",
+      "published": "Fri, 11 Dec 2026 15:29:13 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
