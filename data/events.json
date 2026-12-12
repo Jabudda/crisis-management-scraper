@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T07:35:35.307836Z",
+  "last_updated": "2026-12-12T08:11:52.441199Z",
   "event_count": 222,
   "events": [
     {
@@ -183,11 +183,21 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Blast at Serbian explosives factory leaves many injured",
+      "title": "Hundreds injured after huge blast at Serbian explosives factory",
       "description": "Emergency officials have said there were \"many injured\" and fears of fatalities after a blast at an explosives factory. Hundreds of people sought medical treatment, according to local media.",
-      "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/hundreds-injured-after-huge-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 12 Dec 2026 06:40:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 23,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
+      "description": "A massive explosion at an explosives factory near Serbia's capital has caused multiple injuries and damaged homes",
+      "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+      "published": "Sat, 12 Dec 2026 02:54:25 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 23,
       "severity_level": "Critical"
@@ -207,16 +217,6 @@
       "description": "There have been no immediate reports of casualties from the incident in Baric, a southwestern suburb of the capital.",
       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
       "published": "Sat, 12 Dec 2026 06:51:55 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "description": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 00:12:08 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 22,
@@ -623,16 +623,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
-      "description": "A huge blast at an explosives factory about 50 miles from the Serbian capital has caused multiple injuries and forced evacuations",
-      "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-      "published": "Sat, 12 Dec 2026 01:45:47 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High"
-    },
-    {
       "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
       "description": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
       "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
@@ -678,6 +668,16 @@
       "url": "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss",
       "published": "Fri, 11 Dec 2026 19:57:54 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
+      "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+      "description": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military",
+      "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+      "published": "Thu, 10 Dec 2026 04:11:33 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -743,16 +743,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Moderate earthquake in Venezuela sends residents reeling from June quakes into the streets",
-      "description": "A moderate earthquake has shaken northern Venezuela, sending residents still reeling from a pair of destructive June quakes into the streets",
-      "url": "https://abcnews.com/International/wireStory/magnitude-43-earthquake-venezuela-sends-residents-reeling-june-138830405",
-      "published": "Thu, 10 Dec 2026 17:32:01 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High"
-    },
-    {
       "title": "Ryanair confirms data breach affecting 500,000 customers",
       "description": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
       "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
@@ -778,16 +768,6 @@
       "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 12 Dec 2026 03:45:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 10,
-      "severity_level": "High"
-    },
-    {
-      "title": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
-      "description": "A U.N. report says that opium poppy cultivation in Myanmar has reached a 21-year high",
-      "url": "https://abcnews.com/International/wireStory/myanmar-opium-poppy-cultivation-hits-21-year-high-138827174",
-      "published": "Thu, 10 Dec 2026 17:15:08 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High"
@@ -1063,20 +1043,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Zimbabwe gold mining accidents kill at least 7, with toll expected to rise",
-      "description": "At least seven gold miners have died in two separate mining incidents in Zimbabwe this week, according to authorities and state media",
-      "url": "https://abcnews.com/International/wireStory/zimbabwe-gold-mining-accidents-kill-7-toll-expected-138848470",
-      "published": "Fri, 11 Dec 2026 10:41:37 -0500",
+      "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+      "description": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged",
+      "url": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
+      "published": "Fri, 11 Dec 2026 10:24:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
     },
     {
-      "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
-      "description": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged",
-      "url": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
-      "published": "Fri, 11 Dec 2026 10:24:23 -0500",
+      "title": "Zimbabwe gold mining accidents kill at least 7, with toll expected to rise",
+      "description": "At least seven gold miners have died in two separate mining incidents in Zimbabwe this week, according to authorities and state media",
+      "url": "https://abcnews.com/International/wireStory/zimbabwe-gold-mining-accidents-kill-7-toll-expected-138848470",
+      "published": "Fri, 11 Dec 2026 10:41:37 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1188,6 +1168,16 @@
       "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 22:12:55 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "description": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 07:47:21 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium"
@@ -1373,6 +1363,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+      "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
+      "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+      "published": "Wed, 09 Dec 2026 06:30:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
       "description": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
@@ -1423,10 +1423,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
-      "description": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
-      "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
-      "published": "Fri, 11 Dec 2026 02:53:56 -0500",
+      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
+      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1443,10 +1443,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
-      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
-      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
-      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
+      "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
+      "description": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
+      "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
+      "published": "Fri, 11 Dec 2026 02:53:56 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1603,6 +1603,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+      "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 23:09:01 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
       "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
@@ -1627,16 +1637,6 @@
       "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
       "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 00:57:03 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "description": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 18:59:39 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1973,16 +1973,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Blast at explosives factory causes multiple injuries",
-      "description": "A blast at an explosives factory outside of Belgrade has caused multiple injuries and forced residents to evacuate.",
-      "url": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884",
-      "published": "Sat, 12 Dec 2026 06:08:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Passport hack has 'implications for British security', Andy Burnham says",
       "description": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
       "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
@@ -2013,41 +2003,11 @@
       "severity_level": "Low"
     },
     {
-      "title": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
-      "description": "Omar Alshogre, a Syrian human rights activist, recently returned to Syria for the first time since fleeing to Europe",
-      "url": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
-      "published": "Sat, 12 Dec 2026 00:28:50 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Guggenheim Abu Dhabi opens its doors after a nearly 20-year wait",
-      "description": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait",
-      "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
-      "published": "Fri, 11 Dec 2026 09:26:27 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
-      "description": "Pope Leo XIV has told religious superiors they must never exploit vows of obedience to manipulate or abuse members",
-      "url": "https://abcnews.com/International/wireStory/pope-tells-superiors-advantage-vows-obedience-abuse-manipulate-138842206",
-      "published": "Fri, 11 Dec 2026 09:25:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-      "description": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again",
-      "url": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
-      "published": "Fri, 11 Dec 2026 09:27:39 -0500",
-      "source": "ABC News International",
+      "title": "Donald Trump's net worth falls to its lowest level this year",
+      "description": "Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.",
+      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
+      "published": "Wed, 09 Dec 2026 03:03:00 +0000",
+      "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -2057,16 +2017,6 @@
       "description": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party",
       "url": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
       "published": "Fri, 11 Dec 2026 02:54:00 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
-      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
-      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
-      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2083,10 +2033,60 @@
       "severity_level": "Low"
     },
     {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
+      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+      "description": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again",
+      "url": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
+      "published": "Fri, 11 Dec 2026 09:27:39 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
+      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
+      "description": "Pope Leo XIV has told religious superiors they must never exploit vows of obedience to manipulate or abuse members",
+      "url": "https://abcnews.com/International/wireStory/pope-tells-superiors-advantage-vows-obedience-abuse-manipulate-138842206",
+      "published": "Fri, 11 Dec 2026 09:25:17 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Guggenheim Abu Dhabi opens its doors after a nearly 20-year wait",
+      "description": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait",
+      "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
+      "published": "Fri, 11 Dec 2026 09:26:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
+      "description": "Omar Alshogre, a Syrian human rights activist, recently returned to Syria for the first time since fleeing to Europe",
+      "url": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
+      "published": "Sat, 12 Dec 2026 00:28:50 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+      "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
+      "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
+      "published": "Thu, 10 Dec 2026 02:13:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
