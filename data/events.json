@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:10:26.666429Z",
+  "last_updated": "2026-12-12T18:38:33.386760Z",
   "event_count": 222,
   "events": [
     {
@@ -740,6 +740,16 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "description": "UK's cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 18:12:54 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 11,
       "severity_level": "High"
     },
     {
@@ -1554,9 +1564,9 @@
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
-      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "description": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 03:54:14 GMT",
+      "published": "Sat, 12 Dec 2026 18:35:31 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1717,16 +1727,6 @@
       "description": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
       "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
       "published": "Sat, 12 Dec 2026 13:51:50 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
-      "description": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
-      "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 13:25:42 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
