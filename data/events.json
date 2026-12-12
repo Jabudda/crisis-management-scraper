@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T10:34:42.197961Z",
+  "last_updated": "2026-12-12T11:07:45.925448Z",
   "event_count": 222,
   "events": [
     {
@@ -193,7 +193,7 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Serbia live: One killed, hundreds injured as blasts rock explosives factory",
+      "title": "Serbia live: Blasts tear through explosives factory, several killed",
       "description": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
       "published": "Sat, 12 Dec 2026 08:35:15 +0000",
@@ -290,6 +290,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 19,
+      "severity_level": "High"
+    },
+    {
+      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+      "description": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 10:42:58 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 18,
       "severity_level": "High"
     },
     {
@@ -703,16 +713,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Moderate earthquake in Venezuela sends residents reeling from June quakes into the streets",
-      "description": "A moderate earthquake has shaken northern Venezuela, sending residents still reeling from a pair of destructive June quakes into the streets",
-      "url": "https://abcnews.com/International/wireStory/magnitude-43-earthquake-venezuela-sends-residents-reeling-june-138830405",
-      "published": "Thu, 10 Dec 2026 17:32:01 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High"
-    },
-    {
       "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
       "description": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
@@ -728,16 +728,6 @@
       "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 12 Dec 2026 03:45:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 10,
-      "severity_level": "High"
-    },
-    {
-      "title": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
-      "description": "A U.N. report says that opium poppy cultivation in Myanmar has reached a 21-year high",
-      "url": "https://abcnews.com/International/wireStory/myanmar-opium-poppy-cultivation-hits-21-year-high-138827174",
-      "published": "Thu, 10 Dec 2026 17:15:08 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High"
@@ -777,16 +767,6 @@
       "description": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
       "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
       "published": "Sat, 12 Dec 2026 09:13:31 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "US agents search Shen Yun headquarters in New York",
-      "description": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 04:25:13 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 9,
@@ -873,6 +853,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Ethel Caterham, the world's oldest person, dies at 117",
+      "description": "British supercentenarian Ethel Caterham, the world’s oldest person, has died at 117",
+      "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417",
+      "published": "Sat, 12 Dec 2026 05:47:11 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
       "description": "The Nigerian government has confirmed a large-scale data breach of its migration database",
       "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
@@ -928,6 +918,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 23:43:05 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+      "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 10:40:43 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -997,6 +997,16 @@
       "description": "No description available.",
       "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
       "published": "Sat, 12 Dec 2026 08:50:08 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+      "description": "Punch, an orphaned baby monkey surviving the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch. His sudden death sparked scenes of mourning on Saturday as Punch lovers laid flowers and offerings including apples and bananas on tables in front of his enclosure.",
+      "url": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+      "published": "Sat, 12 Dec 2026 07:45:29 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 8,
@@ -1253,6 +1263,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+      "description": "Ukrainian President Volodymyr Zelenskyy said Saturday that he had again invited U.S. President Donald Trump to visit Ukraine",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666",
+      "published": "Sat, 12 Dec 2026 05:46:00 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Georgian animal activists protest new legislation to control stray dogs",
       "description": "Georgia's parliament has approved new animal welfare legislation, sparking protests from activists who say it will make it easier to euthanize stray dogs",
       "url": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119",
@@ -1438,6 +1458,16 @@
       "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
       "published": "Thu, 10 Dec 2026 04:44:44 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Tearful fans pray at Japanese zoo after Punch the orphaned monkey dies suddenly",
+      "description": "Dozens of fans gathered at the Ichikawa City Zoological and Botanical Gardens to mourn Punch, a beloved orphaned monkey who died at 16 months old",
+      "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
+      "published": "Sat, 12 Dec 2026 05:45:32 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low"
@@ -1647,16 +1677,6 @@
       "description": "Nearly nine years after fleeing to Belgium, the ex-Catalan president comes home as his party loses leverage in Madrid.",
       "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
       "published": "Sat, 12 Dec 2026 06:34:14 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "description": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 04:48:51 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1963,16 +1983,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
-      "description": "Big shifts are happening in Europe. Spain's parliamentary election clearly confirmed a swing to the right and the far right. Meanwhile, the French far right has signalled it wants to create a \"Europe of nations\" with like-minded political forces in Italy and in Spain. Next year, we might be witnessing a very different Europe, in which the traditional Franco-German \"engine\" of integration has ground to a halt.",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
-      "published": "Fri, 11 Dec 2026 17:22:50 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Passport hack has 'implications for British security', Andy Burnham says",
       "description": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
       "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
@@ -2077,16 +2087,6 @@
       "description": "Indonesian lawmakers are holding a special session to elect a new vice president",
       "url": "https://abcnews.com/International/wireStory/indonesias-parliament-chooses-new-vp-president-seeks-fend-138833519",
       "published": "Thu, 10 Dec 2026 20:40:29 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
