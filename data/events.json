@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T10:09:58.452024Z",
+  "last_updated": "2026-12-14T10:37:24.836504Z",
   "event_count": 223,
   "events": [
     {
@@ -30,6 +30,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 50,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+      "description": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China.",
+      "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+      "published": "Mon, 14 Dec 2026 05:15:09 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 48,
       "severity_level": "Critical"
     },
     {
@@ -143,8 +153,8 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-      "description": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+      "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+      "description": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
       "published": "Mon, 14 Dec 2026 01:46:24 -0500",
       "source": "NPR World News",
@@ -193,9 +203,9 @@
       "severity_level": "Critical"
     },
     {
-      "title": "India: Dozens feared trapped after deadly coal mine explosion",
+      "title": "Dozens feared trapped after deadly coal mine explosion in India",
       "description": "A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.",
-      "url": "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Mon, 14 Dec 2026 10:06:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
@@ -344,7 +354,7 @@
     },
     {
       "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "description": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "description": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
       "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 06:57:45 GMT",
       "source": "BBC News",
@@ -353,7 +363,7 @@
       "severity_level": "High"
     },
     {
-      "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
       "description": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
       "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
       "published": "Mon, 14 Dec 2026 09:53:22 +0000",
@@ -363,8 +373,8 @@
       "severity_level": "High"
     },
     {
-      "title": "Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks",
-      "description": "Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday is due to approve a state commission of inquiry into the security failures that preceded the Hamas-led October 7, 2023, attacks in Israel. Some 1,200 people were killed in the attacks, and more than 250 taken hostage.",
+      "title": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
+      "description": "Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday approved a state commission of inquiry into the security failures that preceded the Hamas-led October 7, 2023, attacks in Israel. Some 1,200 people were killed in the attacks, and more than 250 taken hostage.",
       "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
       "published": "Mon, 14 Dec 2026 07:04:34 GMT",
       "source": "France24",
@@ -458,16 +468,6 @@
       "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
       "published": "Sun, 13 Dec 2026 00:59:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High"
-    },
-    {
-      "title": "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
-      "description": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state",
-      "url": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-      "published": "Sun, 13 Dec 2026 04:33:54 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High"
@@ -573,20 +573,20 @@
       "severity_level": "High"
     },
     {
-      "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-      "description": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home",
-      "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
-      "published": "Mon, 14 Dec 2026 01:34:20 -0500",
+      "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+      "description": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine",
+      "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+      "published": "Mon, 14 Dec 2026 04:50:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
     },
     {
-      "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
-      "description": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine",
-      "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
-      "published": "Mon, 14 Dec 2026 04:50:30 -0500",
+      "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+      "description": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home",
+      "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
+      "published": "Mon, 14 Dec 2026 01:34:20 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 15,
@@ -673,6 +673,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Ligue 1: Marseille defeat Lyon and solidify their second-place standing",
+      "description": "Spurred on by a two-goal performance from Algerian international Amine Gouiri, a former Lyon player, Olympique de Marseille defeated Olympique Lyonnais 2-1 on the road on Sunday, closing out Matchday 14 of Ligue 1. OM sit in second place behind PSG, eight points behind the leader.",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261214-ligue-1-marseille-defeat-lyon-and-solidify-their-second-place-standing",
+      "published": "Mon, 14 Dec 2026 10:27:49 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High"
+    },
+    {
       "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\"",
       "description": "David Lisnard, the liberal mayor of Cannes shaking up the 2027 French presidential race, held his first major campaign rally in Lyon on Sunday, calling for a \"spirit of independence\" in front of 15,000 supporters. The right-wing candidate has emerged as a significant contender in an election race marked by bitter division between supporters of far-right frontrunner Marine Le Pen and the hard-left's Jean-Luc Mélenchon. France 24 International Affairs editor Andrew Hilliars tells us more.",
       "url": "https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness",
@@ -738,16 +748,6 @@
       "url": "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sun, 13 Dec 2026 17:22:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
-      "description": "A young girl and Holocaust survivors were among 15 people shot and killed when gunmen opened fire on a Jewish Hanukkah festival gathering on Australia's Bondi Beach one year ago on Monday.",
-      "url": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
-      "published": "Sun, 13 Dec 2026 16:05:24 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -1013,20 +1013,10 @@
       "severity_level": "Medium"
     },
     {
-      "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
-      "description": "With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her U.N. bid.",
-      "url": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
-      "published": "Fri, 11 Dec 2026 05:00:35 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
       "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 09:52:37 GMT",
+      "published": "Mon, 14 Dec 2026 10:30:41 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1144,7 +1134,7 @@
     },
     {
       "title": "Organ donation: Why Germany excludes potential donors",
-      "description": "In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives.",
+      "description": "In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it and are able to save more lives.",
       "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Mon, 14 Dec 2026 05:25:00 GMT",
       "source": "Deutsche Welle",
@@ -1163,7 +1153,7 @@
       "severity_level": "Medium"
     },
     {
-      "title": "UK accuses Russia of June cyberattack on British energy sector",
+      "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
       "description": "British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. \"Russian aggression doesn’t stop at Ukraine’s borders,\" he said.",
       "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
       "published": "Mon, 14 Dec 2026 08:05:14 GMT",
@@ -1403,7 +1393,7 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
       "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 09:15:49 GMT",
@@ -1508,6 +1498,16 @@
       "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
       "published": "Mon, 14 Dec 2026 05:00:27 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
+      "description": "Mexico and the United States are racing to reach an interim trade agreement to ease tensions caused by U.S. President Donald Trump’s tariff policies",
+      "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
+      "published": "Mon, 14 Dec 2026 05:33:14 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low"
@@ -2024,7 +2024,7 @@
     },
     {
       "title": "A leg-acy: Digging up William the Conqueror",
-      "description": "Name a famous date in British history and chances are you might say 1066: the Battle of Hastings. The story of William the Conqueror, or Guillaume le Conquérant, has been taught in classrooms for generations in the UK – as the king who changed England forever.",
+      "description": "Name a famous date in British history and the chances are you might say 1066: the Battle of Hastings. The story of William the Conqueror, or Guillaume le Conquérant, has been taught in classrooms for generations in the UK – as the king who changed England forever.",
       "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror",
       "published": "Sun, 13 Dec 2026 18:29:13 GMT",
       "source": "France24",
@@ -2063,10 +2063,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
-      "description": "France's Green party members have approved an electoral deal to support hard-leftist Jean-Luc Mélenchon in next year's presidential election",
-      "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277",
-      "published": "Sun, 13 Dec 2026 05:49:43 -0500",
+      "title": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade",
+      "description": "Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop",
+      "url": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
+      "published": "Mon, 14 Dec 2026 05:34:03 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2093,10 +2093,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Cambodia Supreme Court affirms defamation conviction with $1.5M damages for top opposition figure",
-      "description": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party",
-      "url": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
-      "published": "Fri, 11 Dec 2026 02:54:00 -0500",
+      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
+      "description": "France's Green party members have approved an electoral deal to support hard-leftist Jean-Luc Mélenchon in next year's presidential election",
+      "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277",
+      "published": "Sun, 13 Dec 2026 05:49:43 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
