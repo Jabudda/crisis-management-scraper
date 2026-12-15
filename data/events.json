@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T18:12:20.113911Z",
+  "last_updated": "2026-12-15T18:41:50.199516Z",
   "event_count": 222,
   "events": [
     {
@@ -428,6 +428,16 @@
       "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
       "published": "Sun, 13 Dec 2026 00:59:00 +0000",
       "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High"
+    },
+    {
+      "title": "Drone attack in southwestern Colombia injures at least 52",
+      "description": "A drone attack on the Colombian town of Inzá has injured at least 52 people",
+      "url": "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423",
+      "published": "Tue, 15 Dec 2026 13:08:37 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High"
@@ -1153,21 +1163,31 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Japanese court hands 'Luffy' robbery ringleader a death sentence",
-      "description": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies",
-      "url": "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
-      "published": "Mon, 14 Dec 2026 08:06:29 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Security Council LIVE: Syria’s fragile progress",
       "description": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
       "published": "Fri, 11 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Hochul announces $350M subway safety push, says Jacky Liang’s fatal beating motivated crackdown",
+      "description": "New York Gov. Kathy Hochul unveiled a $350 million plan to bring modern fare gates to 200 subway stations, citing Jacky Liang's fatal beating.",
+      "url": "https://www.foxnews.com/us/hochul-announces-350m-subway-safety-push-jacky-liang-fatal-beating-motivated-crackdown",
+      "published": "Tue, 15 Dec 2026 13:32:45 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Florida daycare operator, jail deputy husband charged after 20-pound pet raccoon kills 4-month-old girl",
+      "description": "A Florida sheriff says a 20-pound raccoon roamed freely inside a home daycare where a 4-month-old girl was attacked before dying at a hospital.",
+      "url": "https://www.foxnews.com/us/florida-daycare-operator-jail-deputy-husband-charged-after-20-pound-pet-raccoon-kills-4-month-old-girl",
+      "published": "Tue, 15 Dec 2026 13:27:22 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1383,16 +1403,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
-      "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
-      "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
-      "published": "Fri, 11 Dec 2026 21:07:09 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
       "title": "AfD premier plans office to organise 'remigration' from eastern German state",
       "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
       "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
@@ -1458,16 +1468,6 @@
       "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
       "published": "Tue, 15 Dec 2026 12:26:31 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low"
-    },
-    {
-      "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-      "description": "DHS and USCIS are probing how five men accused of sexual assaults on Vermont girls were vetted before entering the United States as refugee children.",
-      "url": "https://www.foxnews.com/us/african-refugees-burlington-vermont-face-possible-deportation-charges-involving-girls-young-12",
-      "published": "Mon, 14 Dec 2026 13:37:04 -0500",
-      "source": "Fox News US",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low"
@@ -1606,7 +1606,7 @@
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 17:45:32 GMT",
+      "published": "Tue, 15 Dec 2026 18:22:58 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2043,6 +2043,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "King Charles will invite Chinese premier to royal castle in Scotland, Burnham says",
+      "description": "British Prime Minister Andy Burnham has announced that King Charles III will invite Chinese Premier Li Qiang to Balmoral Castle in January",
+      "url": "https://abcnews.com/International/wireStory/king-charles-invite-chinese-premier-royal-castle-scotland-138945025",
+      "published": "Tue, 15 Dec 2026 13:08:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
       "description": "European Commission President Ursula von der Leyen plans to visit Serbia later this week",
       "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
@@ -2103,16 +2113,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "BP agrees to sell its North Sea operations for $3.6 billion",
-      "description": "Energy giant BP has announced it is ending its oil and gas operations in the North Sea after more than six decades",
-      "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575",
-      "published": "Mon, 14 Dec 2026 06:54:20 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "MICHAEL RUIZ: Lindsay Clancy sets sights on ex-husband's phone and questions early police work",
       "description": "Lindsay Clancy's attorney seeks Patrick Clancy's phone records and questions whether Duxbury police canvassed for video before her second murder trial.",
       "url": "https://www.foxnews.com/us/michael-ruiz-lindsay-clancy-sets-sights-ex-husbands-phone-questions-early-police-work",
@@ -2153,11 +2153,11 @@
       "severity_level": "Low"
     },
     {
-      "title": "MICHAEL RUIZ: Luigi Mangione followed CEO night before assassination, prosecutors say",
-      "description": "Prosecutors say Luigi Mangione stalked UnitedHealthcare CEO Brian Thompson the night before the ambush, urging a judge to sentence him to life in prison.",
-      "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-followed-ceo-night-before-assassination-prosecutors-say",
-      "published": "Mon, 14 Dec 2026 11:59:54 -0500",
-      "source": "Fox News US",
+      "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
+      "description": "Javier Milei skipped the Falkland Islands dispute in his G20 Summit opening speech, but an ally says Argentina's claim to the islands is top of mind.",
+      "url": "https://www.foxnews.com/world/argentina-president-keeps-cards-close-chest-g20-summit-amid-200-year-uk-territory-dispute",
+      "published": "Tue, 15 Dec 2026 13:38:44 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
