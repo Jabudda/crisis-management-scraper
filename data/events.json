@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T07:11:30.424454Z",
+  "last_updated": "2026-12-15T07:39:25.149346Z",
   "event_count": 222,
   "events": [
     {
@@ -140,6 +140,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 29,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+      "description": "A powerful explosion at an underground coal mine in India’s eastern state of West Bengal has killed two people and left at least 53 workers trapped",
+      "url": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
+      "published": "Tue, 15 Dec 2026 02:09:52 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 28,
       "severity_level": "Critical"
     },
     {
@@ -364,7 +374,7 @@
     },
     {
       "title": "Tafe and Legal Aid in NSW latest victims of cyber-attacks as hacking crisis continues",
-      "description": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Get our breaking news email , free app or daily news podcast Legal Aid and Tafe in New South Wales are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. On Tuesday afternoon, a spokesperson for the NSW attorney general, Michael Daley, said the government was “responding to a cyber security incident that may have involved unauthorised access” to information from Legal Aid, which provides free legal services to people on low incomes. Continue reading...",
+      "description": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Legal Aid and Tafe in New South Wales are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. On Tuesday afternoon, a spokesperson for the NSW attorney general, Michael Daley, said the government was “responding to a cyber security incident that may have involved unauthorised access” to information from Legal Aid, which provides free legal services to people on low incomes. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
       "published": "Tue, 15 Dec 2026 06:50:02 GMT",
       "source": "The Guardian World",
@@ -563,16 +573,6 @@
       "severity_level": "High"
     },
     {
-      "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-      "description": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 01:00:39 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High"
-    },
-    {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
       "description": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
       "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
@@ -754,7 +754,7 @@
     },
     {
       "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
-      "description": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email , free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concerns to disrupt work sites, Victoria’s Big Build inquiry has heard. Victoria police assistant commissioner Mark Galliott gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
+      "description": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email , free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concerns to disrupt work sites, Victoria’s Big Build inquiry has heard. Victoria police assistant commissioner, Mark Galliott, gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
       "published": "Tue, 15 Dec 2026 06:34:15 GMT",
       "source": "The Guardian World",
@@ -933,6 +933,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+      "description": "The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 07:03:02 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Mamdani vows justice after not guilty plea in subway killing",
       "description": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
@@ -1078,6 +1088,16 @@
       "url": "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581",
       "published": "Mon, 14 Dec 2026 01:33:00 +0000",
       "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics",
+      "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+      "published": "Tue, 15 Dec 2026 02:15:48 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1483,16 +1503,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-      "description": "Japan’s business optimism is growing, according to a closely watched quarterly survey by the Bank of Japan called “tankan.”",
-      "url": "https://abcnews.com/International/wireStory/bank-japan-finds-tankan-report-businesses-optimistic-economy-138895198",
-      "published": "Mon, 14 Dec 2026 05:42:13 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
       "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
       "description": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
@@ -1613,6 +1623,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Venezuelan political prisoners freed after mass pardon",
+      "description": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 07:29:30 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
       "description": "Tennis legend Serena Williams and Australian veteran Nick Kyrgios are likely to get two of the remaining five wildcards.",
       "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
@@ -1664,7 +1684,7 @@
     },
     {
       "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-      "description": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+      "description": "Laith Jaar among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
       "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 04:05:36 +0000",
       "source": "Al Jazeera",
@@ -1697,16 +1717,6 @@
       "description": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 02:03:09 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Mexican influencer shot dead during livestream",
-      "description": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 01:32:11 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2077,16 +2087,6 @@
       "description": "Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop",
       "url": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
       "published": "Mon, 14 Dec 2026 05:34:25 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-      "description": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-      "url": "https://abcnews.com/International/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896585",
-      "published": "Mon, 14 Dec 2026 01:42:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
