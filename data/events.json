@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T08:40:44.843370Z",
+  "last_updated": "2026-12-15T09:11:09.530982Z",
   "event_count": 222,
   "events": [
     {
@@ -213,16 +213,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-      "description": "Trade disputes, Ukraine war, and AI regulations dominate discussions as G20 leaders gather for their annual summit.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 05:57:44 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 23,
-      "severity_level": "Critical"
-    },
-    {
       "title": "Security Council LIVE: Ukraine under fire",
       "description": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
@@ -283,8 +273,8 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Cyber-attacks affect NSW police website, Tafe and Legal Aid as hacking crisis continues",
-      "description": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NSW police, Legal Aid and Tafe are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
+      "title": "Cyber-attacks affect Nib travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "description": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Nib travel – as well as NSW police, Legal Aid and Tafe – are the latest high profile organisations to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
       "published": "Tue, 15 Dec 2026 08:12:43 GMT",
       "source": "The Guardian World",
@@ -468,6 +458,16 @@
       "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 10:38:08 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
+      "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+      "description": "The Qatar Gas Transport Company (Nakilat) said none of the vessel's crew members was injured in Monday's attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 08:34:38 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -823,6 +823,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+      "description": "World leaders will turn to the risks posed by rapid advances in AI on Tuesday as the G20 summit in Florida enters its final day, with host US President Donald Trump due to round off the gathering by dining privately with Chinese President Xi Jinping. Follow our liveblog for all the latest updates.",
+      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+      "published": "Tue, 15 Dec 2026 08:57:31 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
       "description": "US President Donald Trump will try to sell world leaders on light AI regulation on Tuesday as the G20 summit near Miami wraps up, despite calls from several of his counterparts for stronger safeguards. The US president will then dine with China's Xi Jinping, less than a month before their trade truce runs out on January 10.",
       "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
@@ -947,16 +957,6 @@
       "description": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
       "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 05:58:40 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
-      "description": "Sherita Alston remembers her 'baby brother' as an aspiring veterinarian who helped support her dreams of opening a cafe.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 02:46:39 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1224,7 +1224,7 @@
     },
     {
       "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
-      "description": "Venezuela’s interim President Delcy Rodriguez pardoned about 1,200 people on Monday, including hundreds held in custody, in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro.",
+      "description": "Venezuela’s Interim President Delcy Rodriguez pardoned about 1,200 people on Monday – including hundreds held in custody – in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro.",
       "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
       "published": "Tue, 15 Dec 2026 03:05:34 GMT",
       "source": "France24",
@@ -1234,7 +1234,7 @@
     },
     {
       "title": "US judge dismisses latest criminal case against former FBI director James Comey",
-      "description": "A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.",
+      "description": "A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for US President Donald Trump’s efforts to prosecute his perceived political adversaries.",
       "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
       "published": "Mon, 14 Dec 2026 23:54:23 GMT",
       "source": "France24",
@@ -1288,16 +1288,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 16:23:19 GMT",
       "source": "BBC News",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
-      "description": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and you’ve surely encountered the not-so-mythical but oh-so-annoying fellow passenger: the “headphone dodger”. The British prime minister, Andy Burnham, recently announced a crackdown on the so-called nuisances, allowing local transport authorities to levy fines of up to £100 ($198) on bus and train passengers disrupting the comfort of others. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
-      "published": "Tue, 15 Dec 2026 04:00:10 GMT",
-      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1374,7 +1364,7 @@
     },
     {
       "title": "David who? 'French Milei' Lisnard surges in presidential race",
-      "description": "Could France - poster child of the welfare state in all its glory - really elect the French Riviera’s answer to Argentina’s Javier Milei? Cannes mayor David Lisnard drawing 15-thousand to his first major campaign rally Sunday. In just a few weeks, an astute social media campaign pushing the name recognition of the former conservative and propelling him from dark horse candidate to strong contender for a runoff spot next May against the far-right’s Marine Le Pen.",
+      "description": "Could France - poster child of the welfare state in all its glory - really elect the French Riviera’s answer to Argentina's Javier Milei? Cannes Mayor David Lisnard drew 15,000 to his first major campaign rally on Sunday. In just a few weeks, an astute social media campaign is pushing the name recognition of the former conservative and propelling him from dark horse candidate to strong contender for a runoff spot next May against the far right's Marine Le Pen.",
       "url": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
       "published": "Mon, 14 Dec 2026 19:55:41 GMT",
       "source": "France24",
@@ -1410,6 +1400,16 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+      "description": "Artificial intelligence, energy production to dominate discussions as Trump and Xi set to meet for a private dinner.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 05:57:44 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 3,
       "severity_level": "Low"
     },
     {
@@ -1603,6 +1603,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Sudan’s army bombs RSF military headquarters in Nyala",
+      "description": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 08:20:16 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "African Union says South Africa’s absence hurts G20 bloc",
       "description": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
@@ -1697,16 +1707,6 @@
       "description": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 03:37:37 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "OpenAI launches AI tool allowing users to control their computer by voice",
-      "description": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
-      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 02:58:24 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -1818,6 +1818,16 @@
       "url": "https://www.cnn.com/specials/travel-newsletter",
       "published": "Fri, 10 Dec 2021 18:58:28 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of labour movement",
+      "description": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already The Greens said they would replace Labor. Now, they have – becoming the official opposition in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history. The opposition leader, Ellen Sandell , addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
+      "published": "Tue, 15 Dec 2026 08:51:50 GMT",
+      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -1993,16 +2003,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
-      "description": "No description available.",
-      "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-      "published": "Mon, 14 Dec 2026 17:00:49 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "British tourist shot in Krakow reveals he still has bullet fragments in chest",
       "description": "A British man who was shot in Krakow has revealed he still has parts of the bullet inside his chest.",
       "url": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701",
@@ -2043,20 +2043,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-      "description": "Raoni Metuktire, the Amazonian leader known for resisting encroachment on Indigenous lands and fighting deforestation, has passed away in Brazil at an estimated age of 94, according to the Raoni Institute",
-      "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
-      "published": "Mon, 14 Dec 2026 13:37:30 -0500",
+      "title": "Europe's birds featured on redesigned euro banknotes",
+      "description": "Updated euro banknotes will have birds from across Europe on them but no human faces",
+      "url": "https://abcnews.com/International/wireStory/europes-birds-featured-redesigned-euro-banknotes-beethoven-cervantes-138912554",
+      "published": "Mon, 14 Dec 2026 12:36:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "Europe's birds featured on redesigned euro banknotes",
-      "description": "Updated euro banknotes will have birds from across Europe on them but no human faces",
-      "url": "https://abcnews.com/International/wireStory/europes-birds-featured-redesigned-euro-banknotes-beethoven-cervantes-138912554",
-      "published": "Mon, 14 Dec 2026 12:36:39 -0500",
+      "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+      "description": "Raoni Metuktire, the Amazonian leader known for resisting encroachment on Indigenous lands and fighting deforestation, has passed away in Brazil at an estimated age of 94, according to the Raoni Institute",
+      "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+      "published": "Mon, 14 Dec 2026 13:37:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
