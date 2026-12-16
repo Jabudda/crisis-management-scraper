@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T09:08:40.935827Z",
+  "last_updated": "2026-12-16T09:34:36.586192Z",
   "event_count": 222,
   "events": [
     {
@@ -100,6 +100,16 @@
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 32,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "description": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "published": "Wed, 16 Dec 2026 09:00:23 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 28,
       "severity_level": "Critical"
     },
     {
@@ -243,16 +253,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "description": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "published": "Wed, 16 Dec 2026 07:54:15 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical"
-    },
-    {
       "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
       "description": "The U.N. said at least 297 people were killed and 150 others injured this month as Haitian and foreign forces stepped up their offensive against gangs in Carrefour, a key corridor just west of Haiti’s capital, Port-au-Prince",
       "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
@@ -293,10 +293,10 @@
       "severity_level": "High"
     },
     {
-      "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
-      "description": "New Zealand police say a person has been arrested abroad and will be extradited to face 29 counts of manslaughter for a deadly coal mine explosion",
-      "url": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-      "published": "Tue, 15 Dec 2026 23:58:21 -0500",
+      "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",
+      "description": "North Korea says it will adopt “decisive” steps toward strengthening its nuclear capability at an upcoming year-end political conference to cope with what it calls growing hostilities by the U.S. and its allies",
+      "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
+      "published": "Tue, 15 Dec 2026 01:50:19 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 18,
@@ -423,16 +423,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
-      "description": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises",
-      "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
-      "published": "Wed, 16 Dec 2026 03:18:21 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High"
-    },
-    {
       "title": "Drone attack in southwestern Colombia injures at least 52",
       "description": "A drone attack on the Colombian town of Inzá has injured at least 52 people",
       "url": "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423",
@@ -447,6 +437,16 @@
       "description": "Germany's first far-right governor since World War II has announced plans to encourage migrants to leave and require asylum-seekers to work",
       "url": "https://abcnews.com/International/wireStory/germanys-governor-lays-plans-migrants-media-gender-inclusive-138937322",
       "published": "Tue, 15 Dec 2026 08:38:30 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High"
+    },
+    {
+      "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+      "description": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises",
+      "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+      "published": "Wed, 16 Dec 2026 03:18:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 16,
@@ -623,21 +623,21 @@
       "severity_level": "High"
     },
     {
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "description": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "published": "Tue, 15 Dec 2026 05:16:20 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High"
-    },
-    {
       "title": "Will tougher EU trade rules change Southeast Asia?",
       "description": "Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.",
       "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Tue, 15 Dec 2026 14:35:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High"
+    },
+    {
+      "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+      "description": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area",
+      "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
+      "published": "Tue, 15 Dec 2026 07:50:21 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High"
@@ -758,16 +758,6 @@
       "url": "https://news.sky.com/story/russia-releases-details-of-christmas-and-new-year-ceasefire-but-issues-warning-to-ukraine-13622661",
       "published": "Fri, 11 Dec 2026 11:28:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
-      "description": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters",
-      "url": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
-      "published": "Tue, 15 Dec 2026 08:38:54 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -993,6 +983,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "description": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 09:11:53 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Retail spending fell in March as consumers pull back",
       "description": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
       "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
@@ -1013,20 +1013,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "published": "Wed, 16 Dec 2026 01:48:18 -0500",
+      "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+      "description": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+      "published": "Wed, 16 Dec 2026 04:14:32 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
     },
     {
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "published": "Tue, 15 Dec 2026 04:30:15 -0500",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published": "Wed, 16 Dec 2026 01:48:18 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 8,
@@ -1133,20 +1133,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
-      "description": "The South Korean military says North Korea has launched a projectile toward the sea",
-      "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-      "published": "Wed, 16 Dec 2026 03:42:25 -0500",
+      "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+      "description": "Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last month",
+      "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
+      "published": "Wed, 16 Dec 2026 03:10:14 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
     },
     {
-      "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
-      "description": "Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last month",
-      "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-      "published": "Wed, 16 Dec 2026 03:10:14 -0500",
+      "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
+      "description": "The South Korean military says North Korea has launched a projectile toward the sea",
+      "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
+      "published": "Wed, 16 Dec 2026 03:42:25 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1403,6 +1403,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
+      "description": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
+      "published": "Wed, 16 Dec 2026 04:14:12 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
       "description": "Itamar Ben-Gvir was hit by a police water cannon in Tel Aviv as ousted Benjamin Netanyahu urged right-wing protesters to rise up against the government.",
       "url": "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
@@ -1488,6 +1498,16 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people",
+      "description": "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued pardons for over 1,000 people charged with or convicted of political acts",
+      "url": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
+      "published": "Tue, 15 Dec 2026 01:18:14 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
@@ -1707,16 +1727,6 @@
       "description": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
       "published": "Wed, 16 Dec 2026 04:54:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-      "description": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 03:48:34 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2073,26 +2083,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-      "description": "Five people have died and 23 others have been hospitalized after consuming hippo meat contaminated with anthrax in Kenya’s coastal Kilifi County",
-      "url": "https://abcnews.com/International/wireStory/anthrax-infected-hippo-meat-kills-5-people-sends-138965933",
-      "published": "Wed, 16 Dec 2026 02:30:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Cuba to pardon more than 700 people",
-      "description": "The Cuban government has announced plans to pardon 709 individuals as part of the Christmas holiday celebrations",
-      "url": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
-      "published": "Tue, 15 Dec 2026 20:20:13 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "King Charles will invite Chinese premier to royal castle in Scotland, Burnham says",
       "description": "British Prime Minister Andy Burnham has announced that King Charles III will invite Chinese Premier Li Qiang to Balmoral Castle in January",
       "url": "https://abcnews.com/International/wireStory/king-charles-invite-chinese-premier-royal-castle-scotland-138945025",
@@ -2117,6 +2107,16 @@
       "description": "European Commission President Ursula von der Leyen plans to visit Serbia later this week",
       "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
       "published": "Tue, 15 Dec 2026 05:59:52 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Cuba to pardon more than 700 people",
+      "description": "The Cuban government has announced plans to pardon 709 individuals as part of the Christmas holiday celebrations",
+      "url": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
+      "published": "Tue, 15 Dec 2026 20:20:13 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
