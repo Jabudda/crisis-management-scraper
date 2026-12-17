@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T17:34:25.028477Z",
+  "last_updated": "2026-12-17T18:07:36.176844Z",
   "event_count": 222,
   "events": [
     {
@@ -80,6 +80,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 29,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "description": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "published": "Thu, 17 Dec 2026 17:52:54 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 27,
       "severity_level": "Critical"
     },
     {
@@ -196,7 +206,7 @@
       "title": "EU Commission president visits Serbia after deadly factory blast",
       "description": "European Commission President Ursula von der Leyen is visiting Serbia, saying she wants to show European Union solidarity with the Balkan country after a series of blasts killed 14 people and injured more than 1,700 at an explosives factory",
       "url": "https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107",
-      "published": "Thu, 17 Dec 2026 09:26:33 -0500",
+      "published": "Thu, 17 Dec 2026 12:46:40 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 20,
@@ -358,16 +368,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 06:22:05 GMT",
       "source": "BBC News",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High"
-    },
-    {
-      "title": "‘Streets on fire’: Political violence grips Israel for another night",
-      "description": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-      "published": "Thu, 17 Dec 2026 12:27:16 +0000",
-      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High"
@@ -573,11 +573,21 @@
       "severity_level": "High"
     },
     {
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "description": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 16:49:08 GMT",
+      "published": "Thu, 17 Dec 2026 17:46:04 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "published": "Thu, 17 Dec 2026 17:37:09 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -703,13 +713,23 @@
       "severity_level": "High"
     },
     {
-      "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years",
-      "description": "A man who plotted the beheading of King Charles III and his family has been sentenced to 20 years in prison on terror charges",
-      "url": "https://abcnews.com/International/wireStory/lone-wolf-plotted-behead-king-charles-iii-sentenced-138983228",
-      "published": "Wed, 16 Dec 2026 14:05:26 -0500",
+      "title": "Holy Land’s top Catholic leader visits flooded camps in Gaza",
+      "description": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, has visited Gaza for Christmas",
+      "url": "https://abcnews.com/International/wireStory/holy-lands-top-catholic-leader-visits-flooded-camps-139011680",
+      "published": "Thu, 17 Dec 2026 12:30:08 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+      "description": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+      "published": "Thu, 17 Dec 2026 14:26:48 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 10,
       "severity_level": "High"
     },
     {
@@ -733,41 +753,11 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-      "description": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from their Caracas home in January. Their lawyers will make oral arguments aimed at winning dismissal of an indictment that was updated in October to accuse the couple of leading a state-sponsored repression campaign that resulted in the torture of numerous victims, including three Americans. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "published": "Thu, 17 Dec 2026 13:24:54 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
       "title": "The art of the invisible by French pastry chef Pierre Hermé",
       "description": "Every Christmas, Paris waits to see what he will dream up next. Pierre Hermé, the man dubbed the \"Picasso of pastry\", has turned French pâtisserie into a global language. This year, his holiday collection is called \"Invisible\", a tribute to the circus and to the hidden work behind every graceful performance. The renowned French pastry chef joins us on Entre Nous.",
       "url": "https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9",
       "published": "Thu, 17 Dec 2026 14:36:28 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Italy’s family-run Beretta marks 500 years",
-      "description": "Beretta, the world’s oldest gunmaker, celebrates its 500th anniversary this year",
-      "url": "https://abcnews.com/International/wireStory/italys-family-run-beretta-marks-500-years-venetian-138996585",
-      "published": "Thu, 17 Dec 2026 00:32:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-      "description": "Prime Minister Andy Burnham says the U.K. will abolish Parliament’s unelected 700-year-old House of Lords under sweeping reforms designed to carry out the “rewiring” of the British state and spread power around the country",
-      "url": "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179",
-      "published": "Thu, 17 Dec 2026 09:34:15 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium"
@@ -963,16 +953,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Canada’s spy chief points to possible Iranian role in shootings at synagogues and US consulate",
-      "description": "Canada’s spy chief is suggesting that Iran may be behind shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto that police have linked to gun-for-hire networks",
-      "url": "https://abcnews.com/International/wireStory/canadas-spy-chief-points-iranian-role-shootings-synagogues-138984420",
-      "published": "Thu, 17 Dec 2026 02:52:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
       "description": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
       "url": "https://www.foxnews.com/us/amazon-warns-move-delivery-operations-mamdani-backed-bill-becomes-law-more-top-headlines",
@@ -1097,16 +1077,6 @@
       "description": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
       "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
       "published": "Thu, 17 Dec 2026 16:50:34 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-      "description": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-      "published": "Thu, 17 Dec 2026 14:26:48 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 6,
@@ -1343,7 +1313,7 @@
       "severity_level": "Low"
     },
     {
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "description": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
       "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:12:48 GMT",
@@ -1443,16 +1413,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
-      "description": "Indigenous leader Raoni Metuktire was buried Wednesday with traditional rituals in his Amazon village",
-      "url": "https://abcnews.com/International/wireStory/indigenous-leader-raoni-laid-rest-brazilian-amazon-village-138983820",
-      "published": "Wed, 16 Dec 2026 14:28:33 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low"
-    },
-    {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -1503,7 +1463,7 @@
       "severity_level": "Low"
     },
     {
-      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 16:38:34 GMT",
@@ -2013,10 +1973,50 @@
       "severity_level": "Low"
     },
     {
+      "title": "A Paris trial targets French businessman over alleged Africa campaign corruption for port deals",
+      "description": "A trial in Paris is spotlighting the business dealings of French billionaire Vincent Bolloré, who faces charges related to allegedly corrupting leaders in Togo and Guinea",
+      "url": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
+      "published": "Thu, 17 Dec 2026 12:57:17 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
+      "description": "A parliamentary committee in Hungary is questioning former Central Bank governor György Matolcsy from a jail in Budapest",
+      "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
+      "published": "Thu, 17 Dec 2026 12:30:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
+      "description": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
+      "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
+      "published": "Thu, 17 Dec 2026 12:51:39 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
+      "description": "French President Emmanuel Macron has paid tribute to Holocaust survivor Ginette Kolinka, who died last week at 101",
+      "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
+      "published": "Thu, 17 Dec 2026 12:53:53 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "European Central Bank raises rates by a quarter point to contain inflation",
       "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
       "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-      "published": "Thu, 17 Dec 2026 09:42:27 -0500",
+      "published": "Thu, 17 Dec 2026 10:22:25 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
