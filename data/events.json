@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:34:07.003064Z",
+  "last_updated": "2026-12-20T10:06:30.988575Z",
   "event_count": 223,
   "events": [
     {
@@ -138,6 +138,16 @@
       "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
       "published": "Sun, 20 Dec 2026 01:27:11 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 27,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Grenade attack in Colombian capital kills 1 and wounds 4 others",
+      "description": "A grenade attack in the center of Colombia’s capital killed one person and wounded four others",
+      "url": "https://abcnews.com/International/wireStory/grenade-attack-colombian-capital-kills-1-wounds-4-139039357",
+      "published": "Fri, 18 Dec 2026 11:45:05 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 27,
       "severity_level": "Critical"
@@ -383,16 +393,6 @@
       "severity_level": "High"
     },
     {
-      "title": "War in Gaza: Displaced families face flooding and risk of disease",
-      "description": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health.",
-      "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-      "published": "Sat, 19 Dec 2026 14:03:30 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High"
-    },
-    {
       "title": "Australia's department for national security hit by cyber attack",
       "description": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
       "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
@@ -417,6 +417,16 @@
       "description": "A bombing in Kyiv killed a decorated Ukrainian commander and three others.",
       "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
       "published": "Sat, 19 Dec 2026 13:42:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High"
+    },
+    {
+      "title": "Germany approves sweeping intelligence overhaul",
+      "description": "Germany's parliament has approved a measure to strengthen its intelligence services with new tools to counter terrorism, hacking attacks, and sabotage",
+      "url": "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
+      "published": "Fri, 18 Dec 2026 08:31:14 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 18,
@@ -453,11 +463,11 @@
       "severity_level": "High"
     },
     {
-      "title": "Dozens injured at Israel’s biggest protest yet against new government",
-      "description": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 02:13:56 +0000",
-      "source": "Al Jazeera",
+      "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+      "description": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control. Outnumbered officers had to fall back and 45 people were arrested. Eisenkot vowed on Sunday he would \"not surrender\".",
+      "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+      "published": "Sun, 20 Dec 2026 09:35:40 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High"
@@ -503,10 +513,10 @@
       "severity_level": "High"
     },
     {
-      "title": "Jordan executes three men for deadly church attack",
-      "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "description": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:24:33 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 15,
@@ -523,7 +533,7 @@
       "severity_level": "High"
     },
     {
-      "title": "Australia's Home Affairs department hit in latest cyberattack",
+      "title": "Australia's Home Affairs Department hit in latest cyberattack",
       "description": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sun, 20 Dec 2026 07:13:00 GMT",
@@ -557,16 +567,6 @@
       "description": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said",
       "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
       "published": "Sat, 19 Dec 2026 11:20:36 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
-      "title": "Police in Haiti tout victories against gangs as human rights concerns escalate",
-      "description": "Haiti’s National Police says it is pushing to retain control of communities where gangs have been ousted following recent attacks that the U.N. says have forced more than 30,000 people to flee",
-      "url": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
-      "published": "Thu, 17 Dec 2026 15:49:44 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 15,
@@ -693,6 +693,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
       "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -723,6 +733,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Death toll from Serbia's explosives factory blasts rises to 16",
+      "description": "Serbian authorities say that the death toll from a series of blasts at an explosives factory outside Serbia’s capital Belgrade has risen to 16",
+      "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
+      "published": "Fri, 18 Dec 2026 10:38:30 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
       "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
       "description": "A National Guard member who intervened in a fight involving juveniles in D.C. was injured, and five juveniles were arrested, according to the Metro Transit Police.",
       "url": "https://www.foxnews.com/us/national-guard-member-injured-dc-metro-fight-mass-transit-safety-5-juveniles-arrested",
@@ -740,6 +760,16 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
+      "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+      "description": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:38:58 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
       "severity_level": "High"
     },
     {
@@ -803,6 +833,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Rhetoric vs reality: Israel’s new PR offensive",
+      "description": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:08:59 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
       "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
       "description": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
       "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
@@ -828,6 +868,16 @@
       "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "published": "Wed, 16 Dec 2026 16:31:39 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High"
+    },
+    {
+      "title": "Japan adopts security strategy calling for record spending and more military buildup",
+      "description": "Japan on Friday adopted a new national security and defense strategy documents stressing the need to mobilize all resources, including manufacturing, technology and investment, to bolster weapons production and supply capability to help the country’s f...",
+      "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
+      "published": "Fri, 18 Dec 2026 08:36:05 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 11,
       "severity_level": "High"
@@ -913,7 +963,7 @@
       "severity_level": "Medium"
     },
     {
-      "title": "In Kharkiv, Some People collective keeps culture alive despite war",
+      "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
       "description": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creative people in Ukraine's second-largest city. The centre now hosts training programmes, concerts, exhibitions and raves.",
       "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
       "published": "Sun, 20 Dec 2026 05:43:51 GMT",
@@ -993,6 +1043,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "description": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:04:55 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Heavy rain triggers powerful mudslide in Ecuador",
       "description": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
@@ -1017,16 +1077,6 @@
       "description": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
       "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
       "published": "Sun, 20 Dec 2026 03:47:48 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Why are US servicemen leaving the military?",
-      "description": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 01:12:41 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1193,16 +1243,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Iraqi militias protest government disarmament order",
-      "description": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 01:00:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 7,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
       "description": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
@@ -1283,16 +1323,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-      "description": "Romania’s Ministry of National Defense says it has foiled several sabotage attempts allegedly coordinated by Russia",
-      "url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
-      "published": "Thu, 17 Dec 2026 15:08:01 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Cuba facing its ‘most difficult year’ in decades",
       "description": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
@@ -1318,6 +1348,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 09:24:29 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Belgian students protest police brutality and tuition fees",
+      "description": "Belgian students protest police brutality and tuition fees",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:20:18 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1403,20 +1443,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "description": "Thousands of anti-government protesters have gathered for their largest rally since Prime Minister Gadi Eisenkot took office earlier this month",
-      "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
-      "published": "Sat, 19 Dec 2026 15:02:18 -0500",
+      "title": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
+      "description": "A Brazilian Supreme Court justice has reduced sentences for dozens involved in a coup attempt by supporters of former President Jair Bolsonaro",
+      "url": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423",
+      "published": "Sat, 19 Dec 2026 16:31:01 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
     },
     {
-      "title": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
-      "description": "A Brazilian Supreme Court justice has reduced sentences for dozens involved in a coup attempt by supporters of former President Jair Bolsonaro",
-      "url": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423",
-      "published": "Sat, 19 Dec 2026 16:31:01 -0500",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "description": "Thousands of anti-government protesters have gathered for their largest rally since Prime Minister Gadi Eisenkot took office earlier this month",
+      "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
+      "published": "Sat, 19 Dec 2026 15:02:18 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1723,11 +1763,11 @@
       "severity_level": "Low"
     },
     {
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
-      "source": "BBC News",
+      "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+      "description": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 09:18:24 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
@@ -1757,26 +1797,6 @@
       "description": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
       "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
       "published": "Sun, 20 Dec 2026 05:17:46 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "description": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 02:47:23 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "13 year old Iranian girl invades pitch to hug favourite player",
-      "description": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 01:41:09 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2053,16 +2073,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
-      "description": "The Philippine Senate has expelled Vice President Sara Duterte, banning her from public office for life",
-      "url": "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
-      "published": "Thu, 17 Dec 2026 09:42:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
       "description": "U.N. experts say that an Eritrean man, Filimon Ghirmay, faces deportation from Equatorial Guinea back to Eritrea, despite a U.S. judge's ruling against it due to persecution risks",
       "url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
@@ -2073,20 +2083,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-      "description": "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including man...",
-      "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
-      "published": "Thu, 17 Dec 2026 09:42:21 -0500",
+      "title": "Prague shoppers snap up 'imperfect' Christmas trees from Czech forests",
+      "description": "In the Czech Republic, Christmas tree shoppers in Prague now have an alternative to picture-perfect trees grown on farms",
+      "url": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
+      "published": "Fri, 18 Dec 2026 10:35:02 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
