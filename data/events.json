@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T00:43:00.508215Z",
+  "last_updated": "2026-12-20T01:07:46.913329Z",
   "event_count": 223,
   "events": [
     {
@@ -60,6 +60,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 36,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+      "description": "U.S. Southern Command says three suspected narco-terrorists survived a strike on a drug boat in the Eastern Pacific, as Colombia led the rescue.",
+      "url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
+      "published": "Sat, 19 Dec 2026 19:49:03 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 32,
       "severity_level": "Critical"
     },
     {
@@ -304,7 +314,7 @@
     },
     {
       "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
-      "description": "Nicusor Dan blames Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
+      "description": "Nicușor Dan blamed Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
       "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
       "published": "Sat, 19 Dec 2026 12:54:06 -0500",
       "source": "Fox News World",
@@ -318,6 +328,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 15:59:59 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High"
+    },
+    {
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 18,
       "severity_level": "High"
@@ -723,16 +743,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-      "description": "Beth Holloway filed a murder complaint against Joran van der Sloot in Amsterdam, and Dutch prosecutors say the Natalee Holloway case is ongoing.",
-      "url": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot",
-      "published": "Fri, 18 Dec 2026 16:15:12 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "When the lights go out: How Finland trains its citizens to survive days without power",
       "description": "On Russia's doorstep, Finland's comprehensive security model prepares every home and business for a crisis, offering a blueprint as U.S. networks face rising digital threats.",
       "url": "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
@@ -810,16 +820,6 @@
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 11,
-      "severity_level": "High"
-    },
-    {
-      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 10,
       "severity_level": "High"
     },
     {
@@ -1573,16 +1573,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-      "published": "Sat, 19 Dec 2026 19:28:57 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low"
-    },
-    {
       "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
       "description": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
       "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
@@ -1623,7 +1613,7 @@
       "severity_level": "Low"
     },
     {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 20:38:17 GMT",
@@ -1697,6 +1687,16 @@
       "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 01:51:07 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
