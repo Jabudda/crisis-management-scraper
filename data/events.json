@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:34:30.185483Z",
+  "last_updated": "2026-12-20T22:08:59.767214Z",
   "event_count": 222,
   "events": [
     {
@@ -220,6 +220,16 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 24,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+      "description": "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
+      "url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+      "published": "Sun, 20 Dec 2026 17:57:00 +0000",
+      "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 23,
       "severity_level": "Critical"
     },
     {
@@ -463,16 +473,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
-      "description": "The Colorado Springs Police Department says a suspect died after an officer-involved shooting near the United States Air Force Academy that hurt an officer.",
-      "url": "https://www.foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead",
-      "published": "Sat, 19 Dec 2026 16:40:06 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High"
-    },
-    {
       "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
       "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
@@ -553,21 +553,21 @@
       "severity_level": "High"
     },
     {
-      "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
-      "description": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
-      "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
-      "published": "Fri, 18 Dec 2026 08:56:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
       "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
       "description": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said",
       "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
       "published": "Sat, 19 Dec 2026 11:20:36 -0500",
       "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
+      "title": "Armed man fatally shot on Air Force Academy property after pointing rifle at police drone",
+      "description": "Colorado Springs police fatally shot an armed man on Air Force Academy property Saturday morning after he pointed a rifle at a police drone and ignored commands. No officers were injured.",
+      "url": "https://www.foxnews.com/us/armed-man-fatally-shot-air-force-academy-property-after-pointing-rifle-police-drone",
+      "published": "Sat, 19 Dec 2026 16:40:06 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -823,20 +823,20 @@
       "severity_level": "High"
     },
     {
-      "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-      "description": "Israel’s new prime minister, Gadi Eisenkot, has condemned the violence during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu",
-      "url": "https://abcnews.com/International/wireStory/israels-prime-minister-condemns-tel-aviv-protest-turned-139071924",
-      "published": "Sun, 20 Dec 2026 08:01:40 -0500",
+      "title": "Pakistan and India in diplomatic spat over border killing",
+      "description": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border",
+      "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
+      "published": "Sun, 20 Dec 2026 07:34:19 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
     },
     {
-      "title": "Pakistan and India in diplomatic spat over border killing",
-      "description": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border",
-      "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
-      "published": "Sun, 20 Dec 2026 07:34:19 -0500",
+      "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
+      "description": "Israel’s new prime minister, Gadi Eisenkot, has condemned the violence during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu",
+      "url": "https://abcnews.com/International/wireStory/israels-prime-minister-condemns-tel-aviv-protest-turned-139071924",
+      "published": "Sun, 20 Dec 2026 08:01:40 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
@@ -1393,10 +1393,10 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-      "description": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
-      "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
-      "published": "Sun, 20 Dec 2026 08:01:41 -0500",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "description": "Thousands of anti-government protesters have gathered for their largest rally since Prime Minister Gadi Eisenkot took office earlier this month",
+      "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
+      "published": "Sat, 19 Dec 2026 15:02:18 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1423,20 +1423,20 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "description": "Thousands of anti-government protesters have gathered for their largest rally since Prime Minister Gadi Eisenkot took office earlier this month",
-      "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
-      "published": "Sat, 19 Dec 2026 15:02:18 -0500",
+      "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "description": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living",
+      "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+      "published": "Sat, 19 Dec 2026 20:10:18 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
     },
     {
-      "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-      "description": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living",
-      "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
-      "published": "Sat, 19 Dec 2026 20:10:18 -0500",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+      "description": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
+      "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+      "published": "Sun, 20 Dec 2026 08:01:41 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1613,20 +1613,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
-      "description": "Rebels allied with former Congolese President Joseph Kabila have seized a key town in eastern Congo",
-      "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
-      "published": "Sun, 20 Dec 2026 11:57:43 -0500",
+      "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’",
+      "description": "China has canceled the premiere and some screenings of “Dune: Part Three” after the film’s costume designer reportedly referenced the Dalai Lama as an inspiration",
+      "url": "https://abcnews.com/International/wireStory/dune-part-cancellations-chinas-political-red-lines-139070950",
+      "published": "Sun, 20 Dec 2026 05:11:32 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
     },
     {
-      "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’",
-      "description": "China has canceled the premiere and some screenings of “Dune: Part Three” after the film’s costume designer reportedly referenced the Dalai Lama as an inspiration",
-      "url": "https://abcnews.com/International/wireStory/dune-part-cancellations-chinas-political-red-lines-139070950",
-      "published": "Sun, 20 Dec 2026 05:11:32 -0500",
+      "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+      "description": "Rebels allied with former Congolese President Joseph Kabila have seized a key town in eastern Congo",
+      "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
+      "published": "Sun, 20 Dec 2026 11:57:43 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1926,7 +1926,7 @@
       "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
       "description": "PAGER - YELLOW ShakeMap - VIII DYFI? - IV Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "published": "2026-12-20T15:49:31.645Z",
+      "published": "2026-12-20T21:43:41.192Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
