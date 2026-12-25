@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:34:15.507315Z",
+  "last_updated": "2026-12-25T18:09:02.237572Z",
   "event_count": 241,
   "events": [
     {
@@ -260,6 +260,16 @@
       "source": "France24",
       "type": "rss",
       "severity_score": 26,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
+      "description": "Sudan’s military said it repelled cross-border attacks by the Rapid Support Forces from Ethiopia. Amid fears that Sudan's civil war could spill across its borders, Khartoum has called for emergency regional meetings.",
+      "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 25 Dec 2026 17:49:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 25,
       "severity_level": "Critical"
     },
     {
@@ -617,16 +627,6 @@
       "description": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
       "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 25 Dec 2026 13:34:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
-      "title": "India news: Indian sailors missing after attack off Oman",
-      "description": "A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.",
-      "url": "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 24 Dec 2026 08:36:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 15,
@@ -1493,16 +1493,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
-      "description": "An object shot down by Finnish fighter jets was \"highly likely\" a Russian cruise missile carrying explosives, the country's president has said.",
-      "url": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-      "published": "Fri, 25 Dec 2026 11:41:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
       "description": "Bangladesh’s ousted Prime Minister Sheikh Hasina will return to the country through a land border with India to end two years of exile",
       "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
@@ -2178,6 +2168,16 @@
       "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
       "published": "Thu, 24 Dec 2026 21:29:40 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "UK expresses solidarity with Finland after president says object was shot down in its airspace",
+      "description": "The UK has expressed solidarity with Finland after the Nordic nation said that a missile shot down on Wednesday was highly likely to be Russian.",
+      "url": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
+      "published": "Fri, 25 Dec 2026 11:41:00 +0000",
+      "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
