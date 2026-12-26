@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T04:08:46.806609Z",
+  "last_updated": "2026-12-26T04:34:12.448567Z",
   "event_count": 241,
   "events": [
     {
@@ -253,13 +253,23 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 02:03:46 GMT",
+      "published": "Sat, 26 Dec 2026 04:14:53 GMT",
       "source": "BBC News",
       "type": "rss",
-      "severity_score": 25,
+      "severity_score": 24,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+      "description": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 03:39:42 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 24,
       "severity_level": "Critical"
     },
     {
@@ -343,11 +353,11 @@
       "severity_level": "Critical"
     },
     {
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "description": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:12:52 +0000",
-      "source": "Al Jazeera",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "description": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "published": "Sat, 26 Dec 2026 04:12:09 GMT",
+      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 20,
       "severity_level": "Critical"
@@ -387,16 +397,6 @@
       "description": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "published": "Wed, 23 Dec 2026 17:14:53 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High"
-    },
-    {
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "description": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "published": "Fri, 25 Dec 2026 04:15:30 GMT",
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 19,
@@ -863,16 +863,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "description": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:18:38 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "description": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -927,16 +917,6 @@
       "description": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead.",
       "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
       "published": "Wed, 23 Dec 2026 20:07:52 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
-      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-      "description": "As Mike Waltz leaves the United Nations for the White House, he warns no options are off the table on Cuba, citing Russian and Chinese intelligence sites.",
-      "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
-      "published": "Wed, 23 Dec 2026 06:27:48 -0500",
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 12,
@@ -1783,6 +1763,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+      "description": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a \"level of civilized life.\"",
+      "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+      "published": "Fri, 25 Dec 2026 23:11:58 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low"
+    },
+    {
       "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
       "description": "Bringing the second day of this year's Coachella to a close, K-Pop girl group Blackpink made history Saturday night when they became the first Asian act to ever headline the festival. To a crowd of, reportedly, over 125,000 people, Jennie, Jisoo, Lisa and Rosé used the ground-breaking moment to pay homage to Korean heritage by arriving onstage in hanboks: a traditional type of dress.",
       "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html",
@@ -1948,6 +1938,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 02:46:24 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "description": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 03:54:11 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
