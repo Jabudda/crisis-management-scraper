@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T00:20:54.167206Z",
+  "last_updated": "2026-12-27T00:46:28.712076Z",
   "event_count": 240,
   "events": [
     {
@@ -473,6 +473,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High"
+    },
+    {
       "title": "Nigeria: At least 20 women killed in second Christmas stampede",
       "description": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
       "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss",
@@ -550,16 +560,6 @@
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 17,
-      "severity_level": "High"
-    },
-    {
-      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 23:50:12 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 16,
       "severity_level": "High"
     },
     {
@@ -643,6 +643,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "description": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "published": "Sun, 27 Dec 2026 00:12:17 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High"
+    },
+    {
       "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
       "description": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months. The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
@@ -658,16 +668,6 @@
       "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
       "published": "Thu, 24 Dec 2026 15:13:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High"
-    },
-    {
-      "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-      "description": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict",
-      "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
-      "published": "Thu, 24 Dec 2026 09:02:31 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 15,
       "severity_level": "High"
@@ -836,7 +836,7 @@
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+      "published": "Sun, 27 Dec 2026 00:38:41 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 12,
@@ -1633,16 +1633,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-      "description": "Bangladesh’s ousted Prime Minister Sheikh Hasina will return to the country through a land border with India to end two years of exile",
-      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
-      "published": "Thu, 24 Dec 2026 04:52:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
       "description": "Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.",
       "url": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
@@ -1677,16 +1667,6 @@
       "description": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
       "published": "Sat, 26 Dec 2026 17:05:04 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "description": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "published": "Sat, 26 Dec 2026 16:55:29 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
@@ -1737,16 +1717,6 @@
       "description": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines",
       "url": "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756",
       "published": "Sat, 26 Dec 2026 04:14:23 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
-      "description": "Afghanistan’s Taliban government says it carried out overnight strikes on a Pakistani intelligence facility in northwestern Pakistan",
-      "url": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769",
-      "published": "Thu, 24 Dec 2026 07:10:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1828,6 +1798,26 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+      "description": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
+      "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
+      "published": "Fri, 25 Dec 2026 16:23:10 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+      "description": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
+      "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+      "published": "Thu, 24 Dec 2026 09:34:39 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
@@ -2263,10 +2253,10 @@
       "severity_level": "Low"
     },
     {
-      "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
-      "description": "A Thai criminal court has sentenced three pro-democracy activists to two years in prison for violating the lese-majeste law, which prohibits defaming the monarchy",
-      "url": "https://abcnews.com/International/wireStory/thai-court-sentences-3-activists-2-years-defaming-139163561",
-      "published": "Thu, 24 Dec 2026 05:02:32 -0500",
+      "title": "Finnish president says downed object was likely a Russian cruise missile",
+      "description": "Finnish President Alexander Stubb says the object shot down in Finland’s airspace is “highly likely” a Russian cruise missile carrying explosives",
+      "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+      "published": "Fri, 25 Dec 2026 07:12:56 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2287,6 +2277,16 @@
       "description": "A small and dwindling number of North Koreans have fled directly to South Korea in recent years despite the North’s intensifying crackdown on escape attempts across the Koreas’ shared border",
       "url": "https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181",
       "published": "Thu, 24 Dec 2026 20:47:56 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
+      "description": "Serbia's student movement is set to form a new government that will face the challenge of resolving the Kosovo dispute",
+      "url": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
+      "published": "Thu, 24 Dec 2026 07:02:32 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
