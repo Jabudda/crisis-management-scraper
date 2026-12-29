@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T20:34:39.092928Z",
+  "last_updated": "2026-12-29T21:07:04.734019Z",
   "event_count": 240,
   "events": [
     {
@@ -176,7 +176,7 @@
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 19:53:33 GMT",
+      "published": "Tue, 29 Dec 2026 20:40:58 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 32,
@@ -300,6 +300,16 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 26,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "Why has Trump attacked Cuba now?",
+      "description": "Western allies say the US strike violates international law.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "published": "Tue, 29 Dec 2026 20:42:46 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 25,
       "severity_level": "Critical"
     },
     {
@@ -1123,6 +1133,16 @@
       "severity_level": "High"
     },
     {
+      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+      "description": "Cuba's ambassador to Iran says Havana may launch a \"military strike against the U.S.\" after U.S. airstrikes hit a Havana naval shipyard and cut ties.",
+      "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+      "published": "Tue, 29 Dec 2026 15:33:17 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
       "description": "Air pollution spiked to unhealthy levels around the world in 2021, according to a new report.",
       "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
@@ -1833,16 +1853,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-      "description": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
-      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-      "published": "Fri, 25 Dec 2026 18:22:46 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low"
-    },
-    {
       "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
       "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
       "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
@@ -1993,16 +2003,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "description": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-      "published": "Tue, 29 Dec 2026 15:32:13 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2113,20 +2113,20 @@
       "severity_level": "Low"
     },
     {
-      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-      "description": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-      "published": "Tue, 29 Dec 2026 05:00:00 -0500",
+      "title": "How Marco Rubio's ambition to change Cuba led to this moment",
+      "description": "NPR's Elissa Nadworny talks with Matthew Kroenig, who served as a foreign policy advisor on Marco Rubio's 2016 presidential campaign about how Rubio has long seen Cuba as a priority.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment",
+      "published": "Tue, 29 Dec 2026 15:58:59 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
     },
     {
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "description": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "published": "Tue, 29 Dec 2026 01:29:50 -0500",
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "description": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "published": "Tue, 29 Dec 2026 05:00:00 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 1,
