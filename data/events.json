@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T01:36:32.432357Z",
+  "last_updated": "2026-12-30T02:10:37.485504Z",
   "event_count": 240,
   "events": [
     {
@@ -120,16 +120,6 @@
       "source": "France24",
       "type": "rss",
       "severity_score": 37,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "description": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-      "published": "Tue, 29 Dec 2026 19:15:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 36,
       "severity_level": "Critical"
     },
     {
@@ -463,7 +453,7 @@
       "severity_level": "Critical"
     },
     {
-      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
       "description": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbound lanes of the bridge following reports of a car fire at about 7.40am on Wednesday. In Australia, the crisis support service Lifeline is 13 11 14 Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
       "published": "Tue, 29 Dec 2026 23:05:41 GMT",
@@ -558,6 +548,16 @@
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "published": "Wed, 23 Dec 2026 17:14:53 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High"
+    },
+    {
+      "title": "Uruguay: URY: Inundación - 12-2026 - Tormentas fuertes y lluvias abundantes #2 (2026-12-29)",
+      "description": "Country: Uruguay Sources: Cruz Roja Uruguaya, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Análisis de riesgos A partir de la madrugada del miércoles 30, se prevé una desmejora de las condiciones del tiempo por el litoral oeste, extendiéndose progresivamente al resto del país durante la jornada. Se esperan precipitaciones abundantes, con acumulados de entre 60 y 80 mm y puntualmente superiores en todo el evento, principalmente en la zona norte y este. En el resto del territorio se estiman valores de entre 30 y 60 mm en 12 horas. En zonas de tormenta podrán registrarse intensa actividad eléctrica, ocasional caída de granizo y rachas de vientos muy fuertes. Hacia la tarde, se prevén rachas de viento de entre 60 y 80 km/h en la franja costera. Solicitar asistencia Gobierno requiere asistencia internacional: No SN requiere asistencia internacional: No Boletín informativo publicado No Contactos Originator Paula Vairoletti, Coordinadora Gestión de Riesgo y Respuesta a Desastres, paula.vairoletti@cruzroja.org.uy, 24801956 NationalSociety Paula Vairoletti, Coordinadora Gestión de Riesgo y Respuesta a Desastres, paula.vairoletti@cruzroja.org.uy, 098463972",
+      "url": "https://reliefweb.int/report/uruguay/ury-inundacion-12-2026-tormentas-fuertes-y-lluvias-abundantes-2-2026-12-29",
+      "published": "Wed, 30 Dec 2026 00:17:59 +0000",
+      "source": "ReliefWeb",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High"
@@ -1303,6 +1303,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+      "description": "Draganfly CEO Cameron Chell says the U.S. strike on a Havana shipyard aimed to stop an Iran-style drone blockade threat in the Straits of Florida.",
+      "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+      "published": "Tue, 29 Dec 2026 20:32:20 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
       "description": "President Donald Trump's Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
       "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
@@ -1313,10 +1323,20 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 01:21:01 GMT",
+      "published": "Wed, 30 Dec 2026 02:07:18 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1348,16 +1368,6 @@
       "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
       "published": "Fri, 14 Apr 2023 14:29:52 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Kenya: Moyale Emergency: Inter-Agency Education Rapid Assessment",
-      "description": "Countries: Kenya, Ethiopia Sources: Government of Kenya, UN High Commissioner for Refugees Please refer to the attached file.",
-      "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
-      "published": "Tue, 29 Dec 2026 14:03:10 +0000",
-      "source": "ReliefWeb",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium"
@@ -1613,16 +1623,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 22:37:54 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Hezbollah supporters block Beirut roads over push to disarm group",
       "description": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
@@ -1783,16 +1783,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
-      "description": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter, Kim Ju Ae, and state media touted a \"level of civilized life.\"",
-      "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
-      "published": "Fri, 25 Dec 2026 23:11:58 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low"
-    },
-    {
       "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
       "description": "Border residents weigh security concerns against family ties and livelihoods.",
       "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
@@ -1926,7 +1916,7 @@
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 17:54:00 GMT",
+      "published": "Wed, 30 Dec 2026 02:07:07 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1968,6 +1958,16 @@
       "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 17:48:33 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "description": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "published": "Wed, 30 Dec 2026 01:13:25 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
