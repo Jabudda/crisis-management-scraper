@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T09:08:27.202738Z",
+  "last_updated": "2026-12-31T09:34:15.129730Z",
   "event_count": 240,
   "events": [
     {
@@ -108,6 +108,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 06:32:41 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 32,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
+      "description": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's southernmost region, where Hezbollah and Israel remain locked in conflict. Without international observers on the ground to monitor and report on the fragile ceasefire signed in June, what will happen to the 6 percent of Lebanese territory currently occupied by Israel?",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
+      "published": "Thu, 31 Dec 2026 08:55:37 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 32,
       "severity_level": "Critical"
@@ -343,16 +353,6 @@
       "severity_level": "Critical"
     },
     {
-      "title": "China embraces the skiing boom",
-      "description": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international competitions. France 24’s Solange Mougin and colleagues at France Télévisions report.",
-      "url": "https://www.france24.com/en/china-embraces-the-skiing-boom",
-      "published": "Wed, 30 Dec 2026 13:37:22 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical"
-    },
-    {
       "title": "US military attack on Cuba violates international law says UN chief",
       "description": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
@@ -416,7 +416,7 @@
       "title": "Dozens feared dead after avalanche buries Kashmir village",
       "description": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 09:06:05 GMT",
+      "published": "Thu, 31 Dec 2026 09:29:00 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 19,
@@ -528,16 +528,6 @@
       "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
       "published": "Thu, 31 Dec 2026 05:37:00 GMT",
       "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High"
-    },
-    {
-      "title": "South Africans voice solidarity after US strikes on Cuba",
-      "description": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, in Madagascar, children with autism or attention deficit disorder are rarely diagnosed, and little support is available for them or their families. There is little public awareness about neurodiversity, and those affected face profound stigma.",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
-      "published": "Wed, 30 Dec 2026 21:57:56 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High"
@@ -1083,6 +1073,16 @@
       "severity_level": "High"
     },
     {
+      "title": "South Africans voice solidarity after US strikes on Cuba",
+      "description": "South Africans turn out again in support of Cuba to voice their anger over the Trump administration's air strikes on the Caribbean country. A top figure from the ANC says speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first.",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+      "published": "Wed, 30 Dec 2026 21:57:56 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High"
+    },
+    {
       "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
       "description": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
@@ -1503,7 +1503,7 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "title": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help",
       "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 08:35:33 GMT",
@@ -1843,7 +1843,7 @@
       "severity_level": "Low"
     },
     {
-      "title": "Premier League: Arsenal extend their lead with victory at Fulham",
+      "title": "Premier League: Arsenal extend lead with victory at Fulham",
       "description": "Arsenal strengthened their position at the top of the Premier League with a 2-1 win away to Fulham. After falling behind, the Gunners turned the game around before half-time, with goals from Hincapié and then Tzolis. They now have a six-point lead over Manchester City.",
       "url": "https://www.france24.com/en/tv-shows/sports/20261231-premier-league-arsenal-extend-their-lead-with-victory-at-fulham",
       "published": "Thu, 31 Dec 2026 06:24:39 GMT",
