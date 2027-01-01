@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:34:11.523483Z",
+  "last_updated": "2027-01-01T12:10:53.296280Z",
   "event_count": 240,
   "events": [
     {
@@ -110,6 +110,16 @@
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 38,
+      "severity_level": "Critical"
+    },
+    {
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "description": "Search and rescue teams continue looking for 13 missing residents, official says.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 11:50:58 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 35,
       "severity_level": "Critical"
     },
     {
@@ -224,9 +234,9 @@
     },
     {
       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "description": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 10:06:43 GMT",
+      "published": "Fri, 01 Jan 2027 11:53:42 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 28,
@@ -943,10 +953,20 @@
       "severity_level": "High"
     },
     {
-      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 05:59:38 +0000",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High"
+    },
+    {
+      "title": "Who did New Year best? The world welcomes 2027",
+      "description": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 11:37:19 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 13,
@@ -1013,16 +1033,6 @@
       "severity_level": "High"
     },
     {
-      "title": "Five moments that defined the U.S.-Cuba relationship",
-      "description": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-      "published": "Wed, 30 Dec 2026 05:45:00 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High"
-    },
-    {
       "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
       "description": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
       "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-xml-mrss",
@@ -1038,6 +1048,16 @@
       "url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
       "published": "Wed, 30 Dec 2026 11:19:00 +0000",
       "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High"
+    },
+    {
+      "title": "Storm Éric slams France, snarling new year travel with wind, rain and snow",
+      "description": "Storm Éric is disrupting New Year’s Day travel in France as forecasters warn of strong winds, heavy rain and snow",
+      "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
+      "published": "Fri, 01 Jan 2027 06:33:49 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High"
@@ -1253,6 +1273,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "description": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "published": "Fri, 01 Jan 2027 06:50:49 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "The year ahead: What the world can expect in 2027",
       "description": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
@@ -1273,6 +1303,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "New Year's Eve: How the world ushered in 2027",
+      "description": "From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.",
+      "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 1 Jan 2027 11:43:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium"
+    },
+    {
       "title": "India's space start-ups struggle to lift off commercially",
       "description": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
       "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-xml-mrss",
@@ -1287,16 +1327,6 @@
       "description": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.",
       "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 31 Dec 2026 14:45:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "India news: Dozens dead after avalanche buries Kashmir village",
-      "description": "More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.",
-      "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 31 Dec 2026 09:38:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 9,
@@ -1326,7 +1356,7 @@
       "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
       "description": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
       "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-      "published": "Fri, 01 Jan 2027 05:44:07 -0500",
+      "published": "Fri, 01 Jan 2027 06:14:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -1336,7 +1366,7 @@
       "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
       "description": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
       "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-      "published": "Fri, 01 Jan 2027 05:42:19 -0500",
+      "published": "Fri, 01 Jan 2027 06:14:12 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -1393,6 +1423,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "description": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 11:15:34 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Israeli attacks in Gaza kill 15, including two children",
       "description": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
@@ -1407,16 +1447,6 @@
       "description": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
       "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
       "published": "Fri, 01 Jan 2027 07:10:41 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Putin hails war effort as Russians wish for peace",
-      "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 06:01:15 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1603,16 +1633,6 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "description": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 05:54:42 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
       "description": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
       "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
@@ -1638,16 +1658,6 @@
       "url": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
       "published": "Thu, 31 Dec 2026 15:08:23 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Uganda to begin pumping crude oil exports in January, president says",
-      "description": "Uganda expects to start pumping crude oil for export in January, the president announced late Wednesday, a major milestone for the East African country that first discovered commercially viable deposits two decades ago",
-      "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
-      "published": "Wed, 30 Dec 2026 15:57:16 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium"
@@ -1733,20 +1743,10 @@
       "severity_level": "Medium"
     },
     {
-      "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-      "description": "A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.",
-      "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 31 Dec 2026 08:31:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium"
-    },
-    {
       "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
       "description": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
       "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-      "published": "Fri, 01 Jan 2027 05:42:20 -0500",
+      "published": "Fri, 01 Jan 2027 06:14:13 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1758,6 +1758,16 @@
       "url": "https://www.foxnews.com/us/florida-woman-parents-found-murdered-home-days-after-christmas-police-ask-help",
       "published": "Thu, 31 Dec 2026 15:01:54 -0500",
       "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium"
+    },
+    {
+      "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+      "description": "Janez Janša, who says he lived under communist rule firsthand, refuses to condemn Donald Trump's military strikes against Cuba as the EU urges restraint.",
+      "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+      "published": "Fri, 01 Jan 2027 06:30:10 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
@@ -1791,16 +1801,6 @@
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium"
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low"
     },
     {
       "title": "Iran to host foreign ministers of five nations for regional security talks",
@@ -1858,6 +1858,16 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low"
+    },
+    {
+      "title": "Can Japan break China's grip on rare earths?",
+      "description": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 1 Jan 2027 12:00:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low"
@@ -1973,6 +1983,16 @@
       "severity_level": "Low"
     },
     {
+      "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "description": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 11:49:00 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
       "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
       "description": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
       "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
@@ -2007,16 +2027,6 @@
       "description": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
       "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
       "published": "Fri, 01 Jan 2027 07:04:16 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "description": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 06:02:08 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2387,16 +2397,6 @@
       "description": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
       "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
       "published": "Thu, 31 Dec 2026 01:25:10 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
-      "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-      "description": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
-      "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-      "published": "Tue, 29 Dec 2026 23:26:43 -0500",
       "source": "Fox News World",
       "type": "rss",
       "severity_score": 1,
