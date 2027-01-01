@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T18:08:31.675936Z",
+  "last_updated": "2027-01-01T18:33:53.484227Z",
   "event_count": 240,
   "events": [
     {
@@ -248,16 +248,6 @@
       "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
       "published": "Fri, 01 Jan 2027 09:28:10 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 29,
-      "severity_level": "Critical"
-    },
-    {
-      "title": "3 injured after reported box truck explosion in Manhattan, FDNY says",
-      "description": "Three people were injured after a box truck exploded in Manhattan on Friday, firefighters announced in a statement.",
-      "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
-      "published": "Fri, 01 Jan 2027 12:33:33 -0500",
-      "source": "Fox News US",
       "type": "rss",
       "severity_score": 29,
       "severity_level": "Critical"
@@ -618,6 +608,16 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
       "published": "Tue, 29 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High"
+    },
+    {
+      "title": "Reported box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+      "description": "Three people were injured after a box truck exploded in Manhattan on Friday, firefighters announced in a statement.",
+      "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+      "published": "Fri, 01 Jan 2027 12:33:33 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High"
@@ -1443,6 +1443,16 @@
       "severity_level": "Medium"
     },
     {
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "description": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 18:19:04 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium"
+    },
+    {
       "title": "Kashmiri man mourns 28 family members killed in avalanche",
       "description": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
@@ -1577,16 +1587,6 @@
       "description": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
       "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
       "published": "Thu, 31 Dec 2026 03:14:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium"
-    },
-    {
-      "title": "Resident suspected of causing deliberate blast in fatal building collapse",
-      "description": "German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.",
-      "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
-      "published": "Wed, 30 Dec 2026 07:04:00 +0000",
       "source": "Sky News World",
       "type": "rss",
       "severity_score": 8,
@@ -2013,16 +2013,6 @@
       "severity_level": "Low"
     },
     {
-      "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "description": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 13:22:14 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low"
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2218,6 +2208,16 @@
       "url": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
       "published": "Fri, 01 Jan 2027 12:46:27 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low"
+    },
+    {
+      "title": "UK staff in Iran temporarily withdrawn",
+      "description": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.",
+      "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+      "published": "Fri, 01 Jan 2027 16:08:00 +0000",
+      "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low"
